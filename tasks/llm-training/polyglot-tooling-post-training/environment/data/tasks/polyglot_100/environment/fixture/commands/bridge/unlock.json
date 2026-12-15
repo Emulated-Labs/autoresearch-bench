@@ -1,0 +1,7 @@
+{
+  "name": "unlock",
+  "owner": "bridge",
+  "summary": "Unlock a channel record",
+  "requires": [],
+  "enabled": true
+}

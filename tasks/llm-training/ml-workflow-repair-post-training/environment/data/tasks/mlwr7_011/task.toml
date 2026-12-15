@@ -1,0 +1,38 @@
+name = "parcel-point-labels"
+submit_paths = ["/app/out/parcel_labels.csv"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/out/parcel_labels.csv"]
+
+[metadata]
+benchmark = "fieldwork-pipelines"
+family = "geospatial-data"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://zenodo.org/records/8229128"
+source_license = "CC-BY-SA-4.0"
+software = "GeoPandas 1.0.1 https://github.com/geopandas/geopandas BSD-3-Clause; Shapely 2.0.7 https://github.com/shapely/shapely BSD-3-Clause; pyproj 3.6.1 https://github.com/pyproj4/pyproj MIT; pyogrio 0.10.0 https://github.com/geopandas/pyogrio MIT"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+cpus = 4
+memory_mb = 8192
+storage_mb = 2048
+gpus = 0
+network_mode = "no-network"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048

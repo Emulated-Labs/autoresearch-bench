@@ -1,0 +1,5 @@
+{
+  "command": "apply",
+  "description": "Apply a configuration",
+  "version": 1
+}

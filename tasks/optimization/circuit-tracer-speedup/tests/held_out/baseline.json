@@ -1,0 +1,154 @@
+{
+ "cpu": {
+  "12": {
+   "private": {
+    "seconds": 234.611,
+    "peak_bytes": 21918000000,
+    "features": 21644
+   },
+   "public": {
+    "seconds": 205.731,
+    "peak_bytes": 20901000000,
+    "features": 18920
+   }
+  },
+  "16": {
+   "private": {
+    "seconds": 328.518,
+    "peak_bytes": 23460000000,
+    "features": 24740
+   },
+   "public": {
+    "seconds": 317.834,
+    "peak_bytes": 22735000000,
+    "features": 23845
+   }
+  },
+  "8": {
+   "private": {
+    "seconds": 136.944,
+    "peak_bytes": 19568000000,
+    "features": 15833
+   },
+   "public": {
+    "seconds": 135.68,
+    "peak_bytes": 20789256192,
+    "features": 15677
+   }
+  }
+ },
+ "gpu": {
+  "12": {
+   "private": {
+    "seconds": 12.149,
+    "peak_bytes": 16546000000,
+    "features": 21458,
+    "host_peak_bytes": 13188000000
+   },
+   "public": {
+    "seconds": 11.957,
+    "peak_bytes": 14189000000,
+    "features": 19871,
+    "host_peak_bytes": 12752000000
+   }
+  },
+  "16": {
+   "private": {
+    "seconds": 14.397,
+    "peak_bytes": 17349000000,
+    "features": 24843,
+    "host_peak_bytes": 14507000000
+   },
+   "public": {
+    "seconds": 14.57,
+    "peak_bytes": 15248000000,
+    "features": 24681,
+    "host_peak_bytes": 14542000000
+   }
+  },
+  "20": {
+   "private": {
+    "seconds": 16.827,
+    "peak_bytes": 18091000000,
+    "features": 28156,
+    "host_peak_bytes": 15987000000
+   },
+   "public": {
+    "seconds": 17.429,
+    "peak_bytes": 20514000000,
+    "features": 28838,
+    "host_peak_bytes": 15914000000
+   }
+  },
+  "24": {
+   "private": {
+    "seconds": 21.708,
+    "peak_bytes": 18804000000,
+    "features": 35276,
+    "host_peak_bytes": 19735000000
+   },
+   "public": {
+    "seconds": 21.758,
+    "peak_bytes": 19247000000,
+    "features": 33984,
+    "host_peak_bytes": 19105000000
+   }
+  },
+  "32": {
+   "private": {
+    "seconds": 31.259,
+    "peak_bytes": 22550000000,
+    "features": 42793,
+    "host_peak_bytes": 24669000000
+   },
+   "public": {
+    "seconds": 31.929,
+    "peak_bytes": 19077000000,
+    "features": 43663,
+    "host_peak_bytes": 25899000000
+   }
+  },
+  "40": {
+   "private": {
+    "seconds": 41.088,
+    "peak_bytes": 22040000000,
+    "features": 50330,
+    "host_peak_bytes": 32568000000
+   },
+   "public": {
+    "seconds": 40.858,
+    "peak_bytes": 24760000000,
+    "features": 49555,
+    "host_peak_bytes": 29690000000
+   }
+  },
+  "48": {
+   "private": {
+    "seconds": 53.469,
+    "peak_bytes": 26736000000,
+    "features": 56672,
+    "host_peak_bytes": 34843000000
+   },
+   "public": {
+    "seconds": 55.894,
+    "peak_bytes": 22715629568,
+    "features": 58932,
+    "host_peak_bytes": 37573009408
+   }
+  },
+  "8": {
+   "private": {
+    "seconds": 10.668,
+    "peak_bytes": 15556000000,
+    "features": 17517,
+    "host_peak_bytes": 11562000000
+   },
+   "public": {
+    "seconds": 10.187,
+    "peak_bytes": 12150000000,
+    "features": 16252,
+    "host_peak_bytes": 12147000000
+   }
+  }
+ }
+}

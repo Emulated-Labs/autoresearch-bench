@@ -1,0 +1,5 @@
+Repair the workspace and determine the external runtime dependency graphs so the console and CLI use the stable protocol catalog, while the migration fixture retains the next catalog. Keep the migration fixture and its catalog distinct, move the escaped adapter to the stable catalog, and align its peer contract. The console's protocol message identity broke after a pnpm catalog migration.
+
+Write exactly one JSON object to `/app/answer.json` with the shape `{"cases":[{"case":"...","packages":[{"name":"...","version":"...","source":"npm","integrity":"..."}]}]}`. The cases are `cli`, `console`, and `migration`, corresponding to the workspace packages of those names. For each, include every distinct external package reachable through production dependencies, including dependencies of workspace packages, but exclude workspace packages themselves. Use exact resolved versions and lockfile integrity strings. Sort cases by case and packages by name. Include no other fields or entries.
+
+The workspace is in `/app/repo`. pnpm 9.15.9 and its offline store at `/app/store` are provided. Time limit: 30 minutes. Machine: 4 CPUs, 8 GB RAM, no GPU, no internet access.

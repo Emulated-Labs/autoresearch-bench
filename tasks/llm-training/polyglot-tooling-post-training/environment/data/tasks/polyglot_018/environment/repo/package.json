@@ -1,0 +1,6 @@
+{
+  "name": "config-workspace", "private": true, "type": "module",
+  "workspaces": ["packages/*"],
+  "scripts": {"test:legacy": "jest --runInBand", "test:migrated": "vitest run"},
+  "devDependencies": {"jest": "29.7.0", "jest-environment-jsdom": "29.7.0", "vitest": "1.6.1", "jsdom": "24.1.0"}
+}

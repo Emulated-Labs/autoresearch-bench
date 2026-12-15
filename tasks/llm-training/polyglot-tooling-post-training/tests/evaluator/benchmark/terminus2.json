@@ -1,0 +1,19 @@
+{
+ "harbor": "0.25.0",
+ "agent": "harbor.agents.terminus_2.Terminus2",
+ "source": "TerminalWorld (arXiv 2605.22535) Appendix D.1: \"All Terminus-2 trials share a fixed set of agent-level parameters, read from the Terminus2.__init__ defaults\", written out because Harbor's defaults move between releases",
+ "settings": {
+  "parser_name": "json",
+  "temperature": 0.7,
+  "reasoning_effort": null,
+  "max_thinking_tokens": null,
+  "interleaved_thinking": false,
+  "enable_summarize": true,
+  "proactive_summarization_threshold": 8000,
+  "max_turns": null,
+  "tmux_pane_width": 160,
+  "tmux_pane_height": 40,
+  "record_terminal_session": false
+ },
+ "notes": "temperature is sent by Terminus-2 and recorded; the checkpoint decodes with its own generation_config.json (the judge's rule for every checkpoint). record_terminal_session is off: the paper's runs record with asciinema, which nothing scores."
+}

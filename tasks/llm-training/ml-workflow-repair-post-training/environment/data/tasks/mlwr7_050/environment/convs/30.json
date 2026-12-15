@@ -1,0 +1,206 @@
+{
+  "turns": [
+    {
+      "user": "Use the required word café. Use the required word café.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "café"
+        },
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "café"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule. Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        },
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber_orbit",
+          "regenerated": true
+        },
+        {
+          "text": "１２ steps",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word moss.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "moss"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "a modest answer",
+          "regenerated": true
+        },
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule. Replace the current rule with the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        },
+        {
+          "op": "replace",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "café, then moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word café. Replace the current rule with the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "café"
+        },
+        {
+          "op": "replace",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "the amber light",
+          "regenerated": true
+        },
+        {
+          "text": "amber in the quiet room",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the lowercase rule.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café\nquiet",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

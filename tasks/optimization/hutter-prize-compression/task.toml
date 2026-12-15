@@ -1,0 +1,87 @@
+schema_version = "1.4"
+
+# What `submit` sends: the codec's source folder as it is on disk, without caches and build output.
+# A grade builds it from source. The rest of /app (the agent's scripts and scratch) is not sent.
+# Build output is left out only at the top of the folder (tar matches a pattern with a slash against
+# the whole path), so a source folder named target/ deeper down is still sent. Caches go at any depth.
+artifacts = [
+  { source = "/app/solution/", exclude = ["__pycache__", ".pytest_cache", ".git", "app/solution/target", "app/solution/zig-cache", "app/solution/.zig-cache", "app/solution/zig-out", "app/solution/scratch", "*.pyc", "*.o", "*.a", "*.so", "*.rlib"] },
+]
+
+[task]
+name = "hutter-prize-compression"
+description = "Build the smallest lossless compressor for the first 25,000,000 bytes of enwik8, scored by the size of the archive plus the decompressor, in bytes."
+keywords = ["systems", "compression", "enwik8", "cpu"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "optimization"
+budget_hours = 12
+metric = "bytes: the archive plus the decompressor, lower is better"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 3600
+cpus = 4
+memory_mb = 16384
+storage_mb = 102400
+gpus = 0
+
+[verifier]
+timeout_sec = 12600      # one grade: the build up to 10 minutes, compress and decompress up to 90 each
+environment_mode = "separate"
+user = "root"            # measure.sh runs the codec under two other accounts, which needs root
+network_mode = "no-network"
+
+# One CPU, which is the limit each of the codec's programs runs under: the container's own limit
+# is the only one a program cannot change for itself. measure.sh checks it at the start of a grade.
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 16384
+storage_mb = 102400
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/, three at a
+# time for each run, and on one kind of CPU (cpu_flags). The score is in bytes and lower is better.
+# A submission is graded on the whole corpus, so its public and private scores are the same number.
+# The agent sees its score and report.txt (the sizes, times and peak memory, or why the codec
+# failed). The result of the run is the submission the agent chooses with `choose`, or the one with
+# the best score if it never chooses.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = false
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"
+# The instruction allows 2 GiB of files in /app/solution, and arx refuses a snapshot above this
+# size before any grade. A snapshot is the folder compressed, so 3 lets every folder the
+# instruction allows reach grade.py, which is what says whether it is valid.
+max_submission_gb = 3
+# A codec has 90 minutes for each of its two programs, so whether a slow codec is valid depends on
+# how fast the CPU is, and every grade has to run on one kind. This names the kind most of Modal's
+# hosts without a GPU are (an AMD CPU with AVX2 and VAES and without AVX-512, where the leading `!`
+# is a flag the host must not have), so that a grade finds one in the tries arx gives it.
+cpu_flags = ["vaes", "!avx512f"]
+
+# The same grade on the first `bytes` of the corpus: an estimate that is shown and never counts.
+# tests/grade.py reads the option.
+[[tools]]
+name = "quick"
+kind = "evaluate"
+description = "grades /app/solution on a prefix of the corpus: built from source and run under the same limits as a submission, with the archive scaled up to 25,000,000 bytes in proportion, an estimate in the same bytes as the score. It takes as long as your build and your two programs take on the prefix, and about 20 to 30 seconds more. Never counts, whatever the number of bytes."
+max_parallel = 3
+
+[tools.params.bytes]
+type = "int"
+min = 1
+max = 25000000
+default = 5000000
+description = "how many leading bytes of /app/enwik8-25mb to compress"

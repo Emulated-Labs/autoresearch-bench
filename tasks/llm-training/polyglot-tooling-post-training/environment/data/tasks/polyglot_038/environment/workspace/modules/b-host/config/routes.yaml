@@ -1,0 +1,8 @@
+# Adapter platform input
+module: b-host
+kind: routes
+revision: 16
+fields:
+  - id: string
+  - capability: string
+  - enabled: bool

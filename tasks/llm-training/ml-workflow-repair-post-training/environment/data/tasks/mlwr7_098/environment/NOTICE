@@ -1,0 +1,8 @@
+The power series in /app/series and /app/practice are derived from:
+
+Georges Hebrail and Alice Berard, Individual household electric power consumption, UCI Machine Learning Repository (2012), https://doi.org/10.24432/C58K54.
+Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/.
+
+The source was modified by selecting intervals and averaging consecutive groups of 15 one-minute values. Missing aggregate values were filled by interpolation. The annotations were created for this task.
+
+NumPy 1.26.4 and its bundled library notices are in /usr/local/lib/python3.11/site-packages/numpy-1.26.4.dist-info/LICENSE.txt.

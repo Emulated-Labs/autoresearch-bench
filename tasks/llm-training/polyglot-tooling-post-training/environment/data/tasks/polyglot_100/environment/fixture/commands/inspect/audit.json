@@ -1,0 +1,9 @@
+{
+  "name": "audit",
+  "owner": "inspect",
+  "summary": "Audit a channel record",
+  "requires": [
+    "attach"
+  ],
+  "enabled": true
+}

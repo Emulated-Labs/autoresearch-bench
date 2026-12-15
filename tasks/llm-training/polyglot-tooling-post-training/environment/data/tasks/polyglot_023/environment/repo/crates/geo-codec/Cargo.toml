@@ -1,0 +1,11 @@
+[package]
+name = "geo-codec"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+geo-geometry = { version = "0.1.0", path = "../geo-geometry", default-features = true, features = ["serde"] }
+
+[features]
+compact = []

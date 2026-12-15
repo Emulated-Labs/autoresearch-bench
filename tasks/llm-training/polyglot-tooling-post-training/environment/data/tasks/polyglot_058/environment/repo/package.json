@@ -1,0 +1,11 @@
+{
+  "name": "shipyard-workspace",
+  "private": true,
+  "version": "1.4.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "release": "node scripts/release.js"
+  }
+}

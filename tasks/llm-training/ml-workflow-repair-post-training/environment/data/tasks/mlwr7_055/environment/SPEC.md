@@ -1,0 +1,8 @@
+# Deduplication procedure
+
+1. Normalize each text with Unicode NFKC, then Python `str.lower`. Replace every character in `string.punctuation` with a space; split on whitespace and join the tokens with single spaces. For example, `A, B!` normalizes to `a b`. Length means the Python character count of this normalized text.
+2. A text with fewer than five tokens has no edges. Otherwise, its shingles are the distinct consecutive five-token strings, joined by single spaces. For example, `a b c d e f` has shingles `a b c d e` and `b c d e f`.
+3. Encode each shingle as UTF-8 and update a `datasketch.MinHash(num_perm=128, seed=1)`. Insert the signatures into `datasketch.MinHashLSH(num_perm=128, params=(32, 4))`. Two documents are candidates if they share a band. For example, identical shingle sets produce identical signatures and are candidates.
+4. Retain a candidate edge if its exact shingle-set Jaccard similarity is at least 4/5: intersection size divided by union size. For example, intersection 4 and union 5 qualifies.
+5. Form connected components of retained edges, including isolated documents. For example, edges A–B and B–C place A, B and C together even if A–C is absent.
+6. In each component, keep the smallest protected ID if any are protected; otherwise keep the document with the longest normalized text, breaking length ties by smallest numeric ID. Drop the other IDs. For example, protected IDs 8 and 12 take precedence over an unprotected longer document, and 8 is kept. Without protected IDs, if IDs 3 and 5 have normalized lengths 20 and 25, keep 5; if both lengths are 25, keep 3.

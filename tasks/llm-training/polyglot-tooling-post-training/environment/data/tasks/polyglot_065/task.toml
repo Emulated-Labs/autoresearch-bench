@@ -1,0 +1,46 @@
+name = "mixed-edition-release-plan"
+submit_paths = ["/app/answer.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+name = "mixed-edition-release-plan"
+benchmark = "repository-operations"
+family = "workspace-monorepo"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://www.rust-lang.org/; https://www.debian.org/"
+source_license = "MIT OR Apache-2.0; Debian packages carry individual licenses"
+data_license = "MIT"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10000
+gpus = 0
+allow_internet = false
+
+[solution]
+timeout_sec = 120
+
+[verifier.reward]
+reward_type = "bounded_continuous"

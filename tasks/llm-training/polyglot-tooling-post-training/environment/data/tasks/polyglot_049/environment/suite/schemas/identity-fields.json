@@ -1,0 +1,39 @@
+{
+  "target": "identity",
+  "operations": [
+    {
+      "id": "GetOAuthToken",
+      "verb": "get",
+      "resource": "token",
+      "alias": "token"
+    },
+    {
+      "id": "DeleteAPIKey",
+      "verb": "delete",
+      "resource": "api-key",
+      "alias": "revoke_key"
+    },
+    {
+      "id": "ListUsers",
+      "verb": "get",
+      "resource": "user"
+    }
+  ],
+  "fields": [
+    {
+      "name": "user_id",
+      "wire": "userId",
+      "optional": false
+    },
+    {
+      "name": "api_key",
+      "wire": "apiKey",
+      "optional": true
+    },
+    {
+      "name": "request_id",
+      "wire": "requestID",
+      "optional": true
+    }
+  ]
+}

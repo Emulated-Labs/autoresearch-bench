@@ -1,0 +1,8 @@
+# job 8812, commit 3f9c2ab (pnpm spike branch), pnpm 10.18.3, node 22
+$ pnpm install --lockfile-only
+Scope: all 13 workspace projects
+Progress: resolved 1, reused 0, downloaded 0, added 0
+/work/packages/sdk-node:
+ ERR_PNPM_FETCH_404  GET https://registry.npmjs.org/@tracelit%2Fprotocol: Not Found - 404
+This error happened while installing the dependencies of @tracelit/core@1.4.0
+@tracelit/protocol is not in the npm registry, or you have no permission to fetch it.

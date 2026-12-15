@@ -1,0 +1,9 @@
+{
+  "name": "describe",
+  "owner": "bridge",
+  "summary": "Describe a channel record",
+  "requires": [
+    "close"
+  ],
+  "enabled": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "inspect",
+  "owner": "stream",
+  "summary": "Inspect a channel record",
+  "requires": [
+    "close",
+    "audit",
+    "forget"
+  ],
+  "enabled": true
+}

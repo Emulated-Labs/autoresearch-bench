@@ -1,0 +1,52 @@
+name = "onnx-shape-chain-fold"
+submit_paths = ["/app/out/model_static.onnx"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/model_static.onnx"]
+
+[metadata]
+benchmark = "graph-surgery"
+family = "static-shapes"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://huggingface.co/Xenova/pythia-70m/tree/81473e94735595de46f20df6446c5d8b513f4a99"
+source_license = "Apache-2.0"
+software = "ONNX 1.17.0 (https://github.com/onnx/onnx, Apache-2.0); ONNX Runtime 1.19.2 (https://github.com/microsoft/onnxruntime, MIT); NumPy 1.26.4 (https://numpy.org, BSD-3-Clause); Python 3.11.11 (https://python.org, PSF-2.0); other Python dependencies and Debian packages are listed in attribution/ATTRIBUTION.md"
+
+dependencies = [
+  "Protocol Buffers 5.29.5: https://github.com/protocolbuffers/protobuf, BSD-3-Clause",
+  "packaging 24.2: https://github.com/pypa/packaging, Apache-2.0 OR BSD-2-Clause",
+  "SymPy 1.13.3: https://github.com/sympy/sympy, BSD-3-Clause",
+  "mpmath 1.3.0: https://github.com/mpmath/mpmath, BSD-3-Clause",
+  "FlatBuffers 24.3.25: https://github.com/google/flatbuffers, Apache-2.0",
+  "coloredlogs 15.0.1: https://github.com/xolox/python-coloredlogs, MIT",
+  "humanfriendly 10.0: https://github.com/xolox/python-humanfriendly, MIT",
+  "Debian packages: https://sources.debian.org/, licenses in /usr/share/doc"
+]
+
+[agent]
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 300
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0

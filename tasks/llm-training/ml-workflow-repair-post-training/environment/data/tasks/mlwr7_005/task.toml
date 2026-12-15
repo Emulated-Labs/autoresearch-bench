@@ -1,0 +1,40 @@
+name = "multilingual-normalization"
+submit_paths = ["/app/out/normalized.jsonl"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/normalized.jsonl"]
+
+[metadata]
+benchmark = "polyglot-operations"
+family = "data-pipelines"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "MASSIVE 1.1, https://github.com/alexa/massive, CC-BY-4.0; ICU https://icu.unicode.org/, Unicode-3.0; PyICU https://gitlab.pyicu.org/main/pyicu, MIT; Debian https://www.debian.org/, various free licenses"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 2048
+gpus = 0
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 60
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 2048
+gpus = 0

@@ -1,0 +1,65 @@
+schema_version = "1.4"
+
+# What `submit` sends: the checkpoint folder (the weights and policy.json, at most 4 MiB). The rest
+# of /app (the agent's training code, generated images and other checkpoints) stays on its machine.
+artifacts = [{ source = "/app/checkpoint/" }]
+
+[task]
+name = "cell-labeling-computer-use"
+description = "Train a fixed 827,272-parameter vision-language policy from scratch to label every cell in microscopy images up to 1024 pixels per side through a screenshot-driven labeling app, one command per step, scored by instance mAP on 12 hidden images with a public and a private half."
+keywords = ["computer-use", "cell-segmentation", "microscopy", "vision-language", "policy-training", "from-scratch"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "llm-training"
+budget_hours = 12
+metric = "mean over the six groups of the instance mAP of the group's hidden image, with strict IoU thresholds 0.50 to 0.95, on the public and on the private half of the 12 hidden images"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 7200
+cpus = 8
+memory_mb = 65536
+storage_mb = 131072
+gpus = 1
+gpu_types = ["H100"]
+
+[verifier]
+# One grade. grade.py ends the evaluation of the 12 images as invalid when it reaches 240 minutes
+# (14,400 s, evaluation_time_limit_seconds in tests/evaluator/contract.json), and the 15 minutes
+# above that are for the grader's own work around it (README.md, "How long a grade takes").
+timeout_sec = 15300
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 4
+memory_mb = 32768
+storage_mb = 65536
+gpus = 1
+gpu_types = ["H100"]
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ on one
+# H100, three at a time for each run. The 12 hidden images stay in that image and never reach the
+# agent's container. They are split into a public and a private half, one image of each group in
+# each (tests/grade.py, public_ids). The agent sees its public score and report.txt. The result of
+# the run is the private score of the submission the agent chooses with `choose`, or of the one with
+# the best public score if it never chooses.
+[judge]
+location = "modal"
+cpu_flags = ["vaes", "!avx512f"]  # one kind of grading CPU, the agent's own (AMD family 25 model 1): the time limit counts time spent on it
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+agent_submits = true
+max_parallel = 3
+shown_file = "report.txt"

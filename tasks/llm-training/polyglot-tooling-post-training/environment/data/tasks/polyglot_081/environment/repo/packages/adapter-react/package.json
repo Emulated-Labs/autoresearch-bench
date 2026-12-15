@@ -1,0 +1,25 @@
+{
+  "name": "@tracelit/adapter-react",
+  "version": "2.1.0",
+  "license": "Apache-2.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "publishConfig": {
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "node --test dist"
+  },
+  "dependencies": {
+    "@tracelit/sdk-browser": "workspace:~"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

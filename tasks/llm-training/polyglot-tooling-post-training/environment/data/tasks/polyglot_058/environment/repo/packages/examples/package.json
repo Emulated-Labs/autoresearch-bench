@@ -1,0 +1,13 @@
+{
+  "name": "@shipyard/examples",
+  "version": "1.4.0",
+  "description": "Deployment toolkit examples",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ]
+}

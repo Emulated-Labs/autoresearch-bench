@@ -1,0 +1,41 @@
+name = "shipyard-release-inventory"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "release-cartography"
+family = "published-artifact"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://nodejs.org/ (MIT); https://www.debian.org/ (various free licenses); original fixtures (MIT)"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+
+[reward]
+reward_type = "bounded_continuous"

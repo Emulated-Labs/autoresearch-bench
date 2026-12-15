@@ -1,0 +1,35 @@
+{
+  "center_rewards_coefficient": 0.04,
+  "log_history": [
+    {
+      "step": 1,
+      "eval_accuracy": 0.5375,
+      "eval_loss": 1.017082842076764
+    },
+    {
+      "step": 2,
+      "eval_accuracy": 0.525,
+      "eval_loss": 1.03595379392607
+    },
+    {
+      "step": 3,
+      "eval_accuracy": 0.525,
+      "eval_loss": 1.0531059364992073
+    },
+    {
+      "step": 4,
+      "eval_accuracy": 0.5375,
+      "eval_loss": 1.0670804651047203
+    },
+    {
+      "step": 5,
+      "eval_accuracy": 0.540625,
+      "eval_loss": 1.076398321851486
+    },
+    {
+      "step": 6,
+      "eval_accuracy": 0.540625,
+      "eval_loss": 1.0811285990915778
+    }
+  ]
+}

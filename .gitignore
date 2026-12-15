@@ -1,0 +1,11 @@
+# Local clutter only. Tasks keep their own .gitignore files for what they build; nothing here may
+# match a file a task ships (make_ar_bench_public.py checks that).
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,42 @@
+reward_type = "bounded_continuous"
+name = "atlas-feature-plan"
+submit_paths = ["/app/answer.json"]
+version = "1.0"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "workspace-integrity"
+family = "workspace-monorepo"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source_url = "https://github.com/rust-lang/cargo"
+source_license = "MIT OR Apache-2.0"
+data_license = "MIT"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 20000
+gpus = 0
+allow_internet = false
+
+[reward]
+reward_type = "bounded_continuous"

@@ -1,0 +1,9 @@
+{
+  "name": "join",
+  "owner": "channel",
+  "summary": "Join a channel record",
+  "requires": [
+    "follow"
+  ],
+  "enabled": true
+}

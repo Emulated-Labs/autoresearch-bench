@@ -1,0 +1,8 @@
+# Adapter platform input
+module: g-bundle
+kind: bundle
+revision: 18
+fields:
+  - id: string
+  - capability: string
+  - enabled: bool

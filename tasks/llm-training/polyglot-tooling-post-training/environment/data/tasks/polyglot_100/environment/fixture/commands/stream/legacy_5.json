@@ -1,0 +1,7 @@
+{
+  "name": "drain",
+  "owner": "stream",
+  "summary": "Obsolete descriptor",
+  "requires": [],
+  "enabled": false
+}

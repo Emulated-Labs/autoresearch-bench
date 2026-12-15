@@ -1,0 +1,14 @@
+crop_code,label
+C00,barley
+C01,beans
+C02,maize
+C03,oats
+C04,peas
+C05,potato
+C06,rapeseed
+C07,rye
+C08,soy
+C09,sunflower
+C10,wheat
+C11,grass
+X,ignore

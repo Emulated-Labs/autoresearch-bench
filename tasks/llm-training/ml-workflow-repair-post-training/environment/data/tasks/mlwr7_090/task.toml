@@ -1,0 +1,47 @@
+name = "weights-manifest-decode"
+submit_paths = ["/app/out/weights.safetensors"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/weights.safetensors"]
+
+[metadata]
+benchmark = "artifact-recovery"
+family = "model-artifacts"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://storage.googleapis.com/tfjs-models/tfjs/mobilenet_v1_0.25_224/model.json"
+source_license = "Apache-2.0"
+source_manifest_sha256 = "d14c680e069d74143e3771c291cf3fd153ee88b6ea9ee44bfaf84e2008ded44e"
+source_shards_sha256 = "8ca6f242fe695f47eb0dd8607e697cc6c2a3e39554b17a4433c3b0f601b2d662"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+
+[solution]
+timeout_sec = 120
+
+[reward]
+type = "bounded_continuous"

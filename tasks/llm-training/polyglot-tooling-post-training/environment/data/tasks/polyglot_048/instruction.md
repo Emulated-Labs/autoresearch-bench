@@ -1,0 +1,5 @@
+Repair the dependency edges in `/app/workspace` so the three adapters declare the features they actually use on their core dependency edges, without enabling unrelated features. The workspace was switched to Cargo resolver 2; determine how this changes its feature graphs.
+
+Write `/app/answer.json` as a JSON array ordered by package name, with one object for each workspace package. Each object must contain the keys `package`, `legacy`, `migrated`, `retained`, and `compatible`. For each package, run `cargo tree -p PACKAGE -e features --prefix none --format '{p} {f}'` on the original workspace under resolver 1 and on the repaired workspace under resolver 2. Each graph is the sorted unique list of output lines after removing the absolute directory in parentheses, including lines ending in `(*)`. `retained` is the sorted list of core features that occur in both graphs. `compatible` is true exactly when the graphs are equal.
+
+Cargo and the workspace are provided offline. Time limit: 30 minutes. Machine: 2 CPU cores, 4096 MB memory, no GPU; no internet access.

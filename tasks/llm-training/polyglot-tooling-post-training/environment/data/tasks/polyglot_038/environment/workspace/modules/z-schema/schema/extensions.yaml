@@ -1,0 +1,8 @@
+# Adapter platform input
+module: z-schema
+kind: extensions
+revision: 19
+fields:
+  - id: string
+  - capability: string
+  - enabled: bool

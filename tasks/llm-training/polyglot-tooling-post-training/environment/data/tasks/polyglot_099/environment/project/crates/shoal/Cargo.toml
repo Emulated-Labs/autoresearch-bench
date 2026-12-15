@@ -1,0 +1,6 @@
+[package]
+name = "shoal-parse"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+include = ["src/**", "build.rs", "Cargo.toml", "README.md"]

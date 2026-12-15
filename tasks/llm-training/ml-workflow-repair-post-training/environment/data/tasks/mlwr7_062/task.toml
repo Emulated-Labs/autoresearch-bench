@@ -1,0 +1,33 @@
+name = "release-values"
+submit_paths = ["/app/out/effective.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/effective.json"]
+[metadata]
+benchmark = "operations-state"
+family = "deployment-configuration"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Helm v3.16.4 https://github.com/helm/helm/tree/v3.16.4 (Apache-2.0); Debian https://www.debian.org/ (multiple free licenses); original task fixtures (MIT)"
+[verifier]
+timeout_sec = 120
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"

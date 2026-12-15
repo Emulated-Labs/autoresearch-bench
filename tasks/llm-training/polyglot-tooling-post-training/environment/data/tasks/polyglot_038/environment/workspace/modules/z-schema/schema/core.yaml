@@ -1,0 +1,8 @@
+# Adapter platform input
+module: z-schema
+kind: core
+revision: 18
+fields:
+  - id: string
+  - capability: string
+  - enabled: bool

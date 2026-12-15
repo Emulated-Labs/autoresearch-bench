@@ -1,0 +1,156 @@
+{
+  "turns": [
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "amber in the quiet room",
+          "regenerated": true
+        },
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "amber_orbit",
+          "regenerated": true
+        },
+        {
+          "text": "one two three four five six seven",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber in the quiet room",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "１２ steps",
+          "regenerated": true
+        },
+        {
+          "text": "café\nquiet",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with a limit of 4 words.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "max_words",
+          "value": 4
+        }
+      ],
+      "assistant": [
+        {
+          "text": "a modest answer",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the lowercase rule.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber in the quiet room",
+          "regenerated": true
+        },
+        {
+          "text": "１２ steps",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": true
+        },
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the required word naïve.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "keyword",
+          "value": "naïve"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

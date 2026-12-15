@@ -1,0 +1,37 @@
+name = "checkpoint-alignment"
+submit_paths = ["/app/out/alignment.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/alignment.json"]
+
+[metadata]
+benchmark = "model-state-forensics"
+family = "checkpoint-alignment"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/facebookresearch/detectron2/tree/d1e04565d3bec8719335b88be9e9b961bf3ec464; https://download.pytorch.org/models/resnet18-f37072fd.pth"
+source_license = "Apache-2.0; BSD-3-Clause"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+
+[solution]
+timeout_sec = 1800
+

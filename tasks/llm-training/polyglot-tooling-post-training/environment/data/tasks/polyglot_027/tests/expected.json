@@ -1,0 +1,252 @@
+{
+  "operations": [
+    {
+      "operation": "Command01",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/summary.graphql",
+          "sha256": "f4e1ef77e742d9d092c7f9f1138b2116da5ca88fc6da54ca567259db673c1bb0"
+        },
+        {
+          "path": "packages/sdk/operations/op01.graphql",
+          "sha256": "e37b7ffc4479298e8a3ca3f40e337995727470d6877e8fb7088dde3f13f1353a"
+        }
+      ],
+      "hash": "1269f369cba2fcbc3e27a0dea17d313f709cdc18c691a9667a6416e6caff6e58"
+    },
+    {
+      "operation": "Command02",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/route.graphql",
+          "sha256": "8739594a2e638a49295eb92ade53034f22665d5ac4d758c8b266af0aefbd5743"
+        },
+        {
+          "path": "packages/sdk/operations/op02.graphql",
+          "sha256": "f8a8f9aa14e3c099f7b83350720286658ad055feeb73ff9da286c23d12d724b4"
+        }
+      ],
+      "hash": "ace493fb31c5e88f297bebcba41ed767868fa11d9fecd0fb8559cf2e38e80d61"
+    },
+    {
+      "operation": "Command03",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/identity.graphql",
+          "sha256": "d2f4640169a6ee5d3d46f56f7c8616994c859bcf54204060d736291eea350796"
+        },
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/route.graphql",
+          "sha256": "8739594a2e638a49295eb92ade53034f22665d5ac4d758c8b266af0aefbd5743"
+        },
+        {
+          "path": "packages/fragments-voyage/voyage.graphql",
+          "sha256": "0c8f7541eae7c1266da54d58bde3e578f16d352540a854d3a06029b0b780aed8"
+        },
+        {
+          "path": "packages/sdk/operations/op03.graphql",
+          "sha256": "adafa4d167877f3a975831456a50f9e9a59b12c9dc40705da4ba1c848dad89ec"
+        }
+      ],
+      "hash": "5191d4b8001f4f807d7508a1af2f550180168df771f6be0b30bf0e46249f3f01"
+    },
+    {
+      "operation": "Command04",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/summary.graphql",
+          "sha256": "f4e1ef77e742d9d092c7f9f1138b2116da5ca88fc6da54ca567259db673c1bb0"
+        },
+        {
+          "path": "packages/sdk/operations/op04.graphql",
+          "sha256": "2adfd756a9578be35b4051f5a6c693d91ef7d118282122f305b9aecf5768b410"
+        }
+      ],
+      "hash": "337262b1ca319a115615f9fee87497ae3ddd5feced93c0497619a6c9b21fcdca"
+    },
+    {
+      "operation": "Command05",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/route.graphql",
+          "sha256": "8739594a2e638a49295eb92ade53034f22665d5ac4d758c8b266af0aefbd5743"
+        },
+        {
+          "path": "packages/sdk/operations/op05.graphql",
+          "sha256": "aa5cdf7b445ecfea6b6ec80056b56fcf9233c7e86f94277497c543505bcc47a7"
+        }
+      ],
+      "hash": "74d4382a79a853731b7727da6fcce6662baf3a24e918599dea35dbb22cb7cc4c"
+    },
+    {
+      "operation": "Command06",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/identity.graphql",
+          "sha256": "d2f4640169a6ee5d3d46f56f7c8616994c859bcf54204060d736291eea350796"
+        },
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/route.graphql",
+          "sha256": "8739594a2e638a49295eb92ade53034f22665d5ac4d758c8b266af0aefbd5743"
+        },
+        {
+          "path": "packages/fragments-voyage/voyage.graphql",
+          "sha256": "0c8f7541eae7c1266da54d58bde3e578f16d352540a854d3a06029b0b780aed8"
+        },
+        {
+          "path": "packages/sdk/operations/op06.graphql",
+          "sha256": "b05769f6b77325379c9f3294b530c7243b2e0320452d03a59de48366d80cdbeb"
+        }
+      ],
+      "hash": "22fa96a3c1e5e6367a03815a4b28f67df839c2ca437caa5904bd72786757e004"
+    },
+    {
+      "operation": "Command07",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/summary.graphql",
+          "sha256": "f4e1ef77e742d9d092c7f9f1138b2116da5ca88fc6da54ca567259db673c1bb0"
+        },
+        {
+          "path": "packages/sdk/operations/op07.graphql",
+          "sha256": "6a51cc364991f89b245c727abca40d78e218baac48841abb9b5cc8a2431fdf8a"
+        }
+      ],
+      "hash": "6a4e1bff7063949059bea8cc2a29536cc83a41def021b5b816da7e6f89a650df"
+    },
+    {
+      "operation": "Command08",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/route.graphql",
+          "sha256": "8739594a2e638a49295eb92ade53034f22665d5ac4d758c8b266af0aefbd5743"
+        },
+        {
+          "path": "packages/sdk/operations/op08.graphql",
+          "sha256": "a873620905d0160b81b1efc283e1b2ad39363ef431d614d3e673513d6084bc11"
+        }
+      ],
+      "hash": "d88f97e4188ae76aa409521fd5e2706b5d4c4308c4d3cd4369f0903375912c76"
+    },
+    {
+      "operation": "Command09",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/identity.graphql",
+          "sha256": "d2f4640169a6ee5d3d46f56f7c8616994c859bcf54204060d736291eea350796"
+        },
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/route.graphql",
+          "sha256": "8739594a2e638a49295eb92ade53034f22665d5ac4d758c8b266af0aefbd5743"
+        },
+        {
+          "path": "packages/fragments-voyage/voyage.graphql",
+          "sha256": "0c8f7541eae7c1266da54d58bde3e578f16d352540a854d3a06029b0b780aed8"
+        },
+        {
+          "path": "packages/sdk/operations/op09.graphql",
+          "sha256": "3d9b33d6a7bbb1f80b8befa2d56a076bac00ca1350a259c5a8d5f653e6fc8c64"
+        }
+      ],
+      "hash": "c7614b62880c2c5ccf1e05b16723518318f6902f6cff417494286965df8396d9"
+    },
+    {
+      "operation": "Command10",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/summary.graphql",
+          "sha256": "f4e1ef77e742d9d092c7f9f1138b2116da5ca88fc6da54ca567259db673c1bb0"
+        },
+        {
+          "path": "packages/sdk/operations/op10.graphql",
+          "sha256": "050f3465a9e9326ae651ea65a70ebcc0eebb7e7c3d26dc1a63300ecf73b9238d"
+        }
+      ],
+      "hash": "070b1ae94778dc4f50aad853ae60e6aa697162ddb92ac7ff7f33eac474f5dd70"
+    },
+    {
+      "operation": "Command11",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/route.graphql",
+          "sha256": "8739594a2e638a49295eb92ade53034f22665d5ac4d758c8b266af0aefbd5743"
+        },
+        {
+          "path": "packages/sdk/operations/op11.graphql",
+          "sha256": "c9cfec2d836b0b00300e8edfa969ae300545a0940ea01474ee61b7ce0074d876"
+        }
+      ],
+      "hash": "f73af1e076c84250121b3b7136c0cb065e15bafaa939e3f738006082fa0825c3"
+    },
+    {
+      "operation": "Command12",
+      "inputs": [
+        {
+          "path": "packages/fragments-common/identity.graphql",
+          "sha256": "d2f4640169a6ee5d3d46f56f7c8616994c859bcf54204060d736291eea350796"
+        },
+        {
+          "path": "packages/fragments-common/port.graphql",
+          "sha256": "5f88ee1c52bcffd4cca37a995e66cac141524f1f95082b841c60fa2c647ef4bd"
+        },
+        {
+          "path": "packages/fragments-voyage/route.graphql",
+          "sha256": "8739594a2e638a49295eb92ade53034f22665d5ac4d758c8b266af0aefbd5743"
+        },
+        {
+          "path": "packages/fragments-voyage/voyage.graphql",
+          "sha256": "0c8f7541eae7c1266da54d58bde3e578f16d352540a854d3a06029b0b780aed8"
+        },
+        {
+          "path": "packages/sdk/operations/op12.graphql",
+          "sha256": "4ac67f9d1822899405a20cbf7ef2149a239afe5f5116a609fa023f036bc14380"
+        }
+      ],
+      "hash": "2d3c890ff1b587c4926218b099c754f96bb6398a30533923838aef99341f56e4"
+    }
+  ]
+}

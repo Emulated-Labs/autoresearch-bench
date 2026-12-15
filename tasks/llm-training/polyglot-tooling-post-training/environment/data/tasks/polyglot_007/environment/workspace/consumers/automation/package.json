@@ -1,0 +1,10 @@
+{
+  "name": "automation",
+  "private": true,
+  "dependencies": {
+    "@relay/cli": "*",
+    "@relay/plugin-http": "*",
+    "@relay/plugin-cron": "*",
+    "@relay/plugin-sql": "*"
+  }
+}

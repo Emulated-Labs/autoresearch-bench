@@ -1,0 +1,15 @@
+{
+  "name": "@folio/indexer",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "dependencies": {
+    "@folio/parser": "1.0.0",
+    "@folio/model": "1.0.0"
+  }
+}

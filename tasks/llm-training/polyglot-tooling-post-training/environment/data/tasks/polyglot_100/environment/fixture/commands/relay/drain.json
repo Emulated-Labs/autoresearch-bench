@@ -1,0 +1,7 @@
+{
+  "name": "drain",
+  "owner": "relay",
+  "summary": "Drain a channel record",
+  "requires": [],
+  "enabled": true
+}

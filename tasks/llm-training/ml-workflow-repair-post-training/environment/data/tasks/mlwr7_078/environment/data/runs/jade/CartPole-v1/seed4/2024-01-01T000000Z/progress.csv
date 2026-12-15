@@ -1,0 +1,5 @@
+total_timesteps,ep_rew_mean
+64,97.0
+128,44.0
+192,48.0
+256,55.0

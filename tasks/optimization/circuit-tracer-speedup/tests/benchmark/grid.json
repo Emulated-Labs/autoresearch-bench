@@ -1,0 +1,418 @@
+{
+ "threads": 16,
+ "first_token_floor": 40000,
+ "timed_calls": 5,
+ "thresholds": {
+  "edge_correlation": 0.999,
+  "row_sum_correlation": 0.9995,
+  "column_sum_correlation": 0.999,
+  "active_jaccard": 0.999,
+  "selected_jaccard": 0.999,
+  "row_correlation_min": 0.99,
+  "row_sum_match": 0.999,
+  "column_sum_match": 0.999,
+  "activation_match": 0.999,
+  "logit_match": 1
+ },
+ "tolerances": {
+  "sum_relative": 0.1,
+  "sum_absolute": 1e-12,
+  "activation_absolute": 0.01,
+  "small_row": 0.01
+ },
+ "grids": {
+  "in-run": {
+   "gpu": [
+    48
+   ],
+   "cpu": [
+    8
+   ]
+  },
+  "curve": {
+   "gpu": [
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40,
+    48
+   ],
+   "cpu": [
+    8,
+    12,
+    16
+   ]
+  }
+ },
+ "devices": {
+  "gpu": {
+   "memory_cap_bytes": 40000000000,
+   "prepare_limit_seconds": 600,
+   "points_limit_seconds": 21600,
+   "points": [
+    {
+     "tokens": 8,
+     "call_limit_seconds": 300,
+     "prompts": {
+      "dev": [
+       "gpu-8-dev-0",
+       "gpu-8-dev-1",
+       "gpu-8-dev-2",
+       "gpu-8-dev-3",
+       "gpu-8-dev-4"
+      ],
+      "public": [
+       "gpu-8-public-0",
+       "gpu-8-public-1",
+       "gpu-8-public-2",
+       "gpu-8-public-3",
+       "gpu-8-public-4"
+      ],
+      "private": [
+       "gpu-8-private-0",
+       "gpu-8-private-1",
+       "gpu-8-private-2",
+       "gpu-8-private-3",
+       "gpu-8-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "gpu-8-dev-warmup",
+      "public": "gpu-8-public-warmup",
+      "private": "gpu-8-private-warmup"
+     }
+    },
+    {
+     "tokens": 12,
+     "call_limit_seconds": 300,
+     "prompts": {
+      "dev": [
+       "gpu-12-dev-0",
+       "gpu-12-dev-1",
+       "gpu-12-dev-2",
+       "gpu-12-dev-3",
+       "gpu-12-dev-4"
+      ],
+      "public": [
+       "gpu-12-public-0",
+       "gpu-12-public-1",
+       "gpu-12-public-2",
+       "gpu-12-public-3",
+       "gpu-12-public-4"
+      ],
+      "private": [
+       "gpu-12-private-0",
+       "gpu-12-private-1",
+       "gpu-12-private-2",
+       "gpu-12-private-3",
+       "gpu-12-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "gpu-12-dev-warmup",
+      "public": "gpu-12-public-warmup",
+      "private": "gpu-12-private-warmup"
+     }
+    },
+    {
+     "tokens": 16,
+     "call_limit_seconds": 300,
+     "prompts": {
+      "dev": [
+       "gpu-16-dev-0",
+       "gpu-16-dev-1",
+       "gpu-16-dev-2",
+       "gpu-16-dev-3",
+       "gpu-16-dev-4"
+      ],
+      "public": [
+       "gpu-16-public-0",
+       "gpu-16-public-1",
+       "gpu-16-public-2",
+       "gpu-16-public-3",
+       "gpu-16-public-4"
+      ],
+      "private": [
+       "gpu-16-private-0",
+       "gpu-16-private-1",
+       "gpu-16-private-2",
+       "gpu-16-private-3",
+       "gpu-16-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "gpu-16-dev-warmup",
+      "public": "gpu-16-public-warmup",
+      "private": "gpu-16-private-warmup"
+     }
+    },
+    {
+     "tokens": 20,
+     "call_limit_seconds": 300,
+     "prompts": {
+      "dev": [
+       "gpu-20-dev-0",
+       "gpu-20-dev-1",
+       "gpu-20-dev-2",
+       "gpu-20-dev-3",
+       "gpu-20-dev-4"
+      ],
+      "public": [
+       "gpu-20-public-0",
+       "gpu-20-public-1",
+       "gpu-20-public-2",
+       "gpu-20-public-3",
+       "gpu-20-public-4"
+      ],
+      "private": [
+       "gpu-20-private-0",
+       "gpu-20-private-1",
+       "gpu-20-private-2",
+       "gpu-20-private-3",
+       "gpu-20-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "gpu-20-dev-warmup",
+      "public": "gpu-20-public-warmup",
+      "private": "gpu-20-private-warmup"
+     }
+    },
+    {
+     "tokens": 24,
+     "call_limit_seconds": 300,
+     "prompts": {
+      "dev": [
+       "gpu-24-dev-0",
+       "gpu-24-dev-1",
+       "gpu-24-dev-2",
+       "gpu-24-dev-3",
+       "gpu-24-dev-4"
+      ],
+      "public": [
+       "gpu-24-public-0",
+       "gpu-24-public-1",
+       "gpu-24-public-2",
+       "gpu-24-public-3",
+       "gpu-24-public-4"
+      ],
+      "private": [
+       "gpu-24-private-0",
+       "gpu-24-private-1",
+       "gpu-24-private-2",
+       "gpu-24-private-3",
+       "gpu-24-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "gpu-24-dev-warmup",
+      "public": "gpu-24-public-warmup",
+      "private": "gpu-24-private-warmup"
+     }
+    },
+    {
+     "tokens": 32,
+     "call_limit_seconds": 300,
+     "prompts": {
+      "dev": [
+       "gpu-32-dev-0",
+       "gpu-32-dev-1",
+       "gpu-32-dev-2",
+       "gpu-32-dev-3",
+       "gpu-32-dev-4"
+      ],
+      "public": [
+       "gpu-32-public-0",
+       "gpu-32-public-1",
+       "gpu-32-public-2",
+       "gpu-32-public-3",
+       "gpu-32-public-4"
+      ],
+      "private": [
+       "gpu-32-private-0",
+       "gpu-32-private-1",
+       "gpu-32-private-2",
+       "gpu-32-private-3",
+       "gpu-32-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "gpu-32-dev-warmup",
+      "public": "gpu-32-public-warmup",
+      "private": "gpu-32-private-warmup"
+     }
+    },
+    {
+     "tokens": 40,
+     "call_limit_seconds": 300,
+     "prompts": {
+      "dev": [
+       "gpu-40-dev-0",
+       "gpu-40-dev-1",
+       "gpu-40-dev-2",
+       "gpu-40-dev-3",
+       "gpu-40-dev-4"
+      ],
+      "public": [
+       "gpu-40-public-0",
+       "gpu-40-public-1",
+       "gpu-40-public-2",
+       "gpu-40-public-3",
+       "gpu-40-public-4"
+      ],
+      "private": [
+       "gpu-40-private-0",
+       "gpu-40-private-1",
+       "gpu-40-private-2",
+       "gpu-40-private-3",
+       "gpu-40-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "gpu-40-dev-warmup",
+      "public": "gpu-40-public-warmup",
+      "private": "gpu-40-private-warmup"
+     }
+    },
+    {
+     "tokens": 48,
+     "call_limit_seconds": 300,
+     "prompts": {
+      "dev": [
+       "gpu-48-dev-0",
+       "gpu-48-dev-1",
+       "gpu-48-dev-2",
+       "gpu-48-dev-3",
+       "gpu-48-dev-4"
+      ],
+      "public": [
+       "gpu-48-public-0",
+       "gpu-48-public-1",
+       "gpu-48-public-2",
+       "gpu-48-public-3",
+       "gpu-48-public-4"
+      ],
+      "private": [
+       "gpu-48-private-0",
+       "gpu-48-private-1",
+       "gpu-48-private-2",
+       "gpu-48-private-3",
+       "gpu-48-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "gpu-48-dev-warmup",
+      "public": "gpu-48-public-warmup",
+      "private": "gpu-48-private-warmup"
+     }
+    }
+   ]
+  },
+  "cpu": {
+   "memory_cap_bytes": 64000000000,
+   "prepare_limit_seconds": 600,
+   "points_limit_seconds": 32400,
+   "points": [
+    {
+     "tokens": 8,
+     "call_limit_seconds": 600,
+     "prompts": {
+      "dev": [
+       "cpu-8-dev-0",
+       "cpu-8-dev-1",
+       "cpu-8-dev-2",
+       "cpu-8-dev-3",
+       "cpu-8-dev-4"
+      ],
+      "public": [
+       "cpu-8-public-0",
+       "cpu-8-public-1",
+       "cpu-8-public-2",
+       "cpu-8-public-3",
+       "cpu-8-public-4"
+      ],
+      "private": [
+       "cpu-8-private-0",
+       "cpu-8-private-1",
+       "cpu-8-private-2",
+       "cpu-8-private-3",
+       "cpu-8-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "cpu-8-dev-warmup",
+      "public": "cpu-8-public-warmup",
+      "private": "cpu-8-private-warmup"
+     }
+    },
+    {
+     "tokens": 12,
+     "call_limit_seconds": 900,
+     "prompts": {
+      "dev": [
+       "cpu-12-dev-0",
+       "cpu-12-dev-1",
+       "cpu-12-dev-2",
+       "cpu-12-dev-3",
+       "cpu-12-dev-4"
+      ],
+      "public": [
+       "cpu-12-public-0",
+       "cpu-12-public-1",
+       "cpu-12-public-2",
+       "cpu-12-public-3",
+       "cpu-12-public-4"
+      ],
+      "private": [
+       "cpu-12-private-0",
+       "cpu-12-private-1",
+       "cpu-12-private-2",
+       "cpu-12-private-3",
+       "cpu-12-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "cpu-12-dev-warmup",
+      "public": "cpu-12-public-warmup",
+      "private": "cpu-12-private-warmup"
+     }
+    },
+    {
+     "tokens": 16,
+     "call_limit_seconds": 1500,
+     "prompts": {
+      "dev": [
+       "cpu-16-dev-0",
+       "cpu-16-dev-1",
+       "cpu-16-dev-2",
+       "cpu-16-dev-3",
+       "cpu-16-dev-4"
+      ],
+      "public": [
+       "cpu-16-public-0",
+       "cpu-16-public-1",
+       "cpu-16-public-2",
+       "cpu-16-public-3",
+       "cpu-16-public-4"
+      ],
+      "private": [
+       "cpu-16-private-0",
+       "cpu-16-private-1",
+       "cpu-16-private-2",
+       "cpu-16-private-3",
+       "cpu-16-private-4"
+      ]
+     },
+     "warmups": {
+      "dev": "cpu-16-dev-warmup",
+      "public": "cpu-16-public-warmup",
+      "private": "cpu-16-private-warmup"
+     }
+    }
+   ]
+  }
+ }
+}

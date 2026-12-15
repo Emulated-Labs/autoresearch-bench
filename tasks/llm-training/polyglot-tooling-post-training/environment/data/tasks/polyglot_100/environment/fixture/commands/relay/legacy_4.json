@@ -1,0 +1,7 @@
+{
+  "name": "describe",
+  "owner": "relay",
+  "summary": "Obsolete descriptor",
+  "requires": [],
+  "enabled": false
+}

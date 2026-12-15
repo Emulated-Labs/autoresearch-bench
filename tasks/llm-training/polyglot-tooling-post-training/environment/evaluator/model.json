@@ -1,0 +1,22 @@
+{
+  "name": "qwen35_9b",
+  "family": "qwen35-9b",
+  "inference_adapter": "xml",
+  "decode": {
+    "stop": [
+      "<|im_end|>",
+      "<|endoftext|>"
+    ],
+    "thinking": true,
+    "max_new_tokens_floor": 129024,
+    "template_kwargs": {
+      "enable_thinking": true
+    },
+    "max_model_len": 131072,
+    "continue_final_message": false
+  },
+  "chat_template": "chat_template.jinja",
+  "tool_chat_template": null,
+  "template_bos": true,
+  "max_checkpoint_gib": 51
+}

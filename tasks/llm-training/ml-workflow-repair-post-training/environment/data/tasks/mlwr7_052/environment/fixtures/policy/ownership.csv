@@ -1,0 +1,13 @@
+project_name,team,valid_from
+atlas,cedar,2025-01-01 00:00:00
+atlas,maple,2025-01-01 02:00:00
+beacon,maple,2025-01-01 00:00:00
+beacon,willow,2025-01-01 02:00:00
+cinder,willow,2025-01-01 00:00:00
+cinder,cedar,2025-01-01 02:00:00
+delta,cedar,2025-01-01 00:00:00
+delta,maple,2025-01-01 02:00:00
+ember,maple,2025-01-01 00:00:00
+ember,willow,2025-01-01 02:00:00
+fable,willow,2025-01-01 00:00:00
+fable,cedar,2025-01-01 02:00:00

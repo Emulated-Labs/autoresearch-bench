@@ -1,0 +1,1 @@
+fragment PortFields on Port { id name country }

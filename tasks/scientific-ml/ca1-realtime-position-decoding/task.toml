@@ -1,0 +1,64 @@
+schema_version = "1.4"
+
+# What `submit` sends: the decoder's folder, every file in it. A grade runs run.sh from a copy of
+# it. The rest of /app (the agent's training code and scratch) is not sent.
+artifacts = [
+  { source = "/app/solution/", exclude = [".git", "__pycache__"] },
+]
+
+[task]
+name = "ca1-realtime-position-decoding"
+description = "Decode a mouse's position in real time from raw two-plane calcium imaging of hippocampal CA1 on a new day, from a full labeled session recorded days earlier plus the new day's first minutes of imaging without tracking."
+keywords = ["neuroscience", "calcium-imaging", "hippocampus", "neural-decoding", "cross-session", "representational-drift", "online", "real-time"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "the median position error in cm over the scored frames, lower is better: the dev stretch of day B, to minute 15, is public and the test stretch after it is private"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages and the data, the running container follows [agent]
+build_timeout_sec = 7200
+cpus = 8
+memory_mb = 32768
+storage_mb = 65536
+gpus = 0
+
+[verifier]
+timeout_sec = 3600       # one grade: the real-time stream alone is 25 minutes
+environment_mode = "separate"
+user = "root"            # stream.sh runs the decoder as another user, which needs root
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 3600
+cpus = 4
+memory_mb = 16384
+storage_mb = 32768
+gpus = 0
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ with the
+# verifier's 4 CPUs and 16 GB, never on the agent's box, so the real-time stream does not compete
+# with the agent's work or with another grade. Three at a time for each run. The agent sees its
+# public score (the dev stretch) and report.txt. The result of the run is the private score of the
+# submission the agent chooses with `choose`, or of the one with the best public score if it never
+# chooses. A decoder that answers late too often is invalid, so every
+# grade runs on one kind of CPU, the kind most hosts without a GPU are (cpu_flags, where a leading
+# ! is a flag the host must not have): one that lands on another kind is started again.
+[judge]
+location = "modal"
+cpu_flags = ["vaes", "!avx512f"]
+public_key = "public"
+private_key = "private"
+higher_is_better = false
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"

@@ -1,0 +1,1 @@
+The review workspace combines schema parsing and policy checks with CLI and rendered report consumers. The merged lockfile has importer entries for both upgrades but lacks the matching dependency closure. Re-resolving the unchanged manifests against the bundled store and traversing the resulting dependency graph produces the requested records.

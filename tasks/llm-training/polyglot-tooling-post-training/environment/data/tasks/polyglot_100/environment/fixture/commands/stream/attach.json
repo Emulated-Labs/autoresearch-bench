@@ -1,0 +1,7 @@
+{
+  "name": "attach",
+  "owner": "stream",
+  "summary": "Attach a channel record",
+  "requires": [],
+  "enabled": true
+}

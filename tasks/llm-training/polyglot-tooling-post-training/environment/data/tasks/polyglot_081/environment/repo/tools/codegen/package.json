@@ -1,0 +1,14 @@
+{
+  "name": "@tracelit/build-codegen",
+  "version": "0.0.0",
+  "private": true,
+  "bin": {
+    "tracelit-codegen": "bin/codegen.js"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  }
+}

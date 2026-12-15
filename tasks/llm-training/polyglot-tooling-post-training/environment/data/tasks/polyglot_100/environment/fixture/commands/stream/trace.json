@@ -1,0 +1,11 @@
+{
+  "name": "trace",
+  "owner": "stream",
+  "summary": "Trace a channel record",
+  "requires": [
+    "audit",
+    "seal",
+    "stop"
+  ],
+  "enabled": true
+}

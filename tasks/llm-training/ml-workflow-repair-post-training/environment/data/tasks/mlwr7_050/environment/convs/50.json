@@ -1,0 +1,147 @@
+{
+  "turns": [
+    {
+      "user": "Stop applying the lowercase rule.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "１２ steps",
+          "regenerated": true
+        },
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Replace the current rule with a limit of 3 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "replace",
+          "type": "max_words",
+          "value": 3
+        }
+      ],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": true
+        },
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the required word naïve.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "keyword",
+          "value": "naïve"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the required word currently required. Use a limit of 3 words.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "keyword"
+        },
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 3
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": true
+        },
+        {
+          "text": "café, then moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the lowercase rule.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

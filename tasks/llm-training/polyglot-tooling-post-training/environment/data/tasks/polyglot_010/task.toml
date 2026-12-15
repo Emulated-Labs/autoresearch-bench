@@ -1,0 +1,42 @@
+name = "independent-release-closure"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "release-closure"
+family = "workspace-monorepo"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source_url = "https://github.com/Vonage/vonage-node-sdk/tree/0a0d4b9b9d6222d201d13e7dde46677536a20634"
+source_license = "Apache-2.0"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+
+[reward]
+reward_type = "bounded_continuous"

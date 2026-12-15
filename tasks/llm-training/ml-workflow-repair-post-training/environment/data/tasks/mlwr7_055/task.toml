@@ -1,0 +1,41 @@
+name = "verified-dedup"
+submit_paths = ["/app/drop_ids.txt"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/drop_ids.txt"]
+
+[metadata]
+benchmark = "corpus-workflows"
+family = "data-pipelines"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://www.gutenberg.org/ebooks/1342 ; https://www.gutenberg.org/ebooks/11 ; https://www.gutenberg.org/ebooks/1661 ; https://www.gutenberg.org/ebooks/2701"
+source_license = "Public domain (United States); datasketch MIT; Apache Arrow Apache-2.0"
+software_sources = "https://www.python.org/ (PSF-2.0); https://github.com/ekzhu/datasketch (MIT); https://arrow.apache.org/ (Apache-2.0); https://numpy.org/ (BSD-3-Clause); https://scipy.org/ (BSD-3-Clause); https://www.debian.org/ (package licenses in /usr/share/doc)"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[verifier]
+network_mode = "no-network"
+timeout_sec = 60
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+
+[solution]
+timeout_sec = 1800
+

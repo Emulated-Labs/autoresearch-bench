@@ -1,0 +1,12 @@
+[package]
+name = "toolkit-integration"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+[dependencies]
+toolkit-core = { path = "../core" }
+[dev-dependencies]
+toolkit-core = { path = "../core", features = ["tls", "db", "json"] }
+toolkit-tls = { path = "../tls" }
+toolkit-db = { path = "../db" }
+toolkit-sdk = { path = "../sdk" }

@@ -1,0 +1,14 @@
+{
+  "name": "@relay/client",
+  "version": "1.8.0",
+  "description": "Relay workflow client",
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "x-owner": "integrations",
+  "dependencies": {
+    "@relay/shared": "workspace:*"
+  }
+}

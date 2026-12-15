@@ -1,0 +1,3 @@
+# D-calibration
+
+For each subject take the survival value at the largest grid time no greater than its observed time; use 1 before the grid. The ten bins are [0,0.1), [0.1,0.2), ..., [0.9,1]. An event contributes one to its bin. A censored subject with survival s > 0 contributes the fraction of the interval [0,s] overlapping each bin, divided by s. A censored subject with s = 0 contributes one to the first bin. Let O be the bin totals and n the number of subjects. The statistic is sum((O - n/10)^2/(n/10)); its p-value is the upper tail of a chi-square distribution with 9 degrees of freedom. Pass means p >= 0.05.

@@ -1,0 +1,71 @@
+schema_version = "1.4"
+
+# What `submit` sends: the adapter folder, which a grade checks and decodes with. The rest of /app
+# (the agent's code, checkpoints and other adapters) stays on its machine. An adapter that meets
+# the requirements is two files of at most 256 MiB, well inside the default 1 GB limit.
+artifacts = [{ source = "/app/adapter/" }]
+
+[task]
+name = "reasoning-adapter"
+description = "Train a LoRA adapter for Qwen3-4B-Instruct-2507 on 1,000 symbolic-reasoning puzzles, scored by exact-answer accuracy on hidden puzzles from the same eight families, with a public and a private part."
+keywords = ["lora", "adapter", "llm-reasoning"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "llm-training"
+budget_hours = 12
+metric = "exact-answer accuracy on the public and the private hidden puzzles"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 5400
+cpus = 8
+memory_mb = 131072
+storage_mb = 131072
+gpus = 1
+gpu_types = ["L40S"]
+
+[verifier]
+timeout_sec = 3600       # grade.py stops the merge and the decode at 45 minutes, and the rest of a grade takes seconds
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 5400
+cpus = 8
+memory_mb = 32768
+storage_mb = 65536
+gpus = 1
+gpu_types = ["L40S"]     # the decode settings in metric.py are fixed for this GPU
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ with its
+# own L40S, three at a time for each run. The hidden puzzles stay in that image and never reach the
+# agent's container. The agent sees its public score and report.txt. The result of the run is the
+# private score of the submission the agent chooses with `choose`, or of the one with the best
+# public score if it never chooses. No cpu_flags: the score is an
+# accuracy, the 45 minutes are there to stop a grade that hangs, and the one step of a grade that
+# computes on the CPU, the merge, gives the same weights on both kinds of CPU the L40S hosts have
+# (README.md, "The same completions on every grade").
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"
+
+# arx only: the base model at a fixed revision, fetched once per box and once for the Modal judge,
+# and mounted read-only at /arx/models/hf in the agent's container and in every grading container.
+[[models]]
+repo = "Qwen/Qwen3-4B-Instruct-2507"
+revision = "cdbee75f17c01a7cc42f958dc650907174af0554"
+include = ["*.safetensors", "*.json", "*.txt", "LICENSE", "tokenizer*", "vocab.json", "merges.txt"]

@@ -1,0 +1,46 @@
+schema_version = "1.4"
+name = "device-runtime-dependency"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/answer.json"]
+artifacts = [{ source = "/app/answer.json", destination = "answer.json" }]
+
+[task]
+name = "dependency-boundaries/device-runtime-dependency"
+description = "Resolve the runtime dependency graph of an Ably workspace package"
+keywords = ["npm", "dependencies", "workspace"]
+
+[metadata]
+benchmark = "dependency-boundaries"
+family = "dependency-lockfile"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/ably/ably-pubsub-js/tree/be23ba16ef91aba35c7ce4cb0e234f73bc408ee2"
+source_license = "Apache-2.0"
+software = "Node.js 22.23.5 and npm 10.9.9, https://github.com/nodejs/node and https://github.com/npm/cli (MIT and other licenses in distribution); Debian packages, https://www.debian.org/ (licenses in /usr/share/doc); Ably workspace dependencies and exact versions are recorded in its package-lock.json"
+license = "MIT for original task materials; Apache-2.0 for the Ably source"
+
+[agent]
+user = "agent"
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+user = "root"
+timeout_sec = 120
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+
+[environment]
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+build_timeout_sec = 1800

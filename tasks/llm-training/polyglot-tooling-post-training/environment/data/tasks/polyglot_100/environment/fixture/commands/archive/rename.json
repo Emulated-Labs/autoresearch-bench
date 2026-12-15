@@ -1,0 +1,11 @@
+{
+  "name": "rename",
+  "owner": "archive",
+  "summary": "Rename a channel record",
+  "requires": [
+    "audit",
+    "close",
+    "fetch"
+  ],
+  "enabled": true
+}

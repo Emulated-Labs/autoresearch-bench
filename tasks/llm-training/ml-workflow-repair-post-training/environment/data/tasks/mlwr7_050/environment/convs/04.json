@@ -1,0 +1,131 @@
+{
+  "turns": [
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": true
+        },
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": true
+        },
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the required word currently required. Use the required word delta.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "keyword"
+        },
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "delta"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with a limit of 6 words. Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "max_words",
+          "value": 6
+        },
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": true
+        },
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Use the required word amber.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "amber"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café\nquiet",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

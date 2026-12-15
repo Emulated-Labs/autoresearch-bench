@@ -1,0 +1,35 @@
+name = "lantern-release-inventory"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/answer.json"]
+[metadata]
+benchmark = "release-integrity"
+family = "published-artifact"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://go.dev/; https://www.debian.org/"
+source_license = "BSD-3-Clause; Debian package licenses"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+allow_internet = false
+platforms = ["linux/amd64"]
+[reward]
+reward_type = "bounded_continuous"

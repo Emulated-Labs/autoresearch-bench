@@ -1,0 +1,1 @@
+{"revision":3,"events":[{"name":"opened","fields":{"path":"string","inode":"number"}},{"name":"closed","fields":{"path":"string","reason":"string"}},{"name":"moved","fields":{"from":"string","to":"string","cookie":"number"}}]}

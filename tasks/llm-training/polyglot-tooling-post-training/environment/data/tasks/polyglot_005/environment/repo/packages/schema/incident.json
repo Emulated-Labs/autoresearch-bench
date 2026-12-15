@@ -1,0 +1,17 @@
+{
+  "name": "Incident",
+  "fields": [
+    {
+      "name": "serviceId",
+      "type": "string"
+    },
+    {
+      "name": "severity",
+      "type": "number"
+    },
+    {
+      "name": "summary",
+      "type": "string"
+    }
+  ]
+}

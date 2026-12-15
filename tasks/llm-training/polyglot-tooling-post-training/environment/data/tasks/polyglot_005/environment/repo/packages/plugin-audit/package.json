@@ -1,0 +1,7 @@
+{
+  "name": "@service/plugin-audit",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts"
+}

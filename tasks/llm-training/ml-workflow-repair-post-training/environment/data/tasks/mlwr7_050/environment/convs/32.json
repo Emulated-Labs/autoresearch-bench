@@ -1,0 +1,152 @@
+{
+  "turns": [
+    {
+      "user": "Replace the current rule with the required word café. Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "keyword",
+          "value": "café"
+        },
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "café, then moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": true
+        },
+        {
+          "text": "the amber light",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Use a limit of 6 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 6
+        }
+      ],
+      "assistant": [
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "１２ steps",
+          "regenerated": true
+        },
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with a limit of 8 words. Stop applying the lowercase rule.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "max_words",
+          "value": 8
+        },
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use a limit of 6 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 6
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": true
+        },
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

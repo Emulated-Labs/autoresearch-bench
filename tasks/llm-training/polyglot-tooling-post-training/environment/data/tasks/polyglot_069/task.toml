@@ -1,0 +1,35 @@
+version = "1.0"
+name = "platform-dependency-graph"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/answer.json"]
+[metadata]
+benchmark = "dependency-fieldwork"
+family = "dependency-lockfile"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Go 1.23.4: https://go.dev/dl/ BSD-3-Clause; google/uuid v1.3.0, v1.5.0, v1.6.0: https://github.com/google/uuid BSD-3-Clause; task fixtures: original MIT"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10000
+gpus = 0
+network_mode = "no-network"
+[verifier]
+timeout_sec = 60
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10000
+gpus = 0

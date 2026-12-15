@@ -1,0 +1,19 @@
+{
+  "backend": "vllm",
+  "note": "Qwen3.5 9B. At a 0.6 share one H100 holds about 356k tokens of the base model's replies, so replies as long as the whole context queue and are recomputed; at 0.85 it holds about 990k. A task departs from these in spec.json's \"engine\" (the fast judge's tasks: CUDA graphs on an engine per GPU).",
+  "default": {
+    "gpu_memory_utilization": 0.85,
+    "graphs": false,
+    "max_num_seqs": null,
+    "graphs_max_num_seqs": 256,
+    "engines": "one"
+  },
+  "gpus": {},
+  "agent": {
+    "gpu_memory_utilization": 0.85
+  },
+  "checks": {
+    "start": "with CUDA graphs at vLLM's 1024 sequences the base model did not start (its per-sequence state blocks did not fit beside the cache); at 256 it did, at a 0.85 share",
+    "graphs_vs_eager": "one H100: a step 2.0-2.8x faster with CUDA graphs than in eager mode, the scores the same in paired tests (the fast judge's)"
+  }
+}

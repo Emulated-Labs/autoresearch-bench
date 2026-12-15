@@ -1,0 +1,9 @@
+[package]
+name = "device-simulator"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+device-model = { path = "../model" }
+device-sdk = { path = "../sdk" }
+device-fixtures = { path = "../fixtures" }

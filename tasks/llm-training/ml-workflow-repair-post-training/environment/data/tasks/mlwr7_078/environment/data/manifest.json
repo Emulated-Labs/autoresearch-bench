@@ -1,0 +1,21 @@
+{
+  "algorithms": [
+    "amber",
+    "cobalt",
+    "jade",
+    "sienna"
+  ],
+  "tasks": [
+    "Acrobot-v1",
+    "CartPole-v1",
+    "MountainCar-v0",
+    "Pendulum-v1"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

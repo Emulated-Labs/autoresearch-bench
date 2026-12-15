@@ -1,0 +1,36 @@
+version = "1.0"
+name = "checkpoint-subtree-transplant"
+submit_paths = ["/app/out/ckpt"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/ckpt"]
+[metadata]
+benchmark = "artifact-workshop"
+family = "model-artifacts"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Flax https://github.com/google/flax (Apache-2.0); JAX https://github.com/jax-ml/jax (Apache-2.0); Orbax https://github.com/google/orbax (Apache-2.0)"
+data_license = "MIT"
+software = "Orbax 0.11.5, Flax 0.10.2, JAX 0.4.35: Apache-2.0; NumPy 1.26.4: BSD-3-Clause https://numpy.org/; Python 3.11: PSF-2.0 https://www.python.org/; Debian packages: https://www.debian.org/legal/licenses/; other pinned Python dependencies: environment/requirements.txt"
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10000
+gpus = 0
+allow_internet = false
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[verifier]
+timeout_sec = 180
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10000

@@ -1,0 +1,10 @@
+[package]
+name = "ledger-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ledger-store = { path = "../store" }
+ledger-migrate = { path = "../migrate" }
+ledger-report = { path = "../report" }
+ledger-import-csv = { path = "../import-csv" }

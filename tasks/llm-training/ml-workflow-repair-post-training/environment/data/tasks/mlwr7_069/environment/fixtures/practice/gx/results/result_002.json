@@ -1,0 +1,165 @@
+{
+  "id": null,
+  "meta": {
+    "active_batch_definition": {
+      "batch_identifiers": {
+        "batch_id": "practice_b"
+      },
+      "data_asset_name": "daily",
+      "data_connector_name": "fluent",
+      "datasource_name": "wine"
+    },
+    "batch_markers": {},
+    "batch_parameters": {
+      "dataframe": "<DATAFRAME>"
+    },
+    "batch_spec": {
+      "batch_data": "PandasDataFrame"
+    },
+    "checkpoint_id": null,
+    "great_expectations_version": "1.8.1",
+    "run_id": {
+      "run_name": null,
+      "run_time": "2025-01-01T05:00:00+00:00"
+    },
+    "validation_id": null,
+    "validation_time": "2025-01-01T05:00:00+00:00"
+  },
+  "results": [
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "id": null,
+        "kwargs": {
+          "batch_id": "wine-daily",
+          "column": "alcohol",
+          "max_value": 16.0,
+          "min_value": 10.0
+        },
+        "meta": {
+          "severity": "critical"
+        },
+        "severity": "critical",
+        "type": "expect_column_values_to_be_between"
+      },
+      "meta": {},
+      "result": {
+        "element_count": 17,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "id": null,
+        "kwargs": {
+          "batch_id": "wine-daily",
+          "column": "malic_acid",
+          "max_value": 6.0,
+          "min_value": 0.0
+        },
+        "meta": {
+          "severity": "critical"
+        },
+        "severity": "critical",
+        "type": "expect_column_values_to_be_between"
+      },
+      "meta": {},
+      "result": {
+        "element_count": 17,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "id": null,
+        "kwargs": {
+          "batch_id": "wine-daily",
+          "column": "color_intensity",
+          "max_value": 7.0,
+          "min_value": 0.0
+        },
+        "meta": {
+          "severity": "warning"
+        },
+        "severity": "critical",
+        "type": "expect_column_values_to_be_between"
+      },
+      "meta": {},
+      "result": {
+        "element_count": 17,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [
+          {
+            "count": 1,
+            "value": 7.2
+          },
+          {
+            "count": 1,
+            "value": 8.9
+          },
+          {
+            "count": 1,
+            "value": 99.0
+          }
+        ],
+        "partial_unexpected_index_list": [
+          34,
+          49,
+          50
+        ],
+        "partial_unexpected_list": [
+          99.0,
+          8.9,
+          7.2
+        ],
+        "unexpected_count": 3,
+        "unexpected_percent": 17.647058823529413,
+        "unexpected_percent_nonmissing": 17.647058823529413,
+        "unexpected_percent_total": 17.647058823529413
+      },
+      "success": false
+    }
+  ],
+  "statistics": {
+    "evaluated_expectations": 3,
+    "success_percent": 66.66666666666666,
+    "successful_expectations": 2,
+    "unsuccessful_expectations": 1
+  },
+  "success": false,
+  "suite_name": "wine_train",
+  "suite_parameters": {}
+}

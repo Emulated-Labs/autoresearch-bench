@@ -1,0 +1,121 @@
+{
+  "turns": [
+    {
+      "user": "Use a limit of 3 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 3
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": true
+        },
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber in the quiet room",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use a limit of 4 words. Stop applying the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 4
+        },
+        {
+          "op": "revoke",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": true
+        },
+        {
+          "text": "the amber light",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": true
+        },
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Stop applying the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "revoke",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

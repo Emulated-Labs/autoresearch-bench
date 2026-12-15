@@ -1,0 +1,18 @@
+{
+  "Acrobot-v1": {
+    "random": -500,
+    "reference": -80
+  },
+  "CartPole-v1": {
+    "random": 20,
+    "reference": 500
+  },
+  "MountainCar-v0": {
+    "random": -200,
+    "reference": -110
+  },
+  "Pendulum-v1": {
+    "random": -1200,
+    "reference": -150
+  }
+}

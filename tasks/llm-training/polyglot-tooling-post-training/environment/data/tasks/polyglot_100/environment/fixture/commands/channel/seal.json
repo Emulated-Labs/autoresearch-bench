@@ -1,0 +1,10 @@
+{
+  "name": "seal",
+  "owner": "channel",
+  "summary": "Seal a channel record",
+  "requires": [
+    "describe",
+    "forget"
+  ],
+  "enabled": true
+}

@@ -1,0 +1,48 @@
+schema_version = "1.4"
+name = "evtflow/dependency-go-replace-vendor-split-plan"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/answer.json"]
+artifacts = [{ source = "/app/answer.json", destination = "answer.json" }]
+
+[task]
+name = "evtflow/dependency-go-replace-vendor-split-plan"
+description = "Reconstruct the intended module graph of a multi-module Go service whose committed vendor tree drifted"
+keywords = ["go", "modules", "vendoring", "dependency"]
+
+[metadata]
+benchmark = "polyglot-tooling"
+family = "dependency-lockfile"
+category = "dependency-lockfile"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+empty_reward = 0
+source = "synthetic Go repository (written for this task) plus golang.org/x/sync, github.com/google/uuid, github.com/cespare/xxhash/v2 from the Go module proxy"
+license = "MIT for the task code; third-party modules under their own BSD/MIT licenses (attribution/ATTRIBUTION.md)"
+
+[agent]
+user = "agent"
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+user = "root"
+timeout_sec = 300
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+
+[environment]
+network_mode = "public"
+open_internet_justification = "build only: pinned Go modules and Debian packages"
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+gpu_types = []

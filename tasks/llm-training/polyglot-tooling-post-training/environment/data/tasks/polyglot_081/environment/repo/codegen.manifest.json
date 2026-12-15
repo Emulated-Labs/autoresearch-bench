@@ -1,0 +1,8 @@
+{
+  "_comment": "ownership map from the first codegen prototype",
+  "owners": {
+    "packages/protocol/src/gen": "@tracelit/build-release",
+    "packages/client/src/gen": "@tracelit/protocol",
+    "packages/sdk-browser/src/gen": "@tracelit/build-codegen"
+  }
+}

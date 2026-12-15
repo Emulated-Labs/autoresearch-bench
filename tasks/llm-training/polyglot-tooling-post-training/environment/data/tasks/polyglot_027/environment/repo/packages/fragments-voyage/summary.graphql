@@ -1,0 +1,1 @@
+fragment SummaryFields on Voyage { id name origin { ...PortFields } }

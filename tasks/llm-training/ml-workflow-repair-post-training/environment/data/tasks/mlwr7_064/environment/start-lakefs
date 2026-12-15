@@ -1,0 +1,11 @@
+#!/bin/bash
+set -eu
+if python3 -c 'import socket; s=socket.create_connection(("127.0.0.1",8000),1); s.close()' 2>/dev/null; then exit 0; fi
+lakefs_root=$(getent passwd 0 | cut -d: -f6)
+LAKEFS_DATABASE_LOCAL_PATH="$lakefs_root/lakefs/metadata" LAKEFS_BLOCKSTORE_LOCAL_PATH="$lakefs_root/lakefs/data/block" LAKEFS_COMMITTED_LOCAL_CACHE_DIR=/tmp/lakefs-cache lakefs --local-settings run >/tmp/lakefs.log 2>&1 </dev/null &
+for i in $(seq 1 60); do
+  if python3 -c 'import socket; s=socket.create_connection(("127.0.0.1",8000),1); s.close()' 2>/dev/null; then exit 0; fi
+  sleep 1
+done
+cat /tmp/lakefs.log
+exit 1

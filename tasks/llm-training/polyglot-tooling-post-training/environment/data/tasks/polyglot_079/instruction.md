@@ -1,0 +1,5 @@
+Determine the intended minimal helper closure for the CLI in the ledger-lens workspace using its manifests and vendored package archives. Audit the stale pnpm lockfile and platform selector before the offline release. Select the declared optional dependency whose package metadata matches each platform, including libc for Linux. Use only the requested helper for each platform and preserve the declared dependency identities. Archives are under `/app/packages`, and the workspace is under `/app/workspace`.
+
+Write `/app/answer.json` as a JSON array ordered linux-x64-gnu, linux-x64-musl, darwin-arm64, win32-x64. Each element must contain exactly these string fields: `platform`, `package` (name@version), `integrity` (SHA-512 SRI of the complete archive), `executable` (path relative to the package root), `mode` (four octal digits), `sha256` (lowercase digest of the executable bytes), and `version_output` (the line printed by the executable without its newline). Also include `provenance`, an array of name@version strings ordered from the helper through its consumers to the CLI.
+
+Time limit: 30 minutes. Machine: 4 CPU cores, 8 GB memory, no GPU, no internet access.

@@ -1,0 +1,15 @@
+{
+  "name": "folio-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node scripts/unit.mjs",
+    "dev": "npm run bundle && node scripts/dev.mjs",
+    "consumer": "node consumer/theme-first.mjs",
+    "bundle": "esbuild consumer/theme-first.mjs --bundle --platform=node --format=esm --outfile=/tmp/folio-preview.mjs",
+    "packed": "node scripts/packed.mjs"
+  }
+}

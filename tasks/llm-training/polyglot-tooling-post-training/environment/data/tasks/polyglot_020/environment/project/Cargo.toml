@@ -1,0 +1,3 @@
+[workspace]
+resolver = "2"
+members = ["model","server","cli","transport","sdk","simulator","fixtures","packaging","protocol"]

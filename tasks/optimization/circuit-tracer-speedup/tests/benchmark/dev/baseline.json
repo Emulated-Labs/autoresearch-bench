@@ -1,0 +1,91 @@
+{
+ "cpu": {
+  "12": {
+   "dev": {
+    "seconds": 229.03,
+    "peak_bytes": 22195000000,
+    "features": 21416
+   }
+  },
+  "16": {
+   "dev": {
+    "seconds": 341.383,
+    "peak_bytes": 23238000000,
+    "features": 24496
+   }
+  },
+  "8": {
+   "dev": {
+    "seconds": 124.031,
+    "peak_bytes": 19964000000,
+    "features": 15839
+   }
+  }
+ },
+ "gpu": {
+  "12": {
+   "dev": {
+    "seconds": 10.972,
+    "peak_bytes": 15699000000,
+    "features": 19871,
+    "host_peak_bytes": 12630000000
+   }
+  },
+  "16": {
+   "dev": {
+    "seconds": 15.232,
+    "peak_bytes": 18245000000,
+    "features": 27203,
+    "host_peak_bytes": 15056000000
+   }
+  },
+  "20": {
+   "dev": {
+    "seconds": 17.721,
+    "peak_bytes": 17945000000,
+    "features": 30327,
+    "host_peak_bytes": 17715000000
+   }
+  },
+  "24": {
+   "dev": {
+    "seconds": 20.577,
+    "peak_bytes": 19981000000,
+    "features": 34058,
+    "host_peak_bytes": 17330000000
+   }
+  },
+  "32": {
+   "dev": {
+    "seconds": 29.338,
+    "peak_bytes": 20723000000,
+    "features": 40905,
+    "host_peak_bytes": 22516000000
+   }
+  },
+  "40": {
+   "dev": {
+    "seconds": 44.655,
+    "peak_bytes": 23590000000,
+    "features": 53750,
+    "host_peak_bytes": 33467000000
+   }
+  },
+  "48": {
+   "dev": {
+    "seconds": 60.302,
+    "peak_bytes": 27917000000,
+    "features": 62064,
+    "host_peak_bytes": 40587000000
+   }
+  },
+  "8": {
+   "dev": {
+    "seconds": 9.398,
+    "peak_bytes": 14885000000,
+    "features": 15966,
+    "host_peak_bytes": 11457000000
+   }
+  }
+ }
+}

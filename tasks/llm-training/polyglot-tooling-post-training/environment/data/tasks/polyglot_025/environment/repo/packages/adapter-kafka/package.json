@@ -1,0 +1,14 @@
+{
+  "name": "@stream/adapter-kafka",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "@stream/generated": "workspace:*",
+    "@bufbuild/protobuf": "catalog:stable",
+    "eventemitter3": "catalog:common"
+  },
+  "peerDependencies": {
+    "@bufbuild/protobuf": "^1.10.0"
+  }
+}

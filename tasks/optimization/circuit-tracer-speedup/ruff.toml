@@ -1,0 +1,9 @@
+# The task's own Python (grader, benchmark, build scripts, the reference library's adapter), checked
+# like arx. latref is the reference library's engine and keeps its own style.
+line-length = 100
+target-version = "py312"
+extend-exclude = ["solution/lat/src/latref"]
+force-exclude = true
+
+[lint]
+select = ["E", "F", "I", "UP", "B", "W", "C4"]

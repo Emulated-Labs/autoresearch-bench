@@ -1,0 +1,12 @@
+{
+  "cedar": {
+    "total_g": 0.06,
+    "overrun_run": "try-02",
+    "held_runs": []
+  },
+  "maple": {
+    "total_g": 0.06,
+    "overrun_run": "try-09",
+    "held_runs": []
+  }
+}

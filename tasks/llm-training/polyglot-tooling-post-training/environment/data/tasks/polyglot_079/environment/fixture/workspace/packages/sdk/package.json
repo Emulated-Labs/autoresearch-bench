@@ -1,0 +1,11 @@
+{
+  "name": "@ledger-lens/sdk",
+  "version": "2.4.1",
+  "private": true,
+  "optionalDependencies": {
+    "@ledger-lens/helper-linux-x64-gnu": "file:../../../packages/linux-x64-gnu-1.3.2.tgz",
+    "@ledger-lens/helper-linux-x64-musl": "file:../../../packages/linux-x64-musl-1.3.2.tgz",
+    "@ledger-lens/helper-darwin-arm64": "file:../../../packages/darwin-arm64-1.3.2.tgz",
+    "@ledger-lens/helper-win32-x64": "file:../../../packages/win32-x64-1.3.2.tgz"
+  }
+}

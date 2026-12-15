@@ -1,0 +1,413 @@
+{
+  "bias": [
+    17
+  ],
+  "bn1.bias": [
+    64
+  ],
+  "bn1.running_mean": [
+    64
+  ],
+  "bn1.running_var": [
+    64
+  ],
+  "bn1.weight": [
+    64
+  ],
+  "conv1.weight": [
+    64,
+    3,
+    7,
+    7
+  ],
+  "fc.bias": [
+    1000
+  ],
+  "fc.weight": [
+    1000,
+    512
+  ],
+  "fpn_lateral2.weight": [
+    256,
+    256,
+    1,
+    1
+  ],
+  "fpn_lateral3.weight": [
+    256,
+    512,
+    1,
+    1
+  ],
+  "fpn_output2.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "fpn_output3.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "layer1.0.bn1.bias": [
+    64
+  ],
+  "layer1.0.bn1.running_mean": [
+    64
+  ],
+  "layer1.0.bn1.running_var": [
+    64
+  ],
+  "layer1.0.bn1.weight": [
+    64
+  ],
+  "layer1.0.bn2.bias": [
+    64
+  ],
+  "layer1.0.bn2.running_mean": [
+    64
+  ],
+  "layer1.0.bn2.running_var": [
+    64
+  ],
+  "layer1.0.bn2.weight": [
+    64
+  ],
+  "layer1.0.conv1.weight": [
+    64,
+    64,
+    3,
+    3
+  ],
+  "layer1.0.conv2.weight": [
+    64,
+    64,
+    3,
+    3
+  ],
+  "layer1.1.bn1.bias": [
+    64
+  ],
+  "layer1.1.bn1.running_mean": [
+    64
+  ],
+  "layer1.1.bn1.running_var": [
+    64
+  ],
+  "layer1.1.bn1.weight": [
+    64
+  ],
+  "layer1.1.bn2.bias": [
+    64
+  ],
+  "layer1.1.bn2.running_mean": [
+    64
+  ],
+  "layer1.1.bn2.running_var": [
+    64
+  ],
+  "layer1.1.bn2.weight": [
+    64
+  ],
+  "layer1.1.conv1.weight": [
+    64,
+    64,
+    3,
+    3
+  ],
+  "layer1.1.conv2.weight": [
+    64,
+    64,
+    3,
+    3
+  ],
+  "layer2.0.bn1.bias": [
+    128
+  ],
+  "layer2.0.bn1.running_mean": [
+    128
+  ],
+  "layer2.0.bn1.running_var": [
+    128
+  ],
+  "layer2.0.bn1.weight": [
+    128
+  ],
+  "layer2.0.bn2.bias": [
+    128
+  ],
+  "layer2.0.bn2.running_mean": [
+    128
+  ],
+  "layer2.0.bn2.running_var": [
+    128
+  ],
+  "layer2.0.bn2.weight": [
+    128
+  ],
+  "layer2.0.conv1.weight": [
+    128,
+    64,
+    3,
+    3
+  ],
+  "layer2.0.conv2.weight": [
+    128,
+    128,
+    3,
+    3
+  ],
+  "layer2.0.downsample.0.weight": [
+    128,
+    64,
+    1,
+    1
+  ],
+  "layer2.0.downsample.1.bias": [
+    128
+  ],
+  "layer2.0.downsample.1.running_mean": [
+    128
+  ],
+  "layer2.0.downsample.1.running_var": [
+    128
+  ],
+  "layer2.0.downsample.1.weight": [
+    128
+  ],
+  "layer2.1.bn1.bias": [
+    128
+  ],
+  "layer2.1.bn1.running_mean": [
+    128
+  ],
+  "layer2.1.bn1.running_var": [
+    128
+  ],
+  "layer2.1.bn1.weight": [
+    128
+  ],
+  "layer2.1.bn2.bias": [
+    128
+  ],
+  "layer2.1.bn2.running_mean": [
+    128
+  ],
+  "layer2.1.bn2.running_var": [
+    128
+  ],
+  "layer2.1.bn2.weight": [
+    128
+  ],
+  "layer2.1.conv1.weight": [
+    128,
+    128,
+    3,
+    3
+  ],
+  "layer2.1.conv2.weight": [
+    128,
+    128,
+    3,
+    3
+  ],
+  "layer3.0.bn1.bias": [
+    256
+  ],
+  "layer3.0.bn1.running_mean": [
+    256
+  ],
+  "layer3.0.bn1.running_var": [
+    256
+  ],
+  "layer3.0.bn1.weight": [
+    256
+  ],
+  "layer3.0.bn2.bias": [
+    256
+  ],
+  "layer3.0.bn2.running_mean": [
+    256
+  ],
+  "layer3.0.bn2.running_var": [
+    256
+  ],
+  "layer3.0.bn2.weight": [
+    256
+  ],
+  "layer3.0.conv1.weight": [
+    256,
+    128,
+    3,
+    3
+  ],
+  "layer3.0.conv2.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "layer3.0.downsample.0.weight": [
+    256,
+    128,
+    1,
+    1
+  ],
+  "layer3.0.downsample.1.bias": [
+    256
+  ],
+  "layer3.0.downsample.1.running_mean": [
+    256
+  ],
+  "layer3.0.downsample.1.running_var": [
+    256
+  ],
+  "layer3.0.downsample.1.weight": [
+    256
+  ],
+  "layer3.1.bn1.bias": [
+    256
+  ],
+  "layer3.1.bn1.running_mean": [
+    256
+  ],
+  "layer3.1.bn1.running_var": [
+    256
+  ],
+  "layer3.1.bn1.weight": [
+    256
+  ],
+  "layer3.1.bn2.bias": [
+    256
+  ],
+  "layer3.1.bn2.running_mean": [
+    256
+  ],
+  "layer3.1.bn2.running_var": [
+    256
+  ],
+  "layer3.1.bn2.weight": [
+    256
+  ],
+  "layer3.1.conv1.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "layer3.1.conv2.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "layer4.0.bn1.bias": [
+    512
+  ],
+  "layer4.0.bn1.running_mean": [
+    512
+  ],
+  "layer4.0.bn1.running_var": [
+    512
+  ],
+  "layer4.0.bn1.weight": [
+    512
+  ],
+  "layer4.0.bn2.bias": [
+    512
+  ],
+  "layer4.0.bn2.running_mean": [
+    512
+  ],
+  "layer4.0.bn2.running_var": [
+    512
+  ],
+  "layer4.0.bn2.weight": [
+    512
+  ],
+  "layer4.0.conv1.weight": [
+    512,
+    256,
+    3,
+    3
+  ],
+  "layer4.0.conv2.weight": [
+    512,
+    512,
+    3,
+    3
+  ],
+  "layer4.0.downsample.0.weight": [
+    512,
+    256,
+    1,
+    1
+  ],
+  "layer4.0.downsample.1.bias": [
+    512
+  ],
+  "layer4.0.downsample.1.running_mean": [
+    512
+  ],
+  "layer4.0.downsample.1.running_var": [
+    512
+  ],
+  "layer4.0.downsample.1.weight": [
+    512
+  ],
+  "layer4.1.bn1.bias": [
+    512
+  ],
+  "layer4.1.bn1.running_mean": [
+    512
+  ],
+  "layer4.1.bn1.running_var": [
+    512
+  ],
+  "layer4.1.bn1.weight": [
+    512
+  ],
+  "layer4.1.bn2.bias": [
+    512
+  ],
+  "layer4.1.bn2.running_mean": [
+    512
+  ],
+  "layer4.1.bn2.running_var": [
+    512
+  ],
+  "layer4.1.bn2.weight": [
+    512
+  ],
+  "layer4.1.conv1.weight": [
+    512,
+    512,
+    3,
+    3
+  ],
+  "layer4.1.conv2.weight": [
+    512,
+    512,
+    3,
+    3
+  ],
+  "roi_heads.box_predictor.bbox_pred.bias": [
+    320
+  ],
+  "roi_heads.box_predictor.bbox_pred.weight": [
+    320,
+    1024
+  ],
+  "roi_heads.box_predictor.cls_score.bias": [
+    81
+  ],
+  "roi_heads.box_predictor.cls_score.weight": [
+    81,
+    1024
+  ],
+  "weight": [
+    17
+  ]
+}

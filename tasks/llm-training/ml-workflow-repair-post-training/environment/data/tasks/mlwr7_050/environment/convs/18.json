@@ -1,0 +1,162 @@
+{
+  "turns": [
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": true
+        },
+        {
+          "text": "the amber light",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café, then moss",
+          "regenerated": true
+        },
+        {
+          "text": "the amber light",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with a limit of 6 words. Use the required word naïve.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "max_words",
+          "value": 6
+        },
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "naïve"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the rule forbidding decimal digits. Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "no_digits"
+        },
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café\nquiet",
+          "regenerated": true
+        },
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "amber in the quiet room",
+          "regenerated": true
+        },
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying a limit of the existing limit words. Replace the current rule with the required word delta.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "max_words"
+        },
+        {
+          "op": "replace",
+          "type": "keyword",
+          "value": "delta"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": true
+        },
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the required word currently required.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "keyword"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": true
+        },
+        {
+          "text": "amber in the quiet room",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

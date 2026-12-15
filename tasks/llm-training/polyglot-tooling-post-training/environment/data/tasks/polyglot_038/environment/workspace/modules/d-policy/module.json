@@ -1,0 +1,11 @@
+{
+  "requires": [
+    "z-schema"
+  ],
+  "inputs": [
+    "config/policy.yaml"
+  ],
+  "outputs": [
+    "gen/policy.go"
+  ]
+}

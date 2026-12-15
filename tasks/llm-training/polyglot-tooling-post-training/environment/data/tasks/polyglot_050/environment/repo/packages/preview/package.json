@@ -1,0 +1,16 @@
+{
+  "name": "@folio/preview",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "dependencies": {
+    "@folio/parser": "1.0.0",
+    "@folio/renderer": "1.0.0",
+    "@folio/theme": "1.0.0"
+  }
+}

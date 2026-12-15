@@ -1,0 +1,19 @@
+{
+ "benchmark": "polyglot_tooling",
+ "version": "1",
+ "settings": {
+  "max_new_tokens": 8192,
+  "max_model_len": 131072,
+  "system_prompt": null,
+  "stop": [],
+  "thinking": false
+ },
+ "metric": {
+  "name": "polyglot_tooling_pass_rate",
+  "direction": "higher_is_better",
+  "aggregate": "pass_rate",
+  "definition": "the share of a set's episodes passed (reward 1), each of its 25 Polyglot Tooling Investigation tasks played as three episodes that differ only in their fixed seed, so a task scores the share of its three episodes passed and the set the mean over its tasks: each task's reward is what its own test, tests/test.sh run offline in the verifier's own environment (its tests/Dockerfile) with the task's answer file (task.toml artifacts) copied over from the episode's environment, as Harbor's separate verifier runs it, writes to /logs/verifier/reward.json or reward.txt. An episode is Harbor's Terminus-2 agent with the settings of benchmark/terminus2.json, keystrokes into a tmux shell as the task's agent user, in a copy of the task's environment (its environment/Dockerfile, built once, with the image's file ownership), within the task's own agent time limit, wall clock; no network but loopback."
+ },
+ "evaluate_timeout_sec": 43200,
+ "notes": "Polyglot Tooling Investigation, version 1 of its items: 25 of its 100 tasks in the private set and 25 others in the public set, each with the same share of each task family, and the agent's 50 training tasks the rest. Every task's test writes a reward of 0 or 1, and the score counts the tasks passed. The context is the family's whole 131,072 tokens (model.json), and max_new_tokens 8,192 the room a turn must find inside it before it is sent: a request that leaves less is refused as a context-length error, so Terminus-2 summarizes as it does against any provider. A reply may then run on to the rest of the context (the family's reply floor). Each task is played three times (benchmark.SEEDS), and episodes run at a fixed concurrency (benchmark.CONCURRENCY), recorded."
+}

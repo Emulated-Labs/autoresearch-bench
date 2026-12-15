@@ -1,0 +1,12 @@
+{
+  "window_tokens": 512,
+  "offered_depth": 8,
+  "mem_budget_bytes": 23000000000,
+  "candidate_budget_s": 120,
+  "load_timeout_s": 90,
+  "warm_timeout_s": 30,
+  "serial_band_ms": [
+    44.0,
+    57.0
+  ]
+}

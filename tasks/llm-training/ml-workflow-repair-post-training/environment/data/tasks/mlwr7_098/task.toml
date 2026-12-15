@@ -1,0 +1,40 @@
+name = "change-point-metrics"
+submit_paths = ["/app/out/cpd.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/cpd.json"]
+
+[metadata]
+benchmark = "signal-ledger"
+family = "segmentation-metrics"
+score_direction = "higher_is_better"
+score_minimum = 0.0
+score_maximum = 1.0
+reference_reward = 1.0
+reference_tolerance = 0.0
+source = "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption"
+source_license = "CC-BY-4.0; ruptures BSD-2-Clause; NumPy and SciPy BSD-3-Clause; original task code MIT"
+software_sources = "ruptures 1.1.9: https://github.com/deepcharles/ruptures; NumPy 1.26.4: https://numpy.org/; SciPy 1.13.1: https://scipy.org/; Python 3.11: https://www.python.org/; Debian packages: https://deb.debian.org/debian/"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 2048
+gpus = 0
+allow_internet = false
+
+[solution]
+timeout_sec = 1800
+
+[reward]
+reward_type = "bounded_continuous"

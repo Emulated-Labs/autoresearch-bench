@@ -1,0 +1,41 @@
+name = "emissions-quota-crossings"
+submit_paths = ["/app/out/quota.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/quota.json"]
+[metadata]
+benchmark = "lab-ledger"
+family = "experiment-tracking"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/sb-ai-lab/Eco2AI/tree/0.3.10"
+source_license = "Apache-2.0"
+data_license = "MIT"
+data_source = "Original synthetic records"
+python_source = "https://www.python.org/; PSF-2.0"
+debian_sources = "https://www.debian.org/; bash GPL-3.0-or-later; tmux ISC; asciinema GPL-3.0-or-later; Git GPL-2.0-only and BSD-3-Clause"
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[verifier]
+network_mode = "no-network"
+timeout_sec = 60
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048
+gpus = 0
+network_mode = "no-network"

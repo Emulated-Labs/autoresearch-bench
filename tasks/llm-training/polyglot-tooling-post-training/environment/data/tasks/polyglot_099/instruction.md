@@ -1,0 +1,5 @@
+Analyze the published contents and compile-time corpus dependencies of the Rust crate in `/app/project`. The workspace build reads files outside the crate, while its published archive has a different boundary.
+
+Write exactly one JSON object to `/app/answer.json` with these fields: `archive`, an array of archive member paths relative to the package root in lexicographic order, including generated Cargo archive metadata; `inputs`, an object mapping each distinct workspace-relative corpus file actually read by the build script to its lowercase SHA-256 hex digest; `producers`, an array of those workspace-relative file paths in visitation order, including repeated visits; and `output`, an array of the exact lines printed by `cargo run -q -p shoal-parse`, without newline characters and in order. Strings in `output` must contain actual tab characters represented in JSON as escapes. No other fields are allowed.
+
+The files in `/app/project` are the inputs. Cargo runs offline. The time limit is 30 minutes. The machine has 4 CPU cores, 8 GB memory, no GPU, and no internet access.

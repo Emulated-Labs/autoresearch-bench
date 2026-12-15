@@ -1,0 +1,15 @@
+go 1.23
+
+use (
+	./admin
+	./codegen
+	./harness
+	./ingest
+	./proto
+	./storage
+	./storage/pg
+	./worker
+)
+
+// worker and ingest pin the staging copy of pg; development always uses the module in the tree.
+replace example.com/evtflow/storage/pg v1.0.0 => ./storage/pg

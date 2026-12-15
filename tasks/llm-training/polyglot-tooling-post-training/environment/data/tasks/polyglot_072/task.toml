@@ -1,0 +1,51 @@
+name = "worker-assets-exports"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "artifact-cartography"
+family = "published-artifact"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://nodejs.org/en/download/archive/v20.15.1"
+source_license = "MIT"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+allow_internet = false
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+
+[solution]
+timeout_sec = 600
+
+[reward]
+reward_type = "bounded_continuous"
+
+[sources]
+node = "https://nodejs.org/en/download/archive/v20.15.1 (MIT and bundled licenses)"
+pnpm = "https://github.com/pnpm/pnpm/tree/v9.4.0 (MIT)"
+typescript = "https://github.com/microsoft/TypeScript/tree/v5.5.3 (Apache-2.0)"
+task = "Original source and data (MIT)"

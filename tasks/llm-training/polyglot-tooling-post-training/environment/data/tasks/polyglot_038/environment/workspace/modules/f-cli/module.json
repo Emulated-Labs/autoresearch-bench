@@ -1,0 +1,12 @@
+{
+  "requires": [
+    "b-host",
+    "e-client"
+  ],
+  "inputs": [
+    "config/commands.yaml"
+  ],
+  "outputs": [
+    "gen/commands.go"
+  ]
+}

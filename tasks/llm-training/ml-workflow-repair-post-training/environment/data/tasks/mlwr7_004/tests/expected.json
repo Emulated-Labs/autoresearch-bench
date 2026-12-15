@@ -1,0 +1,1 @@
+{"models": {"logistic": {"total": "0.11695987", "between": "0.00021335", "within": "0.11674652"}, "gbm": {"total": "0.08590728", "between": "0.00015554", "within": "0.08575174"}, "forest": {"total": "0.09858426", "between": "0.00015636", "within": "0.09842790"}}, "ranking": ["logistic", "forest", "gbm"]}

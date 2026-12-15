@@ -1,0 +1,6 @@
+# CLI command 2
+query Command02($id: ID!) {
+  voyage(id: $id) {
+    ...RouteFields
+  }
+}

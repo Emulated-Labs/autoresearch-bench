@@ -1,0 +1,5 @@
+{
+  "command": "version",
+  "description": "Print version information",
+  "version": 2
+}

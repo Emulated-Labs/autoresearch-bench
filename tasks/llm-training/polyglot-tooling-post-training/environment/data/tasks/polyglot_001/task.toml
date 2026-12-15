@@ -1,0 +1,34 @@
+name = "migration-provenance"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/answer.json"]
+[metadata]
+benchmark = "build-provenance"
+family = "build-codegen"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+[reward]
+reward_type = "bounded_continuous"

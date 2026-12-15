@@ -1,0 +1,191 @@
+{
+  "turns": [
+    {
+      "user": "Use the lowercase rule. Use a limit of 6 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        },
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 6
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": true
+        },
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the required word currently required.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "keyword"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": true
+        },
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "amber_orbit",
+          "regenerated": true
+        },
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "",
+          "regenerated": true
+        },
+        {
+          "text": "café\nquiet",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "１２ steps",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the rule forbidding decimal digits. Stop applying the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "no_digits"
+        },
+        {
+          "op": "revoke",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Replace the current rule with the required word delta.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "replace",
+          "type": "keyword",
+          "value": "delta"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber_orbit",
+          "regenerated": true
+        },
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": true
+        },
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Use a limit of 3 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 3
+        }
+      ],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": true
+        },
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

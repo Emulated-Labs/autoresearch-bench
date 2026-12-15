@@ -1,0 +1,7 @@
+{
+  "name": "remove",
+  "owner": "relay",
+  "summary": "Remove a channel record",
+  "requires": [],
+  "enabled": true
+}

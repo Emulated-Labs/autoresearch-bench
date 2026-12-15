@@ -1,0 +1,136 @@
+{
+  "turns": [
+    {
+      "user": "Use a limit of 3 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 3
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber_orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "café\nquiet",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use a limit of 3 words. Replace the current rule with the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 3
+        },
+        {
+          "op": "replace",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "the amber light",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word orbit.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "orbit"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word delta.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "delta"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule. Stop applying the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        },
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

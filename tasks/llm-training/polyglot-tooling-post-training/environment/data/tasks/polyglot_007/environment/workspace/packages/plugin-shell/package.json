@@ -1,0 +1,17 @@
+{
+  "name": "@relay/plugin-shell",
+  "version": "1.1.4",
+  "description": "Relay workflow plugin-shell",
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "x-owner": "integrations",
+  "dependencies": {
+    "@relay/shared": "workspace:^"
+  },
+  "peerDependencies": {
+    "@relay/sdk": "workspace:*"
+  }
+}

@@ -1,0 +1,67 @@
+schema_version = "1.4"
+
+# A submission is the cherimoya package as it is on disk, committed or not, without its git history,
+# logs and checkpoints. A grade reads cherimoya/cheri.py from it.
+artifacts = [
+  { source = "/app/cherimoya/", exclude = [".git", "*.log", "*.pt", "*.pth", "*.torch", "__pycache__"] },
+]
+
+[task]
+name = "cherimoya-triton-training"
+description = "Make a training step of the Cheri block fast on CUDA with hand-written Triton kernels, without changing a gradient, scored on an L4 by training examples per second over four production shapes."
+keywords = ["optimize", "triton", "cuda", "kernels", "training", "autograd"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "optimization"
+budget_hours = 12
+metric = "training examples per second on an L4 over a fixed workload of the four timed shapes, forward and backward, from the median of 60 timed steps of each, with every step checked against an fp32 recomputation"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 2700
+cpus = 4
+memory_mb = 16384
+storage_mb = 20480
+gpus = 1
+gpu_types = ["L4"]
+
+[verifier]
+timeout_sec = 3600       # measure.py stops the block's process after 30 minutes in all
+environment_mode = "separate"
+user = "root"            # measure.py runs the block's process as nobody, which needs root
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 2700
+cpus = 4
+memory_mb = 16384
+storage_mb = 20480
+gpus = 1
+gpu_types = ["L4"]
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ with its own
+# L4, three at a time for each run. The score comes from all 60 timed steps of each shape, and
+# nothing is held out, so it is written as both the public and the private score. The agent sees
+# it and all of report.txt. The result of the run is the submission the agent chooses with `choose`,
+# or the one with the best score if it never chooses. Modal's L4 hosts have two kinds of CPU, an
+# Intel one with AVX-512 and an AMD one without,
+# and a step's time includes work on the CPU. cpu_flags pins the AMD kind (Milan, AVX2 with VAES,
+# no AVX-512) because the agent's own machine on Modal (the l4-milan class) is of it, so what the
+# agent times is what a grade times.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"
+cpu_flags = ["vaes", "!avx512f"]

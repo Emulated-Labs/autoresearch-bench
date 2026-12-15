@@ -1,0 +1,4 @@
+{"run_id": "practice_01", "started_at": "2025-01-01T08:00:00+00:00", "batches": ["practice_a"]}
+{"run_id": "practice_02", "started_at": "2025-01-02T08:00:00+00:00", "batches": ["practice_a", "practice_b"]}
+{"run_id": "practice_03", "started_at": "2025-01-02T08:00:00+00:00", "batches": ["practice_b"]}
+{"run_id": "practice_04", "started_at": "2025-01-02T08:00:00+00:00", "batches": ["practice_c", "practice_a"]}

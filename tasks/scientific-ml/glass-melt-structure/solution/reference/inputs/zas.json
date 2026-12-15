@@ -1,0 +1,325 @@
+{
+ "system": "(ZnO)x (Al2O3)y (SiO2)1-x-y glasses, melt-quenched, measured at room temperature (about 298 K)",
+ "glasses": [
+  {
+   "id": "G01",
+   "mole_fraction": {
+    "ZnO": 0.425,
+    "Al2O3": 0.075,
+    "SiO2": 0.5
+   },
+   "atom_fraction": {
+    "Zn": 0.155963,
+    "Al": 0.055046,
+    "Si": 0.183486,
+    "O": 0.605505
+   },
+   "number_density_per_A3": 0.0773
+  },
+  {
+   "id": "G02",
+   "mole_fraction": {
+    "ZnO": 0.4,
+    "Al2O3": 0.1,
+    "SiO2": 0.5
+   },
+   "atom_fraction": {
+    "Zn": 0.142857,
+    "Al": 0.071429,
+    "Si": 0.178571,
+    "O": 0.607143
+   },
+   "number_density_per_A3": 0.0781
+  },
+  {
+   "id": "G03",
+   "mole_fraction": {
+    "ZnO": 0.375,
+    "Al2O3": 0.125,
+    "SiO2": 0.5
+   },
+   "atom_fraction": {
+    "Zn": 0.130435,
+    "Al": 0.086957,
+    "Si": 0.173913,
+    "O": 0.608696
+   },
+   "number_density_per_A3": 0.0781
+  },
+  {
+   "id": "G04",
+   "mole_fraction": {
+    "ZnO": 0.3264,
+    "Al2O3": 0.1736,
+    "SiO2": 0.5
+   },
+   "atom_fraction": {
+    "Zn": 0.108051,
+    "Al": 0.114936,
+    "Si": 0.165519,
+    "O": 0.611494
+   },
+   "number_density_per_A3": 0.0776
+  },
+  {
+   "id": "G05",
+   "mole_fraction": {
+    "ZnO": 0.2778,
+    "Al2O3": 0.2222,
+    "SiO2": 0.5
+   },
+   "atom_fraction": {
+    "Zn": 0.087728,
+    "Al": 0.14034,
+    "Si": 0.157898,
+    "O": 0.614034
+   },
+   "number_density_per_A3": 0.0781
+  },
+  {
+   "id": "G06",
+   "mole_fraction": {
+    "ZnO": 0.25,
+    "Al2O3": 0.25,
+    "SiO2": 0.5
+   },
+   "atom_fraction": {
+    "Zn": 0.076923,
+    "Al": 0.153846,
+    "Si": 0.153846,
+    "O": 0.615385
+   },
+   "number_density_per_A3": 0.0782
+  },
+  {
+   "id": "G07",
+   "mole_fraction": {
+    "ZnO": 0.2222,
+    "Al2O3": 0.2778,
+    "SiO2": 0.5
+   },
+   "atom_fraction": {
+    "Zn": 0.066659,
+    "Al": 0.166677,
+    "Si": 0.149997,
+    "O": 0.616668
+   },
+   "number_density_per_A3": 0.0784
+  },
+  {
+   "id": "G08",
+   "mole_fraction": {
+    "ZnO": 0.2667,
+    "Al2O3": 0.1333,
+    "SiO2": 0.6
+   },
+   "atom_fraction": {
+    "Zn": 0.088903,
+    "Al": 0.08887,
+    "Si": 0.200007,
+    "O": 0.622221
+   },
+   "number_density_per_A3": 0.0751
+  },
+  {
+   "id": "G09",
+   "mole_fraction": {
+    "ZnO": 0.2445,
+    "Al2O3": 0.1555,
+    "SiO2": 0.6
+   },
+   "atom_fraction": {
+    "Zn": 0.079733,
+    "Al": 0.101419,
+    "Si": 0.195663,
+    "O": 0.623186
+   },
+   "number_density_per_A3": 0.0752
+  },
+  {
+   "id": "G10",
+   "mole_fraction": {
+    "ZnO": 0.2222,
+    "Al2O3": 0.1778,
+    "SiO2": 0.6
+   },
+   "atom_fraction": {
+    "Zn": 0.070913,
+    "Al": 0.113487,
+    "Si": 0.191485,
+    "O": 0.624114
+   },
+   "number_density_per_A3": 0.0753
+  },
+  {
+   "id": "G11",
+   "mole_fraction": {
+    "ZnO": 0.2,
+    "Al2O3": 0.2,
+    "SiO2": 0.6
+   },
+   "atom_fraction": {
+    "Zn": 0.0625,
+    "Al": 0.125,
+    "Si": 0.1875,
+    "O": 0.625
+   },
+   "number_density_per_A3": 0.0755
+  },
+  {
+   "id": "G12",
+   "mole_fraction": {
+    "ZnO": 0.1778,
+    "Al2O3": 0.2222,
+    "SiO2": 0.6
+   },
+   "atom_fraction": {
+    "Zn": 0.05443,
+    "Al": 0.136044,
+    "Si": 0.183677,
+    "O": 0.62585
+   },
+   "number_density_per_A3": 0.0757
+  },
+  {
+   "id": "G13",
+   "mole_fraction": {
+    "ZnO": 0.175,
+    "Al2O3": 0.175,
+    "SiO2": 0.65
+   },
+   "atom_fraction": {
+    "Zn": 0.055118,
+    "Al": 0.110236,
+    "Si": 0.204724,
+    "O": 0.629921
+   },
+   "number_density_per_A3": 0.0734
+  },
+  {
+   "id": "G14",
+   "mole_fraction": {
+    "ZnO": 0.1667,
+    "Al2O3": 0.1333,
+    "SiO2": 0.7
+   },
+   "atom_fraction": {
+    "Zn": 0.053776,
+    "Al": 0.086003,
+    "Si": 0.225814,
+    "O": 0.634408
+   },
+   "number_density_per_A3": 0.0727
+  },
+  {
+   "id": "G15",
+   "mole_fraction": {
+    "ZnO": 0.15,
+    "Al2O3": 0.15,
+    "SiO2": 0.7
+   },
+   "atom_fraction": {
+    "Zn": 0.047619,
+    "Al": 0.095238,
+    "Si": 0.222222,
+    "O": 0.634921
+   },
+   "number_density_per_A3": 0.0729
+  },
+  {
+   "id": "G16",
+   "mole_fraction": {
+    "ZnO": 0.1333,
+    "Al2O3": 0.1667,
+    "SiO2": 0.7
+   },
+   "atom_fraction": {
+    "Zn": 0.041655,
+    "Al": 0.104184,
+    "Si": 0.218743,
+    "O": 0.635418
+   },
+   "number_density_per_A3": 0.0733
+  }
+ ],
+ "neutron_coherent_scattering_length_fm": {
+  "Zn": 5.68,
+  "Al": 3.449,
+  "Si": 4.1491,
+  "O": 5.803
+ },
+ "xray_form_factor": {
+  "form": "f0(k) = c + sum_i a_i exp(-b_i s^2), s = k / (4 pi) in 1/A (neutral atoms)",
+  "coefficients": {
+   "Zn": {
+    "a": [
+     14.741002,
+     6.907748,
+     4.642337,
+     2.191766,
+     38.424042
+    ],
+    "b": [
+     3.388232,
+     0.243315,
+     11.903689,
+     63.31213,
+     0.000397
+    ],
+    "c": -36.915829
+   },
+   "Al": {
+    "a": [
+     4.730796,
+     2.313951,
+     1.54198,
+     1.117564,
+     3.154754
+    ],
+    "b": [
+     3.628931,
+     43.051167,
+     0.09596,
+     108.932388,
+     1.555918
+    ],
+    "c": 0.139509
+   },
+   "Si": {
+    "a": [
+     5.275329,
+     3.191038,
+     1.511514,
+     1.356849,
+     2.519114
+    ],
+    "b": [
+     2.631338,
+     33.730728,
+     0.081119,
+     86.288643,
+     1.170087
+    ],
+    "c": 0.145073
+   },
+   "O": {
+    "a": [
+     2.960427,
+     2.508818,
+     0.637853,
+     0.722838,
+     1.142756
+    ],
+    "b": [
+     14.182259,
+     5.936858,
+     0.112726,
+     34.958481,
+     0.39024
+    ],
+    "c": 0.027014
+   }
+  }
+ },
+ "structure_factor_definition": "Faber-Ziman total structure factor S(k) = 1 + sum_a sum_b c_a c_b w_a(k) w_b(k) [S_ab(k) - 1] / <w(k)>^2, with c_a the atom fractions, w_a = b_a (neutron, k-independent) or f0_a(k) (X-ray), <w> = sum_a c_a w_a, and S_ab(k) = 1 + 4 pi rho int r^2 [g_ab(r) - 1] sin(kr)/(kr) dr the Faber-Ziman partial structure factors (rho the atom number density). S(k) tends to 1 at large k."
+}

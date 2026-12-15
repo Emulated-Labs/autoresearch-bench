@@ -1,0 +1,63 @@
+schema_version = "1.4"
+
+# What `submit` sends: the results folder, where the agent writes predictions.csv. The rest of /app
+# (the agent's models, trajectories and code) stays on its machine.
+artifacts = [{ source = "/app/results/" }]
+
+[task]
+name = "glass-melt-structure"
+description = "Build atomic models of 23 oxide glasses and an oxide melt, with the measured X-ray structure factors of all but one to go on, and predict their held-out neutron structure factors, and predict the X-ray structure factors of seven molten chlorides, scored by Wright's R_chi in real space."
+keywords = ["materials-science", "glass", "molten-salt", "total-scattering", "molecular-dynamics", "reverse-monte-carlo"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "Wright R_chi between the predicted and the measured held-out D(r), lower is better: public, the mean over the 16 zinc aluminosilicate glasses, and private, the mean over the other four families of the mean of each family"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages and the MACE weights, the running container follows [agent]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 65536
+storage_mb = 65536
+gpus = 1
+gpu_types = ["L40S"]
+
+[verifier]
+timeout_sec = 600        # a grade takes seconds
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 1800
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/, three at a
+# time for each run. The held-out measurements stay in that image and never reach the agent's
+# container, and a grade runs nothing the agent wrote. The public part is the family of the 16 zinc
+# aluminosilicate glasses and the private part the other four families, so nothing tuned on what a
+# grade shows touches a private curve. The agent sees its public score and report.txt, which holds
+# that score alone, no curve's own R_chi and nothing of the private curves. The result of the run is
+# the private score of the submission the agent chooses with `choose`, or of the one with the best
+# public score if it never chooses.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = false
+final = "designated"
+agent_submits = true
+max_parallel = 3
+shown_file = "report.txt"

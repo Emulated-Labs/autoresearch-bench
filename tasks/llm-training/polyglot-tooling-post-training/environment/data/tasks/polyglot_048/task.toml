@@ -1,0 +1,37 @@
+reward_type = "bounded_continuous"
+name = "cargo-feature-migration"
+version = "1.0"
+submit_paths = ["/app/answer.json"]
+artifacts = ["/app/answer.json"]
+[metadata]
+benchmark = "workspace-semantics"
+family = "tooling-migration"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://www.debian.org/"
+source_license = "MIT; Debian package licenses"
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+[solution]
+timeout_sec = 600
+[reward]
+reward_type = "bounded_continuous"

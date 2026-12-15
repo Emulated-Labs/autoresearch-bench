@@ -1,0 +1,1 @@
+The migration directory mixes forward and rollback files and contains an archive. A provenance manifest selects forward migrations in numeric order and records input and generated output hashes. The reference constructs a temporary sqlc configuration and generates the output afresh.

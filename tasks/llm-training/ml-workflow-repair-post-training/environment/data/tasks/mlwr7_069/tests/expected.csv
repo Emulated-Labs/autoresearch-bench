@@ -1,0 +1,13 @@
+run_id,status,batch_id,reason
+run_01,blocked,batch_01,critical_failure
+run_02,blocked,batch_10,no_validation
+run_03,blocked,batch_09,critical_failure
+run_04,blocked,batch_04,critical_failure
+run_05,blocked,batch_06,critical_failure
+run_06,blocked,batch_09,no_validation
+run_07,ok,,
+run_08,ok,,
+run_09,blocked,batch_02,critical_failure
+run_10,blocked,batch_07,critical_failure
+run_11,blocked,batch_02,critical_failure
+run_12,ok,,

@@ -1,0 +1,9 @@
+{
+  "name": "@stream/auth",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "zod": "catalog:common"
+  }
+}

@@ -1,0 +1,74 @@
+schema_version = "1.4"
+
+# What `submit` sends: the varseq tree as it is on disk, committed or not, without its git history,
+# logs and bytecode caches. A grade imports design() from it. The rest of /app (the agent's
+# experiments and scratch) is not sent.
+artifacts = [
+  { source = "/app/solution/", exclude = [".git", "*.log", "__pycache__"] },
+]
+
+[task]
+name = "regulatory-dna-design"
+description = "Design eight 249 bp enhancers for the developmental track by editing natural sequences the search first sees in the grade, with 40,000 queries to an activity model, four such calls to a grade, scored on CPU by the activity three held-out models give the designs: four of each call's eight carry the shown number and the rest the deciding one, drawn in the grade and not shown."
+keywords = ["design", "genomics", "enhancers", "deepstarr", "cpu"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "the held-out z-score of the designed sequences on the developmental track: each design's z-score under each of three held-out models, the minimum over the models, then the mean over the designs. A grade makes the graded call four times, each on its own starting sequences and with its own queries. The shown number covers four of each call's eight designs, sixteen in all, drawn in the grade and not shown, and the deciding number the four of each call that are left. Everything else a grade checks is a condition it is valid under."
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"   # no package index either, so nothing can be installed over varseq
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 2700
+cpus = 4
+memory_mb = 16384
+storage_mb = 20480
+
+# Harbor only (arx ignores healthchecks and replaces the entrypoint). The scoring service has to be
+# up before the agent queries the oracle. Harbor on Modal replaces the image's entrypoint with its
+# own command, so this healthcheck starts the service there, before the agent's user is applied.
+# Under arx, varseq/oracle.py starts it on the first oracle call, through the same setuid
+# seqdesign-ensure (environment/Dockerfile).
+[environment.healthcheck]
+command = "/usr/local/bin/seqdesign-ensure && test -S /run/seqdesign/oracle.sock"
+interval_sec = 5
+timeout_sec = 180
+start_period_sec = 240
+start_interval_sec = 5
+retries = 3
+
+[verifier]
+timeout_sec = 5400       # four graded calls at 600 s, four other steps at 120 s and 60 s of stopping and clearing after each, with room over
+environment_mode = "separate"   # design() and the held-out models never share a container with the agent
+user = "root"            # grade.py runs design() as another user and serves the oracle itself, which needs root
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 2700
+cpus = 4
+memory_mb = 16384
+storage_mb = 20480
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/, three at a
+# time for each run. The held-out models stay in that image and never reach the agent's container.
+# The agent sees its public score (four of each graded call's eight designs, drawn in the grade and
+# not shown) and report.txt. The result of the run is the private score (the four of each call that
+# are left) of the submission the agent chooses with `choose`, or of the one with the best public
+# score if it never chooses. No cpu_flags: nothing a grade measures is a time, and the wall clocks
+# are there to stop a call that hangs.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"

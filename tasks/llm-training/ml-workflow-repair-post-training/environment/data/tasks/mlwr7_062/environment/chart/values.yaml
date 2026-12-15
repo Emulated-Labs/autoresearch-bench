@@ -1,0 +1,5 @@
+replicaCount: 2
+image: {repository: example/inference, tag: stable}
+resources:
+  limits: {cpu: "2", memory: 4Gi}
+model: {uri: "s3://models/default"}

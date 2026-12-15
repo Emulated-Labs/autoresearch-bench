@@ -1,0 +1,8 @@
+[workspace]
+resolver = "1"
+members = ["crates/geo-geometry", "crates/geo-derive", "crates/geo-codec", "crates/geo-window", "crates/geo-render", "crates/geo-plugin", "crates/geo-sdk", "crates/geo-cli", "crates/geo-service", "crates/geo-examples", "crates/geo-bench", "crates/geo-package"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"

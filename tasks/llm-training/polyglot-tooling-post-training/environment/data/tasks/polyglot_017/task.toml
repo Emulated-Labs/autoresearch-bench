@@ -1,0 +1,41 @@
+reward_type = "bounded_continuous"
+name = "Protocol migration"
+version = "1.0"
+submit_paths = ["/app/answer.json"]
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "platform-migration"
+family = "cross-ecosystem"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Debian bookworm https://www.debian.org/; TypeScript https://github.com/microsoft/TypeScript (Apache-2.0); Go https://go.dev/ (BSD-3-Clause)"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 1
+memory_mb = 1024
+storage_mb = 10240
+
+[reward]
+reward_type = "bounded_continuous"

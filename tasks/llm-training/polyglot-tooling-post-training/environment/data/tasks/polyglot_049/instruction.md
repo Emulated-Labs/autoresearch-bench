@@ -1,0 +1,5 @@
+Determine the public surfaces produced by the SDK generator’s old v1 configuration and its mechanical v2 conversion, along with the explicit v2 profiles that preserve the old behavior. The v2 configuration drops implicit v1 defaults. The schemas and generator implementations are in `/app/suite`.
+
+Write `/app/answer.json` as a JSON array ordered first by target (`billing`, `catalog`, `identity`, `search`), then by case (`aliases`, `base`, `fields`). Each row must contain exactly `target`, `case`, `legacy`, `converted`, `retained`, and `compatible`. `target` and `case` are strings. `legacy` and `converted` are normalized surfaces. `retained` is the complete v2 profile preserving legacy behavior; use the same retained profile for every case of a target. `compatible` is true exactly when the converted surface equals the legacy surface. Use the surface and profile formats described in `/app/suite/README.md`. Lists retain their documented order. JSON object key order and whitespace do not matter.
+
+Time limit: 30 minutes. Machine: 4 CPU cores, 8 GB memory, no GPU, no internet access.

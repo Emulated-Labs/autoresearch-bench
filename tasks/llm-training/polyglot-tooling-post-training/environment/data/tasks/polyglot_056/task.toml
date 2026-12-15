@@ -1,0 +1,41 @@
+version = "1.0"
+name = "go-report-inventory"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "release-forensics"
+family = "published-artifact"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Go https://go.dev/ BSD-3-Clause; Debian https://www.debian.org/ DFSG; task corpus and code original MIT"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+gpus = 0
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 1024
+gpus = 0
+
+[reward]
+reward_type = "bounded_continuous"

@@ -1,0 +1,186 @@
+{
+  "turns": [
+    {
+      "user": "Stop applying the lowercase rule. Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        },
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café\nquiet",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word café.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "café"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber in the quiet room",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the lowercase rule. Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "lowercase"
+        },
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": true
+        },
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "MOSS",
+          "regenerated": true
+        },
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the required word currently required. Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "keyword"
+        },
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the lowercase rule. Stop applying the required word currently required.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        },
+        {
+          "op": "revoke",
+          "type": "keyword"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "１２ steps",
+          "regenerated": true
+        },
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the rule forbidding decimal digits. Stop applying the lowercase rule.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "no_digits"
+        },
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": true
+        },
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café\nquiet",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "a modest answer",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

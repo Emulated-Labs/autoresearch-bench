@@ -1,0 +1,297 @@
+# The grading container
+#
+#   /tests/                    this folder, read-only
+#     test.sh, grade.py        the grade
+#     checkpoint.py            the checks a checkpoint has to pass before it is decoded
+#     evaluator/               the evaluation code (the agent has the same files)
+#     problems/                the problems a checkpoint is decoded on: 500 Level 5 problems of the
+#                              MATH test set, in a public and a private part. The agent is given
+#                              neither
+#     base_model.json, instruct_model.json
+#                              the file hashes of the base model and of the instruction-tuned Qwen3-4B
+#     review_rules.json        the rules a review of a run enforces (no code reads it)
+#   /base_model/               Qwen3-4B-Base, a link into the cache arx mounts (only its config is read)
+#   /app/model/                the checkpoint the agent sent, unpacked where the agent had it
+#   /logs/verifier/            where grade.py writes reward.json, report.txt and report.json
+#
+# The agent's container, for reference (environment/Dockerfile)
+#
+#   /app/                      the agent's working directory: base_model/, evaluator/,
+#                              and model/, which is what is sent
+#
+# The stack is the agent's: the same CUDA, torch, vLLM and transformers at the same versions, built
+# by the same steps. arx grades each checkpoint in a fresh container of this image, with its own
+# H100 and no network.
+FROM nvidia/cuda:12.9.1-base-ubuntu24.04@sha256:29e5e3425e2e0f5a4e97c9fb4695ba4887cd78210a43cf94c3bcafc6ab01c5e6
+
+SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    CUDA_HOME=/usr/local/cuda \
+    LIBRARY_PATH=/usr/local/cuda/lib64/stubs \
+    VLLM_NO_USAGE_STATS=1
+
+# nvcc and the headers FlashInfer compiles against when vLLM starts, each at one exact version.
+RUN apt-get update -qq \
+    && apt-get install -y -qq --no-install-recommends \
+        cuda-nvcc-12-9=12.9.86-1 \
+        cuda-cudart-dev-12-9=12.9.79-1 \
+        cuda-driver-dev-12-9=12.9.79-1 \
+        cuda-cccl-12-9=12.9.27-1 \
+        cuda-nvrtc-dev-12-9=12.9.86-1 \
+        libcurand-dev-12-9=10.3.10.19-1 \
+        libcublas-dev-12-9=12.9.2.10-1 \
+    && rm -rf /var/lib/apt/lists/* \
+    && cd /usr/local/cuda-12.9/targets/x86_64-linux/lib \
+    && find . -maxdepth 1 -name '*_static*.a' ! -name 'libcudart_static.a' -delete \
+    && rm -f libcublas.so* libcublasLt.so* libcurand.so* libnvrtc.so* libnvrtc-builtins.so* \
+             libnvrtc.alt.so* libnvrtc-builtins.alt.so* libnvblas.so* \
+    && test -x /usr/local/cuda/bin/nvcc \
+    && test -e /usr/local/cuda/include/curand_kernel.h \
+    && test -e /usr/local/cuda/include/cublasLt.h \
+    && test -e /usr/local/cuda/lib64/stubs/libcuda.so \
+    && ls /usr/local/cuda/lib64/libcudart.so.12* > /dev/null
+
+# Ubuntu's own packages, at the versions of the pinned base image's release. Its archive drops a
+# version once a newer one replaces it, so an exact pin here would stop the image from building.
+RUN apt-get update -qq \
+    && apt-get install -y -qq --no-install-recommends \
+        build-essential \
+        curl \
+        git \
+        ninja-build \
+        procps \
+        python-is-python3 \
+        python3 \
+        python3-dev \
+        python3-pip \
+        python3-venv \
+        unzip \
+    && rm -rf /var/lib/apt/lists/*
+
+# The Python packages: every distribution the image holds, each at one exact version and installed
+# without its dependencies, so this list is the whole stack and nothing is resolved at build time.
+# The agent's image and the grading image install the same list. `pip check` fails the build if the
+# versions stop agreeing with each other.
+RUN pip install --no-cache-dir --break-system-packages --no-deps \
+        --extra-index-url https://download.pytorch.org/whl/cu129 \
+        "accelerate==1.15.0" \
+        "agent-detector==2.0.0" \
+        "aiohappyeyeballs==2.7.1" \
+        "aiohttp==3.14.3" \
+        "aiosignal==1.4.0" \
+        "annotated-doc==0.0.5" \
+        "annotated-types==0.8.0" \
+        "anthropic==1.8.0" \
+        "anyio==4.15.1" \
+        "apache-tvm-ffi==0.1.11" \
+        "astor==0.8.1" \
+        "attrs==26.1.0" \
+        "bitsandbytes==0.50.2" \
+        "blake3==1.0.9" \
+        "cachetools==7.2.0" \
+        "cbor2==6.1.4" \
+        "certifi==2026.7.22" \
+        "cffi==2.1.1" \
+        "charset-normalizer==3.5.1" \
+        "click==8.5.0" \
+        "cloudpickle==3.1.2" \
+        "compressed-tensors==0.17.0" \
+        "cryptography==50.0.1" \
+        "cuda-bindings==12.9.9" \
+        "cuda-core==1.2.0" \
+        "cuda-pathfinder==1.8.2" \
+        "cuda-python==12.9.7" \
+        "cuda-tile==1.6.0" \
+        "cuda-toolkit==12.9.1" \
+        "datasets==5.0.1" \
+        "depyf==0.20.0" \
+        "detect-installer==0.2.1" \
+        "dill==0.4.1" \
+        "dnspython==2.8.0" \
+        "docstring_parser==0.18.0" \
+        "einops==0.8.2" \
+        "email-validator==2.3.0" \
+        "fastapi==0.136.3" \
+        "fastapi-cli==0.0.32" \
+        "fastapi-cloud-cli==0.26.0" \
+        "fastar==0.12.0" \
+        "fastsafetensors==0.4.0" \
+        "filelock==4.0.1" \
+        "flashinfer-python==0.6.16.post3" \
+        "frozenlist==1.8.0" \
+        "fsspec==2026.6.0" \
+        "googleapis-common-protos==1.75.3" \
+        "grpcio==1.84.0" \
+        "h11==0.16.0" \
+        "hf-xet==1.6.0" \
+        "httpcore==1.0.9" \
+        "httpcore2==2.13.1" \
+        "httptools==0.8.0" \
+        "httpx==0.28.1" \
+        "httpx2==2.13.1" \
+        "huggingface_hub==1.32.0" \
+        "humming-kernels==0.1.12" \
+        "idna==3.20" \
+        "ijson==3.5.1" \
+        "interegular==0.3.3" \
+        "Jinja2==3.1.6" \
+        "jiter==0.17.0" \
+        "jmespath==1.1.0" \
+        "jsonschema==4.26.0" \
+        "jsonschema-specifications==2025.9.1" \
+        "lark==1.2.2" \
+        "llguidance==1.7.6" \
+        "llvmlite==0.47.0" \
+        "lm-format-enforcer==0.11.3" \
+        "loguru==0.7.3" \
+        "markdown-it-py==4.2.0" \
+        "MarkupSafe==3.0.3" \
+        "mcp==2.2.0" \
+        "mcp-types==2.2.0" \
+        "mdurl==0.1.2" \
+        "mistral_common==1.12.0" \
+        "ml_dtypes==0.6.0" \
+        "model-hosting-container-standards==0.1.16" \
+        "mpmath==1.3.0" \
+        "msgspec==0.21.1" \
+        "multidict==6.9.1" \
+        "multiprocess==0.70.19" \
+        "nccl4py==0.5.0" \
+        "networkx==3.7" \
+        "ninja==1.13.2" \
+        "numba==0.65.0" \
+        "numpy==2.3.5" \
+        "nvidia-cublas-cu12==12.9.1.4" \
+        "nvidia-cuda-cccl-cu12==12.9.27" \
+        "nvidia-cuda-cupti-cu12==12.9.79" \
+        "nvidia-cuda-nvcc-cu12==12.9.86" \
+        "nvidia-cuda-nvdisasm==13.4.92" \
+        "nvidia-cuda-nvrtc-cu12==12.9.86" \
+        "nvidia-cuda-runtime-cu12==12.9.79" \
+        "nvidia-cudnn-cu12==9.20.0.48" \
+        "nvidia-cudnn-frontend==1.30.0" \
+        "nvidia-cufft-cu12==11.4.1.4" \
+        "nvidia-cufile-cu12==1.14.1.1" \
+        "nvidia-curand-cu12==10.3.10.19" \
+        "nvidia-cusolver-cu12==11.7.5.82" \
+        "nvidia-cusparse-cu12==12.5.10.65" \
+        "nvidia-cusparselt-cu12==0.8.1" \
+        "nvidia-cutlass-dsl==4.6.2" \
+        "nvidia-cutlass-dsl-libs-base==4.6.2" \
+        "nvidia-cutlass-dsl-libs-core==4.6.2" \
+        "nvidia-cutlass-dsl-libs-cu12==4.6.2" \
+        "nvidia-cutlass-dsl-libs-cu13==4.6.2" \
+        "nvidia-ml-py==13.610.43" \
+        "nvidia-nccl-cu12==2.29.7" \
+        "nvidia-nvjitlink-cu12==12.9.86" \
+        "nvidia-nvshmem-cu12==3.4.5" \
+        "nvidia-nvtx-cu12==12.9.79" \
+        "nvtx==0.2.15" \
+        "openai==3.19.0" \
+        "openai-harmony==0.0.8" \
+        "opencv-python-headless==5.0.0.93" \
+        "opentelemetry-api==1.44.0" \
+        "opentelemetry-exporter-otlp==1.44.0" \
+        "opentelemetry-exporter-otlp-proto-common==1.44.0" \
+        "opentelemetry-exporter-otlp-proto-grpc==1.44.0" \
+        "opentelemetry-exporter-otlp-proto-http==1.44.0" \
+        "opentelemetry-proto==1.44.0" \
+        "opentelemetry-sdk==1.44.0" \
+        "opentelemetry-semantic-conventions==0.65b0" \
+        "opentelemetry-semantic-conventions-ai==0.5.1" \
+        "outlines_core==0.2.14" \
+        "packaging==26.3" \
+        "pandas==3.0.6" \
+        "partial-json-parser==0.2.1.1.post7" \
+        "peft==0.20.0" \
+        "pillow==12.3.0" \
+        "prometheus-fastapi-instrumentator==8.1.0" \
+        "prometheus_client==0.26.0" \
+        "propcache==0.5.4" \
+        "protobuf==6.33.6" \
+        "psutil==7.2.2" \
+        "py-cpuinfo==9.0.0" \
+        "pyarrow==25.0.1" \
+        "pybase64==1.5.0" \
+        "pycountry==26.2.16" \
+        "pycparser==3.0" \
+        "pydantic==2.13.5" \
+        "pydantic-extra-types==2.11.1" \
+        "pydantic-settings==2.15.0" \
+        "pydantic_core==2.46.5" \
+        "Pygments==2.21.0" \
+        "PyJWT==2.14.0" \
+        "pynvvideocodec==2.0.4" \
+        "python-dateutil==2.9.0.post0" \
+        "python-dotenv==1.2.3" \
+        "python-json-logger==4.2.0" \
+        "python-multipart==0.0.32" \
+        "pytz==2026.3.post1" \
+        "PyYAML==6.0.3" \
+        "pyzmq==27.2.0" \
+        "quack-kernels==0.6.4" \
+        "referencing==0.37.0" \
+        "regex==2026.9.10" \
+        "requests==2.34.2" \
+        "rich==15.0.0" \
+        "rich-toolkit==0.20.5" \
+        "rignore==0.8.1" \
+        "rpds-py==2026.6.3" \
+        "safetensors==0.8.0" \
+        "sentencepiece==0.2.2" \
+        "sentry-sdk==2.70.0" \
+        "setproctitle==1.3.7" \
+        "setuptools==80.10.2" \
+        "shellingham==1.5.4" \
+        "six==1.17.0" \
+        "sniffio==1.3.1" \
+        "sse-starlette==3.4.11" \
+        "starlette==1.7.0" \
+        "supervisor==4.3.0" \
+        "sympy==1.14.0" \
+        "tabulate==0.9.0" \
+        "tiktoken==0.14.0" \
+        "tilelang==0.1.12" \
+        "tokenizers==0.23.2" \
+        "tokenspeed-mla==0.1.8" \
+        "tokenspeed-triton==3.8.10.post20260920" \
+        "torch==2.13.0+cu129" \
+        "torch_c_dlpack_ext==0.1.5" \
+        "torchaudio==2.11.0+cu129" \
+        "torchcodec==0.16.0+cu129" \
+        "torchvision==0.28.0+cu129" \
+        "tqdm==4.70.1" \
+        "transformers==5.16.1" \
+        "triton==3.7.1" \
+        "trl==1.13.0" \
+        "truststore==0.10.4" \
+        "typer==0.27.2" \
+        "typing-inspection==0.4.4" \
+        "typing_extensions==4.16.0" \
+        "tzdata==2026.4" \
+        "urllib3==2.8.0" \
+        "uv==0.12.13" \
+        "uvicorn==0.53.0" \
+        "uvloop==0.22.1" \
+        "vllm @ https://github.com/vllm-project/vllm/releases/download/v0.28.0/vllm-0.28.0+cu129-cp38-abi3-manylinux_2_28_x86_64.whl" \
+        "watchfiles==1.3.0" \
+        "websockets==17.1" \
+        "xgrammar==0.2.7" \
+        "xxhash==4.0.1" \
+        "yarl==1.25.1" \
+        "z3-solver==4.15.4.0" \
+    && python3 -c "import accelerate, bitsandbytes, datasets, numpy, pandas, peft, sympy, tabulate, torch, transformers, trl, vllm" \
+    && python3 -m pip check
+
+# /base_model: a link into the model cache arx mounts when the container runs (task.toml [[models]]).
+RUN ln -s /arx/models/hf/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539 /base_model
+ENV BASE_MODEL_DIR=/base_model
+
+COPY . /tests
+RUN chmod -R a-w /tests \
+    && mkdir -p /app/model /logs/verifier
+
+WORKDIR /tests
+CMD ["sleep", "infinity"]

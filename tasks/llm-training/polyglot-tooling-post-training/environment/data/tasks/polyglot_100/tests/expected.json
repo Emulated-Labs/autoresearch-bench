@@ -1,0 +1,429 @@
+{
+  "commands": [
+    {
+      "id": 0,
+      "name": "attach",
+      "owner": "stream",
+      "summary": "Attach a channel record",
+      "digest": "9f40f604c52c36fb9fd33d38be1b309cfbac26292d506738f1a0159a461d388c"
+    },
+    {
+      "id": 1,
+      "name": "audit",
+      "owner": "inspect",
+      "summary": "Audit a channel record",
+      "digest": "a4d4959691fab4a8fb0a3c0fab5723ce615d802b40b654081797ae1210ce55ad"
+    },
+    {
+      "id": 2,
+      "name": "close",
+      "owner": "bridge",
+      "summary": "Close a channel record",
+      "digest": "85c170d3b5e372db232d842ca363f79366495e6e034f452dcbe6dacaa72155e6"
+    },
+    {
+      "id": 3,
+      "name": "create",
+      "owner": "stream",
+      "summary": "Create a channel record",
+      "digest": "1295d407ebecc23b51c22bcc15edcdc1b595ac23a65e3d6cf19e03960c94141c"
+    },
+    {
+      "id": 4,
+      "name": "describe",
+      "owner": "bridge",
+      "summary": "Describe a channel record",
+      "digest": "af646f8ac37b9bf2d0cd31969a4286f1ceb0d4d87455d9dcf1a22fd5b7a977e8"
+    },
+    {
+      "id": 5,
+      "name": "drain",
+      "owner": "relay",
+      "summary": "Drain a channel record",
+      "digest": "2d68010a39aaf9826fefd47c605dc838b85b8c72a1ff464b316472b269257e58"
+    },
+    {
+      "id": 6,
+      "name": "export",
+      "owner": "archive",
+      "summary": "Export a channel record",
+      "digest": "75c767045078b323251ce0681a60a6d57d1d617baae1318c357d213ede7bdcdf"
+    },
+    {
+      "id": 7,
+      "name": "fetch",
+      "owner": "stream",
+      "summary": "Fetch a channel record",
+      "digest": "e1ab3cd659f430a2475b48ddb4625ac5c16c57c28e5d01aba2b63ada8e3c3f8e"
+    },
+    {
+      "id": 8,
+      "name": "follow",
+      "owner": "relay",
+      "summary": "Follow a channel record",
+      "digest": "143c6682966ff40eb072854892e99b96e9795f30b82bc7d4c452f254417e4c61"
+    },
+    {
+      "id": 9,
+      "name": "forget",
+      "owner": "archive",
+      "summary": "Forget a channel record",
+      "digest": "b6077a50fa2260c9059b0be509884d55c27eb12ef05353b9174826c99b95bb76"
+    },
+    {
+      "id": 10,
+      "name": "inspect",
+      "owner": "stream",
+      "summary": "Inspect a channel record",
+      "digest": "e900916cde63e37cecb4402d432611c2467ddc3060d33c636f1b630e559d0374"
+    },
+    {
+      "id": 11,
+      "name": "join",
+      "owner": "channel",
+      "summary": "Join a channel record",
+      "digest": "e99164f71d193d41a4c5e9ad24a224f4be108a291b9b00c6bcbd02cf33d68cb5"
+    },
+    {
+      "id": 12,
+      "name": "leave",
+      "owner": "stream",
+      "summary": "Leave a channel record",
+      "digest": "bf869eb83289c0efe2dfe8411c09bbbe5e76bb53acc4bf5654469e6fa877da14"
+    },
+    {
+      "id": 13,
+      "name": "open",
+      "owner": "stream",
+      "summary": "Open a channel record",
+      "digest": "9d44a1f399fa68e63a22c58247c1646c2ea9c9de8624a23f800588d0b5434cd7"
+    },
+    {
+      "id": 14,
+      "name": "reconcile",
+      "owner": "channel",
+      "summary": "Reconcile a channel record",
+      "digest": "bcd949a46dbce3353858a4c5254f57d690b1d61fa08b9adf34bd580d78e7e5a2"
+    },
+    {
+      "id": 15,
+      "name": "remove",
+      "owner": "relay",
+      "summary": "Remove a channel record",
+      "digest": "e3c0daebe41827f19cdfd67c752245c88b2a12ed5f99ed8664b91b55fc2396ad"
+    },
+    {
+      "id": 16,
+      "name": "rename",
+      "owner": "archive",
+      "summary": "Rename a channel record",
+      "digest": "13f4cad21e6f056e9f4da1e69636be79f2f61fc6e336d821c71c795c4191b064"
+    },
+    {
+      "id": 17,
+      "name": "route",
+      "owner": "inspect",
+      "summary": "Route a channel record",
+      "digest": "cf3c8c1574f4d61fa9ba943588af41339059415a962c4cb62cffed0e190e8444"
+    },
+    {
+      "id": 18,
+      "name": "scan",
+      "owner": "bridge",
+      "summary": "Scan a channel record",
+      "digest": "13062d1d2342e2c7465dd18bb066238055ef22e76a1a230d83622ad389d198fb"
+    },
+    {
+      "id": 19,
+      "name": "seal",
+      "owner": "channel",
+      "summary": "Seal a channel record",
+      "digest": "6998125caaef8d66f01a363c0470ef316dd148aa8105ad48be2a4a539863ff26"
+    },
+    {
+      "id": 20,
+      "name": "show",
+      "owner": "inspect",
+      "summary": "Show a channel record",
+      "digest": "3fbf0dbbe03a6f22fbffee39a074a6a8b18cb535173de991a3e36d1095deec3a"
+    },
+    {
+      "id": 21,
+      "name": "snapshot",
+      "owner": "stream",
+      "summary": "Snapshot a channel record",
+      "digest": "d9315bd12b18713a817503f8a80bf8d4201387bf3d2ed8d7c212ba55e0e4cbbb"
+    },
+    {
+      "id": 22,
+      "name": "start",
+      "owner": "archive",
+      "summary": "Start a channel record",
+      "digest": "42bb9981978aeaed18980a2225fb421e011506eb386c1dba4fcd2d4c2357abe9"
+    },
+    {
+      "id": 23,
+      "name": "status",
+      "owner": "relay",
+      "summary": "Status a channel record",
+      "digest": "bae38cbfd57ca21696e10d9599de064b7ac935351fa938783d4842d46c8c9648"
+    },
+    {
+      "id": 24,
+      "name": "stop",
+      "owner": "bridge",
+      "summary": "Stop a channel record",
+      "digest": "5bcaf6618aa989379826e25c409865bc624899f1068ec694286b8b913f659bf2"
+    },
+    {
+      "id": 25,
+      "name": "sync",
+      "owner": "inspect",
+      "summary": "Sync a channel record",
+      "digest": "4ffb1f3dcf8ca5707a260411d28bf63282628d95c7e2b8d2d89e5bbb469922e7"
+    },
+    {
+      "id": 26,
+      "name": "tail",
+      "owner": "archive",
+      "summary": "Tail a channel record",
+      "digest": "f4f58e3a069ab3b7fbf7653f090914a556a8df0d2fde424ad43948d082b123b4"
+    },
+    {
+      "id": 27,
+      "name": "trace",
+      "owner": "stream",
+      "summary": "Trace a channel record",
+      "digest": "50ce8b58863cb2d836bb477abd76096ece14afdd6f8a4250e9d80a90778838d2"
+    },
+    {
+      "id": 28,
+      "name": "unlock",
+      "owner": "bridge",
+      "summary": "Unlock a channel record",
+      "digest": "161218d705b7b105843d6f8b7dad5fd7b64875ce8d6d2ec884b28121cd3c2e7a"
+    },
+    {
+      "id": 29,
+      "name": "verify",
+      "owner": "inspect",
+      "summary": "Verify a channel record",
+      "digest": "f36294ca5c8cd966fd83b5a5ee5acd164b1a59f4ac3b080db6fd866f727bf764"
+    }
+  ],
+  "inputs": {
+    "attach": [
+      "commands/stream/attach.json"
+    ],
+    "audit": [
+      "commands/inspect/audit.json",
+      "commands/stream/attach.json"
+    ],
+    "close": [
+      "commands/bridge/close.json",
+      "commands/inspect/audit.json",
+      "commands/stream/attach.json"
+    ],
+    "create": [
+      "commands/bridge/close.json",
+      "commands/inspect/audit.json",
+      "commands/stream/attach.json",
+      "commands/stream/create.json"
+    ],
+    "describe": [
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/inspect/audit.json",
+      "commands/stream/attach.json"
+    ],
+    "drain": [
+      "commands/relay/drain.json"
+    ],
+    "export": [
+      "commands/archive/export.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json"
+    ],
+    "fetch": [
+      "commands/relay/drain.json",
+      "commands/stream/fetch.json"
+    ],
+    "follow": [
+      "commands/archive/export.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/relay/follow.json",
+      "commands/stream/attach.json"
+    ],
+    "forget": [
+      "commands/archive/forget.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json"
+    ],
+    "inspect": [
+      "commands/archive/forget.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json",
+      "commands/stream/inspect.json"
+    ],
+    "join": [
+      "commands/archive/export.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/channel/join.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/relay/follow.json",
+      "commands/stream/attach.json"
+    ],
+    "leave": [
+      "commands/stream/leave.json"
+    ],
+    "open": [
+      "commands/stream/open.json"
+    ],
+    "reconcile": [
+      "commands/archive/export.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/channel/reconcile.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json",
+      "commands/stream/create.json",
+      "commands/stream/fetch.json"
+    ],
+    "remove": [
+      "commands/relay/remove.json"
+    ],
+    "rename": [
+      "commands/archive/rename.json",
+      "commands/bridge/close.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json",
+      "commands/stream/fetch.json"
+    ],
+    "route": [
+      "commands/archive/export.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/inspect/audit.json",
+      "commands/inspect/route.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json"
+    ],
+    "scan": [
+      "commands/archive/forget.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/bridge/scan.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json",
+      "commands/stream/inspect.json"
+    ],
+    "seal": [
+      "commands/archive/forget.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/channel/seal.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json"
+    ],
+    "show": [
+      "commands/inspect/show.json"
+    ],
+    "snapshot": [
+      "commands/archive/export.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/channel/join.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/relay/follow.json",
+      "commands/stream/attach.json",
+      "commands/stream/snapshot.json"
+    ],
+    "start": [
+      "commands/archive/forget.json",
+      "commands/archive/start.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json",
+      "commands/stream/create.json"
+    ],
+    "status": [
+      "commands/archive/export.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/relay/status.json",
+      "commands/stream/attach.json"
+    ],
+    "stop": [
+      "commands/bridge/stop.json"
+    ],
+    "sync": [
+      "commands/archive/export.json",
+      "commands/archive/forget.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/bridge/scan.json",
+      "commands/inspect/audit.json",
+      "commands/inspect/sync.json",
+      "commands/relay/drain.json",
+      "commands/relay/status.json",
+      "commands/stream/attach.json",
+      "commands/stream/fetch.json",
+      "commands/stream/inspect.json"
+    ],
+    "tail": [
+      "commands/archive/tail.json"
+    ],
+    "trace": [
+      "commands/archive/forget.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/bridge/stop.json",
+      "commands/channel/seal.json",
+      "commands/inspect/audit.json",
+      "commands/relay/drain.json",
+      "commands/stream/attach.json",
+      "commands/stream/trace.json"
+    ],
+    "unlock": [
+      "commands/bridge/unlock.json"
+    ],
+    "verify": [
+      "commands/archive/export.json",
+      "commands/archive/rename.json",
+      "commands/bridge/close.json",
+      "commands/bridge/describe.json",
+      "commands/channel/join.json",
+      "commands/inspect/audit.json",
+      "commands/inspect/show.json",
+      "commands/inspect/verify.json",
+      "commands/relay/drain.json",
+      "commands/relay/follow.json",
+      "commands/stream/attach.json",
+      "commands/stream/fetch.json",
+      "commands/stream/snapshot.json"
+    ]
+  }
+}

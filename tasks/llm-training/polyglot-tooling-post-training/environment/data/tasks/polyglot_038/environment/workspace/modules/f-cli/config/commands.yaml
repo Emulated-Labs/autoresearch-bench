@@ -1,0 +1,8 @@
+# Adapter platform input
+module: f-cli
+kind: commands
+revision: 15
+fields:
+  - id: string
+  - capability: string
+  - enabled: bool

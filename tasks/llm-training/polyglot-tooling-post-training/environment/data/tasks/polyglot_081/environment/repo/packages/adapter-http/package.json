@@ -1,0 +1,28 @@
+{
+  "name": "@tracelit/adapter-http",
+  "version": "0.6.2",
+  "license": "Apache-2.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "publishConfig": {
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "node --test dist"
+  },
+  "dependencies": {
+    "ajv": "8.12.0",
+    "ajv-formats": "2.1.1"
+  },
+  "peerDependencies": {
+    "@tracelit/sdk-node": "^1.4.0"
+  },
+  "devDependencies": {
+    "@tracelit/sdk-node": "^1.4.0"
+  }
+}

@@ -1,0 +1,5 @@
+Migrate the independently published policy SDK and all its imports from `github.com/cinder-mesh` to `github.com/aurora-mesh`, then produce the intended workspace package and dependency plan using the source and module boundaries in `/app/repo`. Preserve every package and dependency; local replacements are resolution aids, not published identities.
+
+Write exactly one JSON object to `/app/answer.json` with four fields: `packages`, `ownership`, `public_edges`, and `build_order`. `packages` is the lexically sorted array of all workspace Go package import paths. `ownership` maps each such path to its owning module path. `public_edges` is the lexically sorted array of two-element arrays `[importer, imported]` for every non-test Go source import between workspace packages, without duplicates. Use canonical new-organization paths throughout. `build_order` contains each workspace module once, with dependencies before consumers; at each step choose the lexically smallest currently eligible module. Ignore dependencies between packages in the same module for this ordering.
+
+Time limit: 30 minutes. Machine: 4 CPUs, 8 GB memory, no GPU, no internet access.

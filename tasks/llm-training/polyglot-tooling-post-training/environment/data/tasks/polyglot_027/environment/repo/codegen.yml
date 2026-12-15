@@ -1,0 +1,11 @@
+schema: packages/schema/schema.graphql
+documents:
+  - packages/sdk/operations/*.graphql
+  - packages/fragments-common/*.graphql
+  - packages/fragments-voyage/*.graphql
+generates:
+  packages/sdk/src/gql/:
+    preset: client
+    presetConfig:
+      persistedDocuments:
+        hashAlgorithm: sha256

@@ -1,0 +1,44 @@
+name = "learner-export-recovery"
+submit_paths = ["/app/out/classes.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/classes.json"]
+
+[metadata]
+benchmark = "artifact-recovery"
+family = "model-artifacts"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "fastai https://github.com/fastai/fastai/tree/2.7.19 (Apache-2.0); PyTorch https://github.com/pytorch/pytorch/tree/v2.5.1 (BSD-3-Clause); torchvision https://github.com/pytorch/vision/tree/v0.20.1 (BSD-3-Clause); safetensors https://github.com/huggingface/safetensors/tree/v0.5.3 (Apache-2.0)"
+runtime = "Python 3.11 https://www.python.org/ (PSF-2.0); pandas 2.2.3 https://pandas.pydata.org/ (BSD-3-Clause); NumPy 1.26.4 https://numpy.org/ (BSD-3-Clause); Pillow 11.1.0 https://python-pillow.org/ (HPND); Debian bookworm https://www.debian.org/ (various free licenses)"
+data_license = "MIT"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10000
+gpus = 0
+allow_internet = false
+
+[solution]
+timeout_sec = 600
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10000
+

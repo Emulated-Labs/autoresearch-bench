@@ -1,0 +1,120 @@
+{
+  "turns": [
+    {
+      "user": "Replace the current rule with a limit of 6 words. Use the required word delta.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "max_words",
+          "value": 6
+        },
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "delta"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber_orbit",
+          "regenerated": true
+        },
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": true
+        },
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "the amber light",
+          "regenerated": true
+        },
+        {
+          "text": "１２ steps",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": true
+        },
+        {
+          "text": "amber_orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word orbit.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "orbit"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "MOSS",
+          "regenerated": true
+        },
+        {
+          "text": "MOSS",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "a modest answer",
+          "regenerated": true
+        },
+        {
+          "text": "１２ steps",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

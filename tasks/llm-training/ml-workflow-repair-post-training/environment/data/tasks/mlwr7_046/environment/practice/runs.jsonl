@@ -1,0 +1,4 @@
+{"run_id":"sample-1","team":"alpha","instance_id":"sample-a","start":"2025-04-01T00:00:00Z","end":"2025-04-01T00:30:00Z","final_metric":0.7}
+{"run_id":"sample-2","team":"beta","instance_id":"sample-a","start":"2025-04-01T00:15:00Z","end":"2025-04-01T00:45:00Z","final_metric":0.8}
+{"run_id":"sample-3","team":"alpha","instance_id":"sample-b","start":"2025-04-01T00:00:00Z","end":"2025-04-01T00:01:00Z","final_metric":0.9}
+{"run_id":"sample-4","team":"beta","instance_id":"sample-c","start":"2025-04-01T00:00:00Z","end":"2025-04-01T01:00:00Z","final_metric":0.6}

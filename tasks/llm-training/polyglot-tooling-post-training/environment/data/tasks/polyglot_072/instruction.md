@@ -1,0 +1,5 @@
+Determine the minimal corrected package artifact for `stream-sieve` from `/app/project`. The published package has incorrect worker exports and missing runtime assets. The root export must select the browser loader under the browser condition and the Node loader otherwise; the worker subpath must select the browser worker. Publish only metadata, licence, compiled modules, and generated worker runtime assets. Build assets from source rather than stale output. The package must work without its source tree.
+
+Write `/app/answer.json` with `manifest`, `exports`, `producers`, `inputs`, and `assets`. `manifest` is the sorted tarball path list relative to the package directory. `exports` is the corrected exports object. `producers` lists the compile command followed by the asset command as `pnpm run NAME`. `inputs` maps TypeScript sources, compiler configuration, the asset script, and source assets to lowercase SHA-256. `assets` maps generated worker-asset paths to lowercase SHA-256. Paths are package-relative.
+
+Node and pnpm are available offline. Time limit: 30 minutes. Machine: 4 CPU cores, 8 GB RAM, no GPU, no internet access.

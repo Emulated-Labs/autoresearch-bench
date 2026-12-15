@@ -1,0 +1,14 @@
+{
+  "name": "@stream/adapter-http",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "@stream/generated": "workspace:*",
+    "@bufbuild/protobuf": "1.10.1",
+    "yaml": "catalog:common"
+  },
+  "peerDependencies": {
+    "@bufbuild/protobuf": "^1.10.1"
+  }
+}

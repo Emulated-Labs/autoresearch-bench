@@ -1,0 +1,69 @@
+{
+  "packages": [
+    "@folio/indexer",
+    "@folio/model",
+    "@folio/parser",
+    "@folio/preview",
+    "@folio/renderer",
+    "@folio/theme",
+    "@folio/theme-api"
+  ],
+  "ownership": {
+    "normalizeTheme": "@folio/theme-api"
+  },
+  "public_edges": [
+    [
+      "@folio/indexer",
+      "@folio/model"
+    ],
+    [
+      "@folio/indexer",
+      "@folio/parser"
+    ],
+    [
+      "@folio/parser",
+      "@folio/model"
+    ],
+    [
+      "@folio/preview",
+      "@folio/parser"
+    ],
+    [
+      "@folio/preview",
+      "@folio/renderer"
+    ],
+    [
+      "@folio/preview",
+      "@folio/theme"
+    ],
+    [
+      "@folio/renderer",
+      "@folio/model"
+    ],
+    [
+      "@folio/renderer",
+      "@folio/theme-api"
+    ],
+    [
+      "@folio/theme",
+      "@folio/renderer"
+    ],
+    [
+      "@folio/theme",
+      "@folio/theme-api"
+    ],
+    [
+      "@folio/theme-api",
+      "@folio/model"
+    ]
+  ],
+  "build_order": [
+    "@folio/model",
+    "@folio/parser",
+    "@folio/indexer",
+    "@folio/theme-api",
+    "@folio/renderer",
+    "@folio/theme",
+    "@folio/preview"
+  ]
+}

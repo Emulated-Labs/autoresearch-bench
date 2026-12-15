@@ -1,0 +1,53 @@
+{
+  "mapped": {
+    "TrainModel_2_0_01_11_4e2f662064.json": {
+      "lr": 0.01,
+      "depth": 2,
+      "seed": 11
+    },
+    "TrainModel_2_0_01_29_8cdd98a801.json": {
+      "lr": 0.01,
+      "depth": 2,
+      "seed": 29
+    },
+    "TrainModel_2_0_1_11_5530cd51c2.json": {
+      "lr": 0.1,
+      "depth": 2,
+      "seed": 11
+    },
+    "TrainModel_5_0_01_11_9cad7741d9.json": {
+      "lr": 0.01,
+      "depth": 5,
+      "seed": 11
+    },
+    "TrainModel_5_0_01_47_956bca1126.json": {
+      "lr": 0.01,
+      "depth": 5,
+      "seed": 47
+    },
+    "TrainModel_5_0_1_11_e792b2c345.json": {
+      "lr": 0.1,
+      "depth": 5,
+      "seed": 11
+    },
+    "TrainModel_5_0_1_47_9307ecb27e.json": {
+      "lr": 0.1,
+      "depth": 5,
+      "seed": 47
+    }
+  },
+  "orphans": [
+    "TrainModel_3_0_02_47_c0ae77083c.json",
+    "TrainModel_3_0_1_47_c4119c0a02.json",
+    "TrainModel_5_0_02_47_1cd1ce4b75.json",
+    "TrainModel_7_0_01_11_9934b11a52.json",
+    "TrainModel_7_0_1_11_5d45b0dd5d.json"
+  ],
+  "gaps": [
+    "TrainModel_2_0_01_47_2538afce90.json",
+    "TrainModel_2_0_1_29_009eb3a24a.json",
+    "TrainModel_2_0_1_47_7e6971d94d.json",
+    "TrainModel_5_0_01_29_3e96de00e8.json",
+    "TrainModel_5_0_1_29_0fcc22f72e.json"
+  ]
+}

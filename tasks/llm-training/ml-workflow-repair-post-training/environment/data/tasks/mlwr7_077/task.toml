@@ -1,0 +1,36 @@
+name = "mlflow-params-resolution"
+submit_paths = ["/app/out/params.jsonl"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/params.jsonl"]
+
+[metadata]
+benchmark = "service-trace-investigations"
+family = "serving-infrastructure"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "MLflow 2.17.2 https://mlflow.org/ (Apache-2.0); scikit-learn 1.5.2 https://scikit-learn.org/ (BSD-3-Clause); synthetic fixtures (MIT)"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[verifier]
+network_mode = "no-network"
+timeout_sec = 120
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 8192
+storage_mb = 10000
+gpus = 0
+network_mode = "no-network"
+

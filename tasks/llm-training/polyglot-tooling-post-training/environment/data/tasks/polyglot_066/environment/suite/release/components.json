@@ -1,0 +1,1 @@
+{"package":"maint-suite","version":"1.4.0","components":[{"name":"agent","path":"bin/db-agent"},{"name":"admin","path":"bin/db-admin"},{"name":"backup","path":"bin/db-backup"},{"name":"restore","path":"bin/db-restore"}]}

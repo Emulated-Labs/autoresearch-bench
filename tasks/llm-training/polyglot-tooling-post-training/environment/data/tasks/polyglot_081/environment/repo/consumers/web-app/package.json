@@ -1,0 +1,9 @@
+{
+  "name": "consumer-web-app",
+  "private": true,
+  "dependencies": {
+    "@tracelit/adapter-react": "2.1.0",
+    "react": "18.1.0",
+    "react-dom": "18.1.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "show",
+  "owner": "inspect",
+  "summary": "Show a channel record",
+  "requires": [],
+  "enabled": true
+}

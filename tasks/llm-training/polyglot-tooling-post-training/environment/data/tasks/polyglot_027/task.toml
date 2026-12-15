@@ -1,0 +1,44 @@
+version = "1.0"
+name = "quayside-provenance"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "quayside-build-lineage"
+family = "build-codegen"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/dotansimha/graphql-code-generator; https://github.com/graphql/graphql-js"
+source_license = "MIT"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+
+[agent]
+timeout_sec = 1800
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 8192
+gpus = 0
+network_mode = "no-network"
+
+[solution]
+timeout_sec = 300
+
+[verifier.reward]
+type = "bounded_continuous"

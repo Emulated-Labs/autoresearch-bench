@@ -1,0 +1,7 @@
+{
+  "name": "close",
+  "owner": "channel",
+  "summary": "Obsolete descriptor",
+  "requires": [],
+  "enabled": false
+}

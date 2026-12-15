@@ -1,0 +1,120 @@
+{
+  "turns": [
+    {
+      "user": "Replace the current rule with the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use a limit of 4 words. Stop applying the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 4
+        },
+        {
+          "op": "revoke",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Use the required word naïve.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "naïve"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "amber_orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with a limit of 8 words.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "max_words",
+          "value": 8
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "",
+          "regenerated": true
+        },
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the lowercase rule.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café, then moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word café.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "café"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

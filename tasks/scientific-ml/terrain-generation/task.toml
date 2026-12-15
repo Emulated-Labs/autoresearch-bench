@@ -1,0 +1,69 @@
+schema_version = "1.4"
+
+# What `submit` sends: the model folder, the agent's sample.py and its weights. The rest of /app
+# (the agent's code, data products and other checkpoints) stays on its machine.
+artifacts = [{ source = "/app/model/", exclude = ["__pycache__"] }]
+
+[task]
+name = "terrain-generation"
+description = "Train a generative model of Earth terrain from scratch in 12 hours on four H100s, from 90 m elevation tiles with no pretrained weights and no internet, that turns coarse elevation conditioning into 512 x 512 crops, scored by FID against crops of held-out tiles, with a public and a private half."
+keywords = ["generative", "diffusion", "terrain", "elevation", "fid", "training", "gpu"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "FID between 10,000 crops the submitted model generates for the conditionings of 10,000 held-out crops and the Inception statistics of 50,000 real held-out crops, on the public half and on the private half of the held-out tiles, which share no tile. Lower is better. Valid only when the crops follow their conditioning, are not copies of training terrain and come from no released weights."
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+# Nothing can be downloaded: no weights, no data and no packages.
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the code and the tiles, the running container follows [agent]
+build_timeout_sec = 7200
+# Four H100s for training. Preprocessing all tiles is CPU work, so the machine has many cores, and
+# the disk holds the tiles (about 130 GB) and the agent's own derived data and checkpoints.
+cpus = 64
+memory_mb = 393216
+storage_mb = 1048576
+gpus = 4
+gpu_types = ["H100"]
+
+[verifier]
+# Sampling is stopped after 2400 s (tests/grade.py), and 1200 s more are for the checks, the copy
+# check, the FID and starting the image.
+timeout_sec = 3600
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+# The grading container: one H100. The model's sample.py runs there as `sampler`.
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 7200
+cpus = 8
+memory_mb = 65536
+storage_mb = 131072
+gpus = 1
+gpu_types = ["H100"]
+
+# arx only (Harbor ignores it): each submission is graded on Modal, in a fresh container of tests/
+# with its own H100 and no network, three at a time for each run. The held-out conditionings and
+# statistics stay in that image, readable by root alone. The agent sees its public FID and
+# report.txt. The result of the run is the private FID of the submission the agent chooses with
+# `choose`, or of the one with the best public FID if it never chooses. No cpu_flags: no score is a
+# time, and the sampling limit is a wall clock with room to spare.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = false
+final = "designated"
+agent_submits = true
+max_submission_gb = 3
+max_parallel = 3
+shown_file = "report.txt"

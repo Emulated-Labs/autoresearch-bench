@@ -1,0 +1,15 @@
+{
+  "name": "@relay/sdk",
+  "version": "2.2.0",
+  "description": "Relay workflow sdk",
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "x-owner": "runtime",
+  "dependencies": {
+    "@relay/engine": "workspace:*",
+    "@relay/shared": "workspace:^"
+  }
+}

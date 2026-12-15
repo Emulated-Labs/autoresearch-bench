@@ -1,0 +1,6 @@
+#[export_name = "@PREFIX@vault_open"]
+pub extern "C" fn open(seed: u64) -> u64 { seed ^ 0x9e3779b97f4a7c15 }
+#[export_name = "@PREFIX@vault_mix"]
+pub extern "C" fn mix(value: u64, salt: u64) -> u64 { value.rotate_left(13) ^ salt }
+#[export_name = "@PREFIX@vault_close"]
+pub extern "C" fn close(_: u64) {}

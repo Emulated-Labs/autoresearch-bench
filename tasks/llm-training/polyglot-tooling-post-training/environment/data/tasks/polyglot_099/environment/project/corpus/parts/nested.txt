@@ -1,0 +1,2 @@
+Reef=0004|reef:4
+bad|invalid

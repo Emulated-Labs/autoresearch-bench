@@ -1,0 +1,41 @@
+name = "filtered-exact-topk"
+submit_paths = ["/app/out/results.jsonl"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/out/results.jsonl"]
+
+[metadata]
+benchmark = "retrieval-operations"
+family = "filtered-search"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Qdrant client 1.12.1: https://github.com/qdrant/qdrant-client, Apache-2.0; synthetic fixtures authored for this task, MIT"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 2048
+gpus = 0
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 1200
+cpus = 2
+memory_mb = 2048
+storage_mb = 1024
+
+[reward]
+reward_type = "bounded_continuous"

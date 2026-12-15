@@ -1,0 +1,1 @@
+fragment Identity on Person { id name }

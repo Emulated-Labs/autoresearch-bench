@@ -1,0 +1,17 @@
+{
+  "name": "qwen3_4b",
+  "family": "qwen3",
+  "inference_adapter": "hermes",
+  "decode": {
+    "stop": [
+      "<|im_end|>"
+    ],
+    "thinking": true,
+    "max_new_tokens_floor": 12000,
+    "template_kwargs": {},
+    "max_model_len": 32768,
+    "continue_final_message": false
+  },
+  "chat_template": "chat_template.jinja",
+  "tool_chat_template": null
+}

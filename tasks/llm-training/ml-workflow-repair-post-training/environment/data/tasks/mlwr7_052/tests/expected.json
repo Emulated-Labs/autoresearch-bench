@@ -1,0 +1,73 @@
+{
+  "cedar": {
+    "total_g": 1.334,
+    "overrun_run": "run-0bf5",
+    "held_runs": [
+      "run-0e3d",
+      "run-0f18",
+      "run-0ff3",
+      "run-103c",
+      "run-1117",
+      "run-11f2",
+      "run-135f",
+      "run-143a",
+      "run-1515",
+      "run-15a7",
+      "run-1682",
+      "run-175d",
+      "run-17ef",
+      "run-18ca",
+      "run-1b12",
+      "run-1bed",
+      "run-1cc8"
+    ]
+  },
+  "maple": {
+    "total_g": 1.354,
+    "overrun_run": "run-0b63",
+    "held_runs": [
+      "run-0c3e",
+      "run-0d19",
+      "run-0dab",
+      "run-0f61",
+      "run-1085",
+      "run-1160",
+      "run-123b",
+      "run-12cd",
+      "run-13a8",
+      "run-1483",
+      "run-15f0",
+      "run-16cb",
+      "run-17a6",
+      "run-1838",
+      "run-1913",
+      "run-19ee",
+      "run-1a80",
+      "run-1b5b",
+      "run-1c36"
+    ]
+  },
+  "willow": {
+    "total_g": 1.249,
+    "overrun_run": "run-0bac",
+    "held_runs": [
+      "run-0df4",
+      "run-0ecf",
+      "run-0faa",
+      "run-10ce",
+      "run-11a9",
+      "run-1284",
+      "run-1316",
+      "run-13f1",
+      "run-14cc",
+      "run-1639",
+      "run-1714",
+      "run-1881",
+      "run-195c",
+      "run-1a37",
+      "run-1ac9",
+      "run-1ba4",
+      "run-1c7f"
+    ]
+  }
+}

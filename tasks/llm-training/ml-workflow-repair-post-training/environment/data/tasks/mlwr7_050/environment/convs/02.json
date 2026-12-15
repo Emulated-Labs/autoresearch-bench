@@ -1,0 +1,123 @@
+{
+  "turns": [
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": true
+        },
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word moss. Use the required word café.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "moss"
+        },
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "café"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "１２ steps",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the rule forbidding decimal digits. Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the required word currently required.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "keyword"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word delta. Use the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "delta"
+        },
+        {
+          "op": "add",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "turns": [
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "MOSS",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the lowercase rule. Use a limit of 8 words.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "lowercase"
+        },
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 8
+        }
+      ],
+      "assistant": [
+        {
+          "text": "a modest answer",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use a limit of 2 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 2
+        }
+      ],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "mossy orbit",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "MOSS",
+          "regenerated": true
+        },
+        {
+          "text": "No digits here",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

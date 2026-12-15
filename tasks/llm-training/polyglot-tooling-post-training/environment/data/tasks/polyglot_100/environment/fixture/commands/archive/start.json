@@ -1,0 +1,11 @@
+{
+  "name": "start",
+  "owner": "archive",
+  "summary": "Start a channel record",
+  "requires": [
+    "close",
+    "create",
+    "forget"
+  ],
+  "enabled": true
+}

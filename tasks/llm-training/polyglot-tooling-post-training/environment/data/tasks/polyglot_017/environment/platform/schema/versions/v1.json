@@ -1,0 +1,1 @@
+{"version":"1","requires":[],"types":{"Item":["id:string","namespace:string","page:integer","status:active|disabled","label:string?"]}}

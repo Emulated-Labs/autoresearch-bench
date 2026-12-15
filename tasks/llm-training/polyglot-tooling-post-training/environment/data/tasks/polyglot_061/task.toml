@@ -1,0 +1,38 @@
+name = "carbon-release-inventory"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/answer.json"]
+[metadata]
+benchmark = "release-evidence"
+family = "published-artifact"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/go-graphite/go-carbon/tree/98a3eb70eb327c73f1eceedae26b34bfeb63740d"
+source_license = "MIT"
+container_source = "https://hub.docker.com/_/golang"
+container_license = "BSD-3-Clause; Debian package licenses in /usr/share/doc"
+data_license = "MIT and vendored dependency licenses; see attribution/ATTRIBUTION.md"
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 10240
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 1800
+cpus = 2
+memory_mb = 4096
+storage_mb = 20480
+gpus = 0
+allow_internet = false
+[reward]
+reward_type = "bounded_continuous"

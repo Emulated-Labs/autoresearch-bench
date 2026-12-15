@@ -1,0 +1,6 @@
+{
+  "Acrobot-v1": 256,
+  "CartPole-v1": 256,
+  "MountainCar-v0": 256,
+  "Pendulum-v1": 256
+}

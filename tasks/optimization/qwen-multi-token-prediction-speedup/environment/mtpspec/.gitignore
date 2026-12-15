@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+results.tsv
+*.safetensors
+*.pt
+*.bin
+.pytest_cache/

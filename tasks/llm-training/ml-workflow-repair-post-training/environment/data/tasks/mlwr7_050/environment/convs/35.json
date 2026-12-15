@@ -1,0 +1,130 @@
+{
+  "turns": [
+    {
+      "user": "Stop applying the required word currently required.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "keyword"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "naïve!",
+          "regenerated": true
+        },
+        {
+          "text": "１２ steps",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the required word naïve.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "keyword",
+          "value": "naïve"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "MOSS",
+          "regenerated": true
+        },
+        {
+          "text": "İstanbul",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "MOSS",
+          "regenerated": true
+        },
+        {
+          "text": "amber in the quiet room",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": true
+        },
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying a limit of the existing limit words. Stop applying a limit of the existing limit words.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "max_words"
+        },
+        {
+          "op": "revoke",
+          "type": "max_words"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "a modest answer",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+schema_version = "1.4"
+name = "validation-history-gate"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/out/gate.csv"]
+artifacts = [{ source = "/app/out/gate.csv", destination = "gate.csv" }]
+
+[task]
+name = "history-gates/validation-history-gate"
+description = "Decide training eligibility from checkpoint validation history"
+keywords = ["validation", "history", "data quality"]
+
+[metadata]
+benchmark = "operational-history"
+family = "validation-gates"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Great Expectations 1.8.1: https://github.com/great-expectations/great_expectations (Apache-2.0); scikit-learn 1.6.1: https://scikit-learn.org/ (BSD-3-Clause); UCI Wine dataset: https://doi.org/10.24432/C5PC7J (CC-BY-4.0); synthetic run and validation history: MIT"
+
+[agent]
+user = "agent"
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+user = "root"
+timeout_sec = 60
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0

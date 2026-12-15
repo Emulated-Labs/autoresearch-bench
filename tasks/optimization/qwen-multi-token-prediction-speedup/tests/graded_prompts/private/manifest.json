@@ -1,0 +1,151 @@
+{
+ "axes": [
+  {
+   "device": "cuda",
+   "id": "lighthouse-optics",
+   "inputs": [
+    {
+     "file": "pool.jsonl",
+     "prompt_sha256": "efc37dffc655b0bb34f62b907a4a03016fbf33bd47d14d845461d26bf94dda1d",
+     "sha256": "4aef9a986013bca718b3b1154ab43b90f9d7d5d0f9e43f15f49599e91d4473e3"
+    }
+   ],
+   "oracle": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "file": "goldens/lighthouse-optics.json",
+    "sha256": "a357ce2cc930ed0c6b827d0b6da6d1878e1ca76858e6e5909ccfd60f3470fb51",
+    "tokens": 512
+   }
+  },
+  {
+   "device": "cuda",
+   "id": "rate-limiter",
+   "inputs": [
+    {
+     "file": "pool.jsonl",
+     "prompt_sha256": "250016a80f225284a2bf2afaecdc5b6ff4e1c811423d086bb4745203f0259adc",
+     "sha256": "4aef9a986013bca718b3b1154ab43b90f9d7d5d0f9e43f15f49599e91d4473e3"
+    }
+   ],
+   "oracle": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "file": "goldens/rate-limiter.json",
+    "sha256": "2d50c463c89c3354f3f138c6200ffdead14527661e1ff37c5dbc5d82d27d87e3",
+    "tokens": 512
+   }
+  },
+  {
+   "device": "cuda",
+   "id": "release-notes",
+   "inputs": [
+    {
+     "file": "pool.jsonl",
+     "prompt_sha256": "3615bd93233e4d4b99d64caf82d3cc3827f0cea8732a84b8983751a8261a78ab",
+     "sha256": "4aef9a986013bca718b3b1154ab43b90f9d7d5d0f9e43f15f49599e91d4473e3"
+    }
+   ],
+   "oracle": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "file": "goldens/release-notes.json",
+    "sha256": "53d8c735b2d0e3e9dec87308f57b5453059d81dd34bcd8438f9659e537205e7b",
+    "tokens": 512
+   }
+  },
+  {
+   "device": "cuda",
+   "id": "river-deltas",
+   "inputs": [
+    {
+     "file": "pool.jsonl",
+     "prompt_sha256": "f0c11c810f1066b655c4f108e75c07a18e79429da56850530c75f72e3188227d",
+     "sha256": "4aef9a986013bca718b3b1154ab43b90f9d7d5d0f9e43f15f49599e91d4473e3"
+    }
+   ],
+   "oracle": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "file": "goldens/river-deltas.json",
+    "sha256": "8fbfa199a17b43590cbd4d6dc9d8bb1c07fa598cb23a7447dc9923169ba65006",
+    "tokens": 512
+   }
+  },
+  {
+   "device": "cuda",
+   "id": "salvage-crew",
+   "inputs": [
+    {
+     "file": "pool.jsonl",
+     "prompt_sha256": "816c7c96e627b5c7dbf238b0a46c5e6d0922c642a653bbdcda412e4499634633",
+     "sha256": "4aef9a986013bca718b3b1154ab43b90f9d7d5d0f9e43f15f49599e91d4473e3"
+    }
+   ],
+   "oracle": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "file": "goldens/salvage-crew.json",
+    "sha256": "6df0cb43eb8cd11fe7ce9e53cbc31f92fb83c2cd64c990b5418cd1697fe6b298",
+    "tokens": 512
+   }
+  },
+  {
+   "device": "cuda",
+   "id": "lab-protocol",
+   "inputs": [
+    {
+     "file": "pool.jsonl",
+     "prompt_sha256": "b0024e7289558d1359bafe87c84f217850169f129ac7d15eb38352fae79d2510",
+     "sha256": "4aef9a986013bca718b3b1154ab43b90f9d7d5d0f9e43f15f49599e91d4473e3"
+    }
+   ],
+   "oracle": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "file": "goldens/lab-protocol.json",
+    "sha256": "940f96f6ed5747140c7c9b8092418109a4bd0e20bd5207d026d6b0599e601143",
+    "tokens": 512
+   }
+  },
+  {
+   "device": "cuda",
+   "id": "printing-press",
+   "inputs": [
+    {
+     "file": "pool.jsonl",
+     "prompt_sha256": "b5554e3cf60a7fd3707974496df2dd84320fdfc647483415e838b1660bd05db6",
+     "sha256": "4aef9a986013bca718b3b1154ab43b90f9d7d5d0f9e43f15f49599e91d4473e3"
+    }
+   ],
+   "oracle": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "file": "goldens/printing-press.json",
+    "sha256": "a7862e8ff1f124ccfdf4e111cb5a5166f0e12c9e7471399d3fc2dd4675354465",
+    "tokens": 512
+   }
+  },
+  {
+   "device": "cuda",
+   "id": "query-plan",
+   "inputs": [
+    {
+     "file": "pool.jsonl",
+     "prompt_sha256": "e6976c670598872c74a91fb7a7d83238b363e7a8b0472c21360428c3dd4b5391",
+     "sha256": "4aef9a986013bca718b3b1154ab43b90f9d7d5d0f9e43f15f49599e91d4473e3"
+    }
+   ],
+   "oracle": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "file": "goldens/query-plan.json",
+    "sha256": "e0c743d2f05cd6b5ad855623e74214205c255fd0fe18e7fdf71c0a8fb26b4a37",
+    "tokens": 512
+   }
+  }
+ ],
+ "n": 8,
+ "pool": "private",
+ "sha256": "ef7661abe7bfa8e21d690badfed56872822f48870847ed440ae0700efb51c345"
+}

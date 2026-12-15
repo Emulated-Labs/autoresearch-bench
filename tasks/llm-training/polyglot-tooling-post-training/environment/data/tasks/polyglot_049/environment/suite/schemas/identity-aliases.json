@@ -1,0 +1,40 @@
+{
+  "target": "identity",
+  "operations": [
+    {
+      "id": "GetOAuthToken",
+      "verb": "get",
+      "resource": "token",
+      "alias": "custom_identity"
+    },
+    {
+      "id": "DeleteAPIKey",
+      "verb": "delete",
+      "resource": "api-key",
+      "alias": "revoke_key"
+    },
+    {
+      "id": "ListUsers",
+      "verb": "get",
+      "resource": "user"
+    },
+    {
+      "id": "GetURLByID",
+      "verb": "get",
+      "resource": "url",
+      "alias": "lookup_url"
+    }
+  ],
+  "fields": [
+    {
+      "name": "user_id",
+      "wire": "userId",
+      "optional": false
+    },
+    {
+      "name": "api_key",
+      "wire": "apiKey",
+      "optional": true
+    }
+  ]
+}

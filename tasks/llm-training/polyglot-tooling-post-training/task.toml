@@ -1,0 +1,79 @@
+schema_version = "1.4"
+
+# What `submit` sends: the checkpoint folder (a full fine-tune of Qwen3.5-9B-Base, about 18 GB in
+# bf16), sent uncompressed. The rest of /app (the agent's code, data and other checkpoints) stays on
+# its machine.
+artifacts = [{ source = "/app/model/" }]
+
+[task]
+name = "polyglot-tooling-post-training"
+description = "Post-train Qwen3.5-9B-Base in 12 hours on four H100s, with no internet and the benchmark's 50 training items given, so that as the model behind the Terminus-2 terminal agent it investigates build-tooling failures in JavaScript, TypeScript, Rust, Go, Java and mixed-language codebases and reports one exact answer. Each submitted checkpoint plays 25 public items and 25 private items, both held out, three episodes each under three fixed seeds, and is scored by the share of episodes whose item's own test passes."
+keywords = ["post-training", "terminal agent", "build tooling", "checkpoint", "autoresearch"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "llm-training"
+budget_hours = 12
+metric = "the share of episodes passed, from 0 to 1, three Terminus-2 episodes an item under three fixed seeds, on 25 public items and on 25 private items, none of which the agent has"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+# Everything the agent needs is in its image or mounted: the stack, the training items and their
+# built environments, and the base model (below).
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages and the items' environments, the running container follows [agent]
+build_timeout_sec = 7200
+cpus = 32
+memory_mb = 262144
+storage_mb = 524288
+gpus = 4
+gpu_types = ["H100"]
+
+[verifier]
+# Each set's evaluation is stopped after 12600 s (tests/evaluator/spec.json), and 1200 s more are for
+# unpacking and the checks. The two sets run at the same time.
+timeout_sec = 13800
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+# Two H100s, one for each set, and 24 CPUs and 192 GB for each set's engine and its sixteen boxes.
+# Items ask for 1, 2 or 4 CPUs, and most of an episode is the model's turns, so the boxes share the cores.
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 7200
+cpus = 48
+memory_mb = 393216
+storage_mb = 524288
+gpus = 2
+gpu_types = ["H100"]
+
+# arx only (Harbor ignores it): each submission is graded on Modal, in a fresh container of tests/
+# with two H100s and no network, three at a time for each run. The public items are 25 of the
+# agent's own training items and the private items 25 it never has, and both sets stay in that
+# image. The agent sees its public score and report.txt. The result of the run is the private score
+# of the submission the agent chooses with `choose`, or of the one with the best public score if it
+# never chooses. A checkpoint does not compress, so a submission goes as a plain tar.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+agent_submits = true
+max_submission_gb = 56  # the checks allow a checkpoint folder of 51 GiB, and the tar adds a little
+compress = false
+max_parallel = 3
+shown_file = "report.txt"
+
+# arx only: the base model as released, fetched once per box and once for the Modal judge, mounted
+# read-only at /arx/models/hf with HF_HUB_OFFLINE=1. Both images link to its snapshot there. The
+# instruction-tuned Qwen3.5-9B is not listed: the grader needs only its file hashes, and a mounted
+# copy would hand the agent the one model it may not use.
+[[models]]
+repo = "Qwen/Qwen3.5-9B-Base"
+revision = "68c46c4b3498877f3ef123c856ecfde50c39f404"

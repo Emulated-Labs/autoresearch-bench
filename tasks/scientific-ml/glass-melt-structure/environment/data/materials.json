@@ -1,0 +1,1249 @@
+{
+ "families": {
+  "zas": {
+   "system": "(ZnO)x (Al2O3)y (SiO2)1-x-y glasses",
+   "preparation": "melt-quenched, measured at room temperature",
+   "xray_form_factors": {
+    "Zn": {
+     "a": [
+      14.741002,
+      6.907748,
+      4.642337,
+      2.191766,
+      38.424042
+     ],
+     "b": [
+      3.388232,
+      0.243315,
+      11.903689,
+      63.31213,
+      0.000397
+     ],
+     "c": -36.915829
+    },
+    "Al": {
+     "a": [
+      4.730796,
+      2.313951,
+      1.54198,
+      1.117564,
+      3.154754
+     ],
+     "b": [
+      3.628931,
+      43.051167,
+      0.09596,
+      108.932388,
+      1.555918
+     ],
+     "c": 0.139509
+    },
+    "Si": {
+     "a": [
+      5.275329,
+      3.191038,
+      1.511514,
+      1.356849,
+      2.519114
+     ],
+     "b": [
+      2.631338,
+      33.730728,
+      0.081119,
+      86.288643,
+      1.170087
+     ],
+     "c": 0.145073
+    },
+    "O": {
+     "a": [
+      2.960427,
+      2.508818,
+      0.637853,
+      0.722838,
+      1.142756
+     ],
+     "b": [
+      14.182259,
+      5.936858,
+      0.112726,
+      34.958481,
+      0.39024
+     ],
+     "c": 0.027014
+    }
+   }
+  },
+  "nbp": {
+   "system": "(Nb2O5)x (NaPO3)1-x glasses, with analysed compositions",
+   "preparation": "each batch was melted for 30 min at 850 to 1150 C (higher for more Nb2O5) and quenched by pressing the melt between two steel plates, and was not annealed. All structure factors were measured at room temperature.",
+   "notes": "nbp100 has no X-ray curve. The analysed compositions carry about 1 mol % of uncertainty.",
+   "xray_form_factors": {
+    "O": {
+     "a": [
+      3.0485,
+      2.2868,
+      1.5463,
+      0.867
+     ],
+     "b": [
+      13.2771,
+      5.7011,
+      0.3239,
+      32.9089
+     ],
+     "c": 0.2508
+    },
+    "Na": {
+     "a": [
+      4.7626,
+      3.1736,
+      1.2674,
+      1.1128
+     ],
+     "b": [
+      3.285,
+      8.8422,
+      0.3136,
+      129.424
+     ],
+     "c": 0.676
+    },
+    "P": {
+     "a": [
+      6.4345,
+      4.1791,
+      1.78,
+      1.4908
+     ],
+     "b": [
+      1.9067,
+      27.157,
+      0.526,
+      68.1645
+     ],
+     "c": 1.1149
+    },
+    "Nb": {
+     "a": [
+      17.6142,
+      12.0144,
+      4.04183,
+      3.53346
+     ],
+     "b": [
+      1.18865,
+      11.766,
+      0.204785,
+      69.7957
+     ],
+     "c": 3.75591
+    }
+   }
+  },
+  "tip": {
+   "system": "(TiO2)x (P2O5)1-x glasses",
+   "preparation": "each glass was melted at 1648 K for 30 min and quenched to room temperature by pouring the melt onto a steel plate and pressing it with a second plate",
+   "xray_form_factors": {
+    "Ti": {
+     "a": [
+      9.7595,
+      7.3558,
+      1.6991,
+      1.9021
+     ],
+     "b": [
+      7.8508,
+      0.5,
+      35.6338,
+      116.105
+     ],
+     "c": 1.2807
+    },
+    "P": {
+     "a": [
+      6.4345,
+      4.1791,
+      1.78,
+      1.4908
+     ],
+     "b": [
+      1.9067,
+      27.157,
+      0.526,
+      68.1645
+     ],
+     "c": 1.1149
+    },
+    "O": {
+     "a": [
+      3.0485,
+      2.2868,
+      1.5463,
+      0.867
+     ],
+     "b": [
+      13.2771,
+      5.7011,
+      0.3239,
+      32.9089
+     ],
+     "c": 0.2508
+    }
+   },
+   "notes": "the data set labels its three X-ray curves x = 0.75, 0.725 and 0.70, and its article gives X-ray fits for x = 0.750, 0.741 and 0.715, the compositions of the neutron samples. Here each X-ray curve is taken as that of the glass with the same place in the series."
+  },
+  "ybag": {
+   "system": "Yb3Al5O12 (ytterbium aluminium garnet composition) melt",
+   "preparation": "a levitated melt held at 2250 K (uncertain by about 27 K) at ambient pressure. The three neutron samples are the same melt with its Yb enriched in 172Yb, enriched in 174Yb, or natural. The X-ray sample has natural Yb.",
+   "notes": "the absolute normalisation of each neutron S(k) is uncertain by about 5 %",
+   "xray_form_factors": {
+    "O": {
+     "a": [
+      3.0485,
+      2.2868,
+      1.5463,
+      0.867
+     ],
+     "b": [
+      13.2771,
+      5.7011,
+      0.3239,
+      32.9089
+     ],
+     "c": 0.2508
+    },
+    "Al": {
+     "a": [
+      6.4202,
+      1.9002,
+      1.5936,
+      1.9646
+     ],
+     "b": [
+      3.0387,
+      0.7426,
+      31.5472,
+      85.0886
+     ],
+     "c": 1.1151
+    },
+    "Yb": {
+     "a": [
+      28.6641,
+      15.4345,
+      15.3087,
+      2.98963
+     ],
+     "b": [
+      1.9889,
+      0.257119,
+      10.6647,
+      100.417
+     ],
+     "c": 7.56672
+    }
+   }
+  },
+  "chloride": {
+   "system": "molten LaCl3 mixed with KCl, NaCl or MgCl2",
+   "preparation": "melts held at 1173 K at ambient pressure. The number densities come from simulations of each melt and agree with ideal mixing of the pure-melt densities to 1 to 2.5 %.",
+   "notes": "no measured curve of these melts is given",
+   "xray_form_factors": {
+    "La": {
+     "a": [
+      19.96602,
+      27.32966,
+      11.01842,
+      3.0867,
+      17.33546
+     ],
+     "b": [
+      3.19741,
+      0.00345,
+      19.95549,
+      141.38197,
+      0.34182
+     ],
+     "c": -21.74549
+    },
+    "Na": {
+     "a": [
+      4.91013,
+      3.08178,
+      1.26207,
+      1.09894,
+      0.56099
+     ],
+     "b": [
+      3.28143,
+      9.11918,
+      0.10276,
+      132.01395,
+      0.40588
+     ],
+     "c": 0.07971
+    },
+    "K": {
+     "a": [
+      8.16399,
+      7.14694,
+      1.07014,
+      0.87732,
+      1.48643
+     ],
+     "b": [
+      12.81632,
+      0.80894,
+      210.32701,
+      39.59765,
+      0.05282
+     ],
+     "c": 0.25361
+    },
+    "Mg": {
+     "a": [
+      4.70897,
+      1.19481,
+      1.55816,
+      1.17041,
+      3.2394
+     ],
+     "b": [
+      4.87521,
+      108.50608,
+      0.11152,
+      48.29241,
+      1.92817
+     ],
+     "c": 0.12684
+    },
+    "Cl": {
+     "a": [
+      1.44607,
+      6.87061,
+      6.1518,
+      1.75035,
+      0.63417
+     ],
+     "b": [
+      0.05236,
+      1.19316,
+      18.34342,
+      46.3984,
+      0.401
+     ],
+     "c": 0.14677
+    }
+   }
+  }
+ },
+ "materials": {
+  "zas01": {
+   "family": "zas",
+   "material": "(ZnO)0.425 (Al2O3)0.075 (SiO2)0.5 glass",
+   "mole_fractions": {
+    "ZnO": 0.425,
+    "Al2O3": 0.075,
+    "SiO2": 0.5
+   },
+   "atomic_fractions": {
+    "Zn": 0.155963,
+    "Al": 0.055046,
+    "Si": 0.183486,
+    "O": 0.605505
+   },
+   "number_density_per_A3": 0.0773,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas01.csv"
+   },
+   "predict": {
+    "zas01_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas02": {
+   "family": "zas",
+   "material": "(ZnO)0.4 (Al2O3)0.1 (SiO2)0.5 glass",
+   "mole_fractions": {
+    "ZnO": 0.4,
+    "Al2O3": 0.1,
+    "SiO2": 0.5
+   },
+   "atomic_fractions": {
+    "Zn": 0.142857,
+    "Al": 0.071429,
+    "Si": 0.178571,
+    "O": 0.607143
+   },
+   "number_density_per_A3": 0.0781,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas02.csv"
+   },
+   "predict": {
+    "zas02_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas03": {
+   "family": "zas",
+   "material": "(ZnO)0.375 (Al2O3)0.125 (SiO2)0.5 glass",
+   "mole_fractions": {
+    "ZnO": 0.375,
+    "Al2O3": 0.125,
+    "SiO2": 0.5
+   },
+   "atomic_fractions": {
+    "Zn": 0.130435,
+    "Al": 0.086957,
+    "Si": 0.173913,
+    "O": 0.608696
+   },
+   "number_density_per_A3": 0.0781,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas03.csv"
+   },
+   "predict": {
+    "zas03_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas04": {
+   "family": "zas",
+   "material": "(ZnO)0.3264 (Al2O3)0.1736 (SiO2)0.5 glass",
+   "mole_fractions": {
+    "ZnO": 0.3264,
+    "Al2O3": 0.1736,
+    "SiO2": 0.5
+   },
+   "atomic_fractions": {
+    "Zn": 0.108051,
+    "Al": 0.114936,
+    "Si": 0.165519,
+    "O": 0.611494
+   },
+   "number_density_per_A3": 0.0776,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas04.csv"
+   },
+   "predict": {
+    "zas04_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas05": {
+   "family": "zas",
+   "material": "(ZnO)0.2778 (Al2O3)0.2222 (SiO2)0.5 glass",
+   "mole_fractions": {
+    "ZnO": 0.2778,
+    "Al2O3": 0.2222,
+    "SiO2": 0.5
+   },
+   "atomic_fractions": {
+    "Zn": 0.087728,
+    "Al": 0.14034,
+    "Si": 0.157898,
+    "O": 0.614034
+   },
+   "number_density_per_A3": 0.0781,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas05.csv"
+   },
+   "predict": {
+    "zas05_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas06": {
+   "family": "zas",
+   "material": "(ZnO)0.25 (Al2O3)0.25 (SiO2)0.5 glass",
+   "mole_fractions": {
+    "ZnO": 0.25,
+    "Al2O3": 0.25,
+    "SiO2": 0.5
+   },
+   "atomic_fractions": {
+    "Zn": 0.076923,
+    "Al": 0.153846,
+    "Si": 0.153846,
+    "O": 0.615385
+   },
+   "number_density_per_A3": 0.0782,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas06.csv"
+   },
+   "predict": {
+    "zas06_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas07": {
+   "family": "zas",
+   "material": "(ZnO)0.2222 (Al2O3)0.2778 (SiO2)0.5 glass",
+   "mole_fractions": {
+    "ZnO": 0.2222,
+    "Al2O3": 0.2778,
+    "SiO2": 0.5
+   },
+   "atomic_fractions": {
+    "Zn": 0.066659,
+    "Al": 0.166677,
+    "Si": 0.149997,
+    "O": 0.616668
+   },
+   "number_density_per_A3": 0.0784,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas07.csv"
+   },
+   "predict": {
+    "zas07_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas08": {
+   "family": "zas",
+   "material": "(ZnO)0.2667 (Al2O3)0.1333 (SiO2)0.6 glass",
+   "mole_fractions": {
+    "ZnO": 0.2667,
+    "Al2O3": 0.1333,
+    "SiO2": 0.6
+   },
+   "atomic_fractions": {
+    "Zn": 0.088903,
+    "Al": 0.08887,
+    "Si": 0.200007,
+    "O": 0.622221
+   },
+   "number_density_per_A3": 0.0751,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas08.csv"
+   },
+   "predict": {
+    "zas08_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas09": {
+   "family": "zas",
+   "material": "(ZnO)0.2445 (Al2O3)0.1555 (SiO2)0.6 glass",
+   "mole_fractions": {
+    "ZnO": 0.2445,
+    "Al2O3": 0.1555,
+    "SiO2": 0.6
+   },
+   "atomic_fractions": {
+    "Zn": 0.079733,
+    "Al": 0.101419,
+    "Si": 0.195663,
+    "O": 0.623186
+   },
+   "number_density_per_A3": 0.0752,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas09.csv"
+   },
+   "predict": {
+    "zas09_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas10": {
+   "family": "zas",
+   "material": "(ZnO)0.2222 (Al2O3)0.1778 (SiO2)0.6 glass",
+   "mole_fractions": {
+    "ZnO": 0.2222,
+    "Al2O3": 0.1778,
+    "SiO2": 0.6
+   },
+   "atomic_fractions": {
+    "Zn": 0.070913,
+    "Al": 0.113487,
+    "Si": 0.191485,
+    "O": 0.624114
+   },
+   "number_density_per_A3": 0.0753,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas10.csv"
+   },
+   "predict": {
+    "zas10_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas11": {
+   "family": "zas",
+   "material": "(ZnO)0.2 (Al2O3)0.2 (SiO2)0.6 glass",
+   "mole_fractions": {
+    "ZnO": 0.2,
+    "Al2O3": 0.2,
+    "SiO2": 0.6
+   },
+   "atomic_fractions": {
+    "Zn": 0.0625,
+    "Al": 0.125,
+    "Si": 0.1875,
+    "O": 0.625
+   },
+   "number_density_per_A3": 0.0755,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas11.csv"
+   },
+   "predict": {
+    "zas11_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas12": {
+   "family": "zas",
+   "material": "(ZnO)0.1778 (Al2O3)0.2222 (SiO2)0.6 glass",
+   "mole_fractions": {
+    "ZnO": 0.1778,
+    "Al2O3": 0.2222,
+    "SiO2": 0.6
+   },
+   "atomic_fractions": {
+    "Zn": 0.05443,
+    "Al": 0.136044,
+    "Si": 0.183677,
+    "O": 0.62585
+   },
+   "number_density_per_A3": 0.0757,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas12.csv"
+   },
+   "predict": {
+    "zas12_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas13": {
+   "family": "zas",
+   "material": "(ZnO)0.175 (Al2O3)0.175 (SiO2)0.65 glass",
+   "mole_fractions": {
+    "ZnO": 0.175,
+    "Al2O3": 0.175,
+    "SiO2": 0.65
+   },
+   "atomic_fractions": {
+    "Zn": 0.055118,
+    "Al": 0.110236,
+    "Si": 0.204724,
+    "O": 0.629921
+   },
+   "number_density_per_A3": 0.0734,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas13.csv"
+   },
+   "predict": {
+    "zas13_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas14": {
+   "family": "zas",
+   "material": "(ZnO)0.1667 (Al2O3)0.1333 (SiO2)0.7 glass",
+   "mole_fractions": {
+    "ZnO": 0.1667,
+    "Al2O3": 0.1333,
+    "SiO2": 0.7
+   },
+   "atomic_fractions": {
+    "Zn": 0.053776,
+    "Al": 0.086003,
+    "Si": 0.225814,
+    "O": 0.634408
+   },
+   "number_density_per_A3": 0.0727,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas14.csv"
+   },
+   "predict": {
+    "zas14_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas15": {
+   "family": "zas",
+   "material": "(ZnO)0.15 (Al2O3)0.15 (SiO2)0.7 glass",
+   "mole_fractions": {
+    "ZnO": 0.15,
+    "Al2O3": 0.15,
+    "SiO2": 0.7
+   },
+   "atomic_fractions": {
+    "Zn": 0.047619,
+    "Al": 0.095238,
+    "Si": 0.222222,
+    "O": 0.634921
+   },
+   "number_density_per_A3": 0.0729,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas15.csv"
+   },
+   "predict": {
+    "zas15_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "zas16": {
+   "family": "zas",
+   "material": "(ZnO)0.1333 (Al2O3)0.1667 (SiO2)0.7 glass",
+   "mole_fractions": {
+    "ZnO": 0.1333,
+    "Al2O3": 0.1667,
+    "SiO2": 0.7
+   },
+   "atomic_fractions": {
+    "Zn": 0.041655,
+    "Al": 0.104184,
+    "Si": 0.218743,
+    "O": 0.635418
+   },
+   "number_density_per_A3": 0.0733,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/zas16.csv"
+   },
+   "predict": {
+    "zas16_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Zn": 5.68,
+      "Al": 3.449,
+      "Si": 4.1491,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "nbp025": {
+   "family": "nbp",
+   "material": "(Nb2O5)0.025 (NaPO3)0.975 glass, nominal composition",
+   "mole_fractions": {
+    "Nb2O5": 0.027,
+    "Na2O": 0.538,
+    "P2O5": 0.435
+   },
+   "atomic_fractions": {
+    "Nb": 0.01114,
+    "Na": 0.22195,
+    "P": 0.17946,
+    "O": 0.58746
+   },
+   "number_density_per_A3": 0.07351,
+   "mass_density_g_cm3": 2.575,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/nbp025.csv"
+   },
+   "predict": {
+    "nbp025_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Na": 3.63,
+      "P": 5.13,
+      "Nb": 7.054,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "nbp100": {
+   "family": "nbp",
+   "material": "(Nb2O5)0.1 (NaPO3)0.9 glass, nominal composition",
+   "mole_fractions": {
+    "Nb2O5": 0.11,
+    "Na2O": 0.473,
+    "P2O5": 0.417
+   },
+   "atomic_fractions": {
+    "Nb": 0.04307,
+    "Na": 0.1852,
+    "P": 0.16327,
+    "O": 0.60846
+   },
+   "number_density_per_A3": 0.07226,
+   "mass_density_g_cm3": 2.766,
+   "temperature_K": 298,
+   "given": {},
+   "predict": {
+    "nbp100_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Na": 3.63,
+      "P": 5.13,
+      "Nb": 7.054,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "nbp200": {
+   "family": "nbp",
+   "material": "(Nb2O5)0.2 (NaPO3)0.8 glass, nominal composition",
+   "mole_fractions": {
+    "Nb2O5": 0.224,
+    "Na2O": 0.406,
+    "P2O5": 0.37
+   },
+   "atomic_fractions": {
+    "Nb": 0.08333,
+    "Na": 0.15104,
+    "P": 0.13765,
+    "O": 0.62798
+   },
+   "number_density_per_A3": 0.07168,
+   "mass_density_g_cm3": 3.038,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/nbp200.csv"
+   },
+   "predict": {
+    "nbp200_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Na": 3.63,
+      "P": 5.13,
+      "Nb": 7.054,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "nbp400": {
+   "family": "nbp",
+   "material": "(Nb2O5)0.4 (NaPO3)0.6 glass, nominal composition",
+   "mole_fractions": {
+    "Nb2O5": 0.416,
+    "Na2O": 0.303,
+    "P2O5": 0.281
+   },
+   "atomic_fractions": {
+    "Nb": 0.14375,
+    "Na": 0.1047,
+    "P": 0.0971,
+    "O": 0.65446
+   },
+   "number_density_per_A3": 0.07313,
+   "mass_density_g_cm3": 3.551,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/nbp400.csv"
+   },
+   "predict": {
+    "nbp400_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Na": 3.63,
+      "P": 5.13,
+      "Nb": 7.054,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "tip715": {
+   "family": "tip",
+   "material": "(TiO2)0.715 (P2O5)0.285 glass",
+   "mole_fractions": {
+    "TiO2": 0.715,
+    "P2O5": 0.285
+   },
+   "atomic_fractions": {
+    "Ti": 0.1727,
+    "P": 0.1377,
+    "O": 0.6896
+   },
+   "number_density_per_A3": 0.076,
+   "mass_density_g_cm3": 2.974,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/tip715.csv"
+   },
+   "predict": {
+    "tip715_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Ti": -3.438,
+      "P": 5.13,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "tip741": {
+   "family": "tip",
+   "material": "(TiO2)0.741 (P2O5)0.259 glass",
+   "mole_fractions": {
+    "TiO2": 0.741,
+    "P2O5": 0.259
+   },
+   "atomic_fractions": {
+    "Ti": 0.1836,
+    "P": 0.1283,
+    "O": 0.6881
+   },
+   "number_density_per_A3": 0.0766,
+   "mass_density_g_cm3": 3.024,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/tip741.csv"
+   },
+   "predict": {
+    "tip741_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Ti": -3.438,
+      "P": 5.13,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "tip750": {
+   "family": "tip",
+   "material": "(TiO2)0.75 (P2O5)0.25 glass",
+   "mole_fractions": {
+    "TiO2": 0.75,
+    "P2O5": 0.25
+   },
+   "atomic_fractions": {
+    "Ti": 0.1875,
+    "P": 0.125,
+    "O": 0.6875
+   },
+   "number_density_per_A3": 0.0765,
+   "mass_density_g_cm3": 3.029,
+   "temperature_K": 298,
+   "given": {
+    "xray": "xray/tip750.csv"
+   },
+   "predict": {
+    "tip750_neutron": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Ti": -3.438,
+      "P": 5.13,
+      "O": 5.803
+     }
+    }
+   }
+  },
+  "ybag": {
+   "family": "ybag",
+   "material": "Yb3Al5O12 melt",
+   "atomic_fractions": {
+    "Yb": 0.15,
+    "Al": 0.25,
+    "O": 0.6
+   },
+   "number_density_per_A3": 0.0783,
+   "mass_density_g_cm3": 5.5,
+   "temperature_K": 2250,
+   "given": {
+    "xray": "xray/ybag.csv"
+   },
+   "predict": {
+    "ybag_neutron172": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Yb": 9.5,
+      "Al": 3.449,
+      "O": 5.805
+     }
+    },
+    "ybag_neutron174": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Yb": 19.2,
+      "Al": 3.449,
+      "O": 5.805
+     }
+    },
+    "ybag_neutronnat": {
+     "probe": "neutron",
+     "scattering_lengths_fm": {
+      "Yb": 12.41,
+      "Al": 3.449,
+      "O": 5.805
+     }
+    }
+   }
+  },
+  "lak2080": {
+   "family": "chloride",
+   "material": "LaCl3-KCl 20:80 (mol %) melt",
+   "mole_fractions": {
+    "LaCl3": 0.2,
+    "KCl": 0.8
+   },
+   "atomic_fractions": {
+    "La": 0.083333,
+    "Cl": 0.583333,
+    "K": 0.333333
+   },
+   "number_density_per_A3": 0.02493,
+   "mass_density_g_cm3": 1.8751,
+   "temperature_K": 1173,
+   "given": {},
+   "predict": {
+    "lak2080_xray": {
+     "probe": "xray"
+    }
+   }
+  },
+  "lak5050": {
+   "family": "chloride",
+   "material": "LaCl3-KCl 50:50 (mol %) melt",
+   "mole_fractions": {
+    "LaCl3": 0.5,
+    "KCl": 0.5
+   },
+   "atomic_fractions": {
+    "La": 0.166667,
+    "Cl": 0.666667,
+    "K": 0.166667
+   },
+   "number_density_per_A3": 0.02788,
+   "mass_density_g_cm3": 2.4673,
+   "temperature_K": 1173,
+   "given": {},
+   "predict": {
+    "lak5050_xray": {
+     "probe": "xray"
+    }
+   }
+  },
+  "lana2080": {
+   "family": "chloride",
+   "material": "LaCl3-NaCl 20:80 (mol %) melt",
+   "mole_fractions": {
+    "LaCl3": 0.2,
+    "NaCl": 0.8
+   },
+   "atomic_fractions": {
+    "La": 0.083333,
+    "Cl": 0.583333,
+    "Na": 0.333333
+   },
+   "number_density_per_A3": 0.03083,
+   "mass_density_g_cm3": 2.0439,
+   "temperature_K": 1173,
+   "given": {},
+   "predict": {
+    "lana2080_xray": {
+     "probe": "xray"
+    }
+   }
+  },
+  "lana5050": {
+   "family": "chloride",
+   "material": "LaCl3-NaCl 50:50 (mol %) melt",
+   "mole_fractions": {
+    "LaCl3": 0.5,
+    "NaCl": 0.5
+   },
+   "atomic_fractions": {
+    "La": 0.166667,
+    "Cl": 0.666667,
+    "Na": 0.166667
+   },
+   "number_density_per_A3": 0.03076,
+   "mass_density_g_cm3": 2.5857,
+   "temperature_K": 1173,
+   "given": {},
+   "predict": {
+    "lana5050_xray": {
+     "probe": "xray"
+    }
+   }
+  },
+  "lamg2080": {
+   "family": "chloride",
+   "material": "LaCl3-MgCl2 20:80 (mol %) melt",
+   "mole_fractions": {
+    "LaCl3": 0.2,
+    "MgCl2": 0.8
+   },
+   "atomic_fractions": {
+    "La": 0.0625,
+    "Cl": 0.6875,
+    "Mg": 0.25
+   },
+   "number_density_per_A3": 0.03125,
+   "mass_density_g_cm3": 2.0306,
+   "temperature_K": 1173,
+   "given": {},
+   "predict": {
+    "lamg2080_xray": {
+     "probe": "xray"
+    }
+   }
+  },
+  "lamg5050": {
+   "family": "chloride",
+   "material": "LaCl3-MgCl2 50:50 (mol %) melt",
+   "mole_fractions": {
+    "LaCl3": 0.5,
+    "MgCl2": 0.5
+   },
+   "atomic_fractions": {
+    "La": 0.142857,
+    "Cl": 0.714286,
+    "Mg": 0.142857
+   },
+   "number_density_per_A3": 0.03127,
+   "mass_density_g_cm3": 2.5258,
+   "temperature_K": 1173,
+   "given": {},
+   "predict": {
+    "lamg5050_xray": {
+     "probe": "xray"
+    }
+   }
+  },
+  "lanamg205030": {
+   "family": "chloride",
+   "material": "LaCl3-NaCl-MgCl2 20:50:30 (mol %) melt",
+   "mole_fractions": {
+    "LaCl3": 0.2,
+    "NaCl": 0.5,
+    "MgCl2": 0.3
+   },
+   "atomic_fractions": {
+    "La": 0.074074,
+    "Cl": 0.62963,
+    "Na": 0.185185,
+    "Mg": 0.111111
+   },
+   "number_density_per_A3": 0.03137,
+   "mass_density_g_cm3": 2.061,
+   "temperature_K": 1173,
+   "given": {},
+   "predict": {
+    "lanamg205030_xray": {
+     "probe": "xray"
+    }
+   }
+  }
+ }
+}

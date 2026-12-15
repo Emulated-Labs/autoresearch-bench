@@ -1,0 +1,11 @@
+{
+  "name": "sync",
+  "owner": "inspect",
+  "summary": "Sync a channel record",
+  "requires": [
+    "fetch",
+    "status",
+    "scan"
+  ],
+  "enabled": true
+}

@@ -1,0 +1,115 @@
+{
+  "turns": [
+    {
+      "user": "Use a limit of 6 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 6
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": true
+        },
+        {
+          "text": "İstanbul",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the lowercase rule. Use the lowercase rule.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "lowercase"
+        },
+        {
+          "op": "add",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": true
+        },
+        {
+          "text": "１２ steps",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": true
+        },
+        {
+          "text": "",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "café, then moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the required word currently required. Replace the current rule with the required word amber.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "keyword"
+        },
+        {
+          "op": "replace",
+          "type": "keyword",
+          "value": "amber"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "naïve!",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "Orbit is here.",
+          "regenerated": true
+        },
+        {
+          "text": "MOSS",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

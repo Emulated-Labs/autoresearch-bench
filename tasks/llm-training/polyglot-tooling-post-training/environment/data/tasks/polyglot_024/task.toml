@@ -1,0 +1,35 @@
+schema_version = "1.4"
+name = "salt-generated-contract-topology"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/answer.json"]
+artifacts = [{ source = "/app/answer.json", destination = "answer.json" }]
+[task]
+name = "workspace/salt-generated-contract-topology"
+description = "Derive a workspace task topology"
+[metadata]
+benchmark = "workspace-topology"
+family = "workspace-monorepo"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+[agent]
+user = "agent"
+timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+timeout_sec = 60
+network_mode = "no-network"
+environment_mode = "separate"
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+[environment]
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+gpu_types = []
+build_timeout_sec = 1200

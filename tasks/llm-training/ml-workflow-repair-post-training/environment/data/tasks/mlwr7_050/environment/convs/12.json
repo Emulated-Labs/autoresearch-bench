@@ -1,0 +1,141 @@
+{
+  "turns": [
+    {
+      "user": "Use the rule forbidding decimal digits. Stop applying the required word currently required.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "no_digits"
+        },
+        {
+          "op": "revoke",
+          "type": "keyword"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "delta-amber",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the lowercase rule.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": true
+        },
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "İstanbul",
+          "regenerated": true
+        },
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "MOSS",
+          "regenerated": true
+        },
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the required word café. Use the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "café"
+        },
+        {
+          "op": "add",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": true
+        },
+        {
+          "text": "one two three four five six seven",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying a limit of the existing limit words. Use the lowercase rule.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "max_words"
+        },
+        {
+          "op": "add",
+          "type": "lowercase"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "café and moss",
+          "regenerated": true
+        },
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "café and moss",
+          "regenerated": true
+        },
+        {
+          "text": "No digits here",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

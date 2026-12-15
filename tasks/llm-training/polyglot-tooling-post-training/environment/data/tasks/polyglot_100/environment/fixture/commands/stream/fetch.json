@@ -1,0 +1,9 @@
+{
+  "name": "fetch",
+  "owner": "stream",
+  "summary": "Fetch a channel record",
+  "requires": [
+    "drain"
+  ],
+  "enabled": true
+}

@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "mode": "0777",
+      "path": "bin/st",
+      "target": "strata",
+      "type": "symlink"
+    },
+    {
+      "exports": [
+        "strata"
+      ],
+      "mode": "0755",
+      "path": "bin/strata",
+      "sha256": "0219258e6ff1593e94554604b7c882612154f1e37cec08b50838c227c6928e7e",
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "share/strata/completions/strata.bash",
+      "sha256": "bd61666b2a3850c90f3ad556385e0a134257b76c5a8bf876eabb339c29e4c8e5",
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "share/strata/completions/strata.fish",
+      "sha256": "30b59402a1a7400de1c06e93a3f4f3c8fe8a11fd2a72c9cbdaf13db082915a93",
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "share/strata/completions/strata.zsh",
+      "sha256": "743367f8b6588b824e181fbd4fd72172b62c635257b93d07aecd02e1d3ff0126",
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "share/strata/docs/commands.txt",
+      "sha256": "de8532589ac8b87ad22ba50b708ee6b8350335b2b1dd836209ce5d42fc10b2b8",
+      "type": "file"
+    },
+    {
+      "mode": "0644",
+      "path": "share/strata/release.json",
+      "sha256": "b009db670d12ded73775f479863876030c23b75b3641e5472eed060771ca8339",
+      "type": "file"
+    }
+  ],
+  "metadata_sha256": "b009db670d12ded73775f479863876030c23b75b3641e5472eed060771ca8339"
+}

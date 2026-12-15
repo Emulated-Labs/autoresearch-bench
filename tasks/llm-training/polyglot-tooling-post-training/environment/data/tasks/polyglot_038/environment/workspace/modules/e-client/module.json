@@ -1,0 +1,14 @@
+{
+  "requires": [
+    "a-sdk",
+    "z-schema"
+  ],
+  "inputs": [
+    "config/client.yaml",
+    "templates/client.tmpl"
+  ],
+  "outputs": [
+    "gen/client.ts",
+    "gen/models.ts"
+  ]
+}

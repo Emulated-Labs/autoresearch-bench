@@ -1,0 +1,516 @@
+[
+  {
+    "target": "billing",
+    "case": "aliases",
+    "legacy": {
+      "features": [
+        "blocking",
+        "json"
+      ],
+      "methods": [
+        "create_invoice_async",
+        "get_vat_rate_async",
+        "refund_payment_async",
+        "get_url_by_id_async"
+      ],
+      "serde": [
+        "invoice_id=invoiceId",
+        "tax_code=taxCode",
+        "tax_code?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "create_invoice",
+        "get_vat_rate",
+        "refund_payment",
+        "get_url_by_id"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "operation",
+      "async_suffix": true,
+      "serde": true,
+      "features": [
+        "blocking",
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "billing",
+    "case": "base",
+    "legacy": {
+      "features": [
+        "blocking",
+        "json"
+      ],
+      "methods": [
+        "create_invoice_async",
+        "get_vat_rate_async",
+        "refund_payment_async"
+      ],
+      "serde": [
+        "invoice_id=invoiceId",
+        "tax_code=taxCode",
+        "tax_code?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "create_invoice",
+        "get_vat_rate",
+        "refund_payment"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "operation",
+      "async_suffix": true,
+      "serde": true,
+      "features": [
+        "blocking",
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "billing",
+    "case": "fields",
+    "legacy": {
+      "features": [
+        "blocking",
+        "json"
+      ],
+      "methods": [
+        "create_invoice_async",
+        "get_vat_rate_async",
+        "refund_payment_async"
+      ],
+      "serde": [
+        "invoice_id=invoiceId",
+        "tax_code=taxCode",
+        "tax_code?",
+        "request_id=requestID",
+        "request_id?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "create_invoice",
+        "get_vat_rate",
+        "refund_payment"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "operation",
+      "async_suffix": true,
+      "serde": true,
+      "features": [
+        "blocking",
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "catalog",
+    "case": "aliases",
+    "legacy": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "custom_catalog",
+        "get_stock_unit",
+        "create_item",
+        "lookup_url"
+      ],
+      "serde": [
+        "item_id=itemId",
+        "etag=eTag",
+        "etag?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "list_item",
+        "get_stock_unit",
+        "post_item",
+        "get_url"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "alias",
+      "async_suffix": false,
+      "serde": true,
+      "features": [
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "catalog",
+    "case": "base",
+    "legacy": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "list_items",
+        "get_stock_unit",
+        "create_item"
+      ],
+      "serde": [
+        "item_id=itemId",
+        "etag=eTag",
+        "etag?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "list_item",
+        "get_stock_unit",
+        "post_item"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "alias",
+      "async_suffix": false,
+      "serde": true,
+      "features": [
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "catalog",
+    "case": "fields",
+    "legacy": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "list_items",
+        "get_stock_unit",
+        "create_item"
+      ],
+      "serde": [
+        "item_id=itemId",
+        "etag=eTag",
+        "etag?",
+        "request_id=requestID",
+        "request_id?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "list_item",
+        "get_stock_unit",
+        "post_item"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "alias",
+      "async_suffix": false,
+      "serde": true,
+      "features": [
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "identity",
+    "case": "aliases",
+    "legacy": {
+      "features": [
+        "blocking",
+        "json"
+      ],
+      "methods": [
+        "custom_identity",
+        "revoke_key",
+        "list_users",
+        "lookup_url"
+      ],
+      "serde": [
+        "user_id=userId",
+        "api_key=apiKey",
+        "api_key?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "get_token",
+        "delete_api_key",
+        "get_user",
+        "get_url"
+      ],
+      "serde": [
+        "user_id=userId",
+        "api_key=apiKey",
+        "api_key?"
+      ]
+    },
+    "retained": {
+      "names": "alias",
+      "async_suffix": false,
+      "serde": true,
+      "features": [
+        "blocking",
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "identity",
+    "case": "base",
+    "legacy": {
+      "features": [
+        "blocking",
+        "json"
+      ],
+      "methods": [
+        "token",
+        "revoke_key",
+        "list_users"
+      ],
+      "serde": [
+        "user_id=userId",
+        "api_key=apiKey",
+        "api_key?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "get_token",
+        "delete_api_key",
+        "get_user"
+      ],
+      "serde": [
+        "user_id=userId",
+        "api_key=apiKey",
+        "api_key?"
+      ]
+    },
+    "retained": {
+      "names": "alias",
+      "async_suffix": false,
+      "serde": true,
+      "features": [
+        "blocking",
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "identity",
+    "case": "fields",
+    "legacy": {
+      "features": [
+        "blocking",
+        "json"
+      ],
+      "methods": [
+        "token",
+        "revoke_key",
+        "list_users"
+      ],
+      "serde": [
+        "user_id=userId",
+        "api_key=apiKey",
+        "api_key?",
+        "request_id=requestID",
+        "request_id?"
+      ]
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "get_token",
+        "delete_api_key",
+        "get_user"
+      ],
+      "serde": [
+        "user_id=userId",
+        "api_key=apiKey",
+        "api_key?",
+        "request_id=requestID",
+        "request_id?"
+      ]
+    },
+    "retained": {
+      "names": "alias",
+      "async_suffix": false,
+      "serde": true,
+      "features": [
+        "blocking",
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "search",
+    "case": "aliases",
+    "legacy": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "find_by_id_async",
+        "search_http_logs_async",
+        "delete_index_async",
+        "get_url_by_id_async"
+      ],
+      "serde": []
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "get_document_async",
+        "post_http_log_async",
+        "delete_index_async",
+        "get_url_async"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "operation",
+      "async_suffix": true,
+      "serde": false,
+      "features": [
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "search",
+    "case": "base",
+    "legacy": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "find_by_id_async",
+        "search_http_logs_async",
+        "delete_index_async"
+      ],
+      "serde": []
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "get_document_async",
+        "post_http_log_async",
+        "delete_index_async"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "operation",
+      "async_suffix": true,
+      "serde": false,
+      "features": [
+        "json"
+      ]
+    },
+    "compatible": false
+  },
+  {
+    "target": "search",
+    "case": "fields",
+    "legacy": {
+      "features": [
+        "json"
+      ],
+      "methods": [
+        "find_by_id_async",
+        "search_http_logs_async",
+        "delete_index_async"
+      ],
+      "serde": []
+    },
+    "converted": {
+      "features": [
+        "blocking",
+        "json",
+        "tls"
+      ],
+      "methods": [
+        "get_document_async",
+        "post_http_log_async",
+        "delete_index_async"
+      ],
+      "serde": []
+    },
+    "retained": {
+      "names": "operation",
+      "async_suffix": true,
+      "serde": false,
+      "features": [
+        "json"
+      ]
+    },
+    "compatible": false
+  }
+]

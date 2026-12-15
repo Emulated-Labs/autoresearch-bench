@@ -1,0 +1,33 @@
+name = "return-aggregation"
+submit_paths = ["/app/out/iqm.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/iqm.json"]
+
+[metadata]
+benchmark = "operational-data-workflows"
+family = "experiment-aggregation"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/google-research/rliable (Apache-2.0); https://github.com/DLR-RM/stable-baselines3 (MIT); https://github.com/Farama-Foundation/Gymnasium (MIT); https://numpy.org/ (BSD-3-Clause)"
+data_license = "MIT"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 1800
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10000
+gpus = 0
+network_mode = "no-network"

@@ -1,0 +1,42 @@
+version = "1.0"
+name = "lakefs-ref-expression-resolve"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/resolved.csv"]
+submit_paths = ["/app/out/resolved.csv"]
+
+[metadata]
+benchmark = "data-lineage-operations"
+family = "reference-resolution"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source_url = "https://github.com/treeverse/lakeFS/releases/tag/v1.50.0"
+source_license = "Apache-2.0"
+data_url = "https://archive.ics.uci.edu/dataset/2/adult"
+data_license = "CC-BY-4.0"
+
+[agent]
+timeout_sec = 1800
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 2048
+gpus = 0
+allow_internet = false
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 1
+memory_mb = 512
+storage_mb = 1024
+

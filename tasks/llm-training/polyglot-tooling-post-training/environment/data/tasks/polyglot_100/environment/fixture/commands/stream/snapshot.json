@@ -1,0 +1,9 @@
+{
+  "name": "snapshot",
+  "owner": "stream",
+  "summary": "Snapshot a channel record",
+  "requires": [
+    "join"
+  ],
+  "enabled": true
+}

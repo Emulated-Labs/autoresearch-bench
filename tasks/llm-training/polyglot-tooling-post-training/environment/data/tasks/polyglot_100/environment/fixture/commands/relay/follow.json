@@ -1,0 +1,11 @@
+{
+  "name": "follow",
+  "owner": "relay",
+  "summary": "Follow a channel record",
+  "requires": [
+    "close",
+    "audit",
+    "export"
+  ],
+  "enabled": true
+}

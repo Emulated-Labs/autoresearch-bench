@@ -1,0 +1,1 @@
+{"version":"2","requires":["scoped"],"types":{"Item":["id:string","namespace:Namespace","page:OffsetPage","status:active|disabled","label:string|null?"],"Namespace":["tenant:string","name:string"],"OffsetPage":["offset:integer","limit:integer"]}}

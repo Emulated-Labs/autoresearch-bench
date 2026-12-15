@@ -1,0 +1,16 @@
+{
+  "name": "@tracelit/build-release",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p .",
+    "generate": "node bin/stamp.js"
+  },
+  "dependencies": {
+    "semver": "7.6.3"
+  },
+  "devDependencies": {
+    "@tracelit/cli": "*",
+    "typescript": "5.4.5"
+  }
+}

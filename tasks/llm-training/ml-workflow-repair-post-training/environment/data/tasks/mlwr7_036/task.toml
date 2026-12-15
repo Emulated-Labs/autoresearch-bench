@@ -1,0 +1,39 @@
+version = "1.0"
+name = "reading-order-lines"
+submit_paths = ["/app/out/lines.jsonl"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/lines.jsonl"]
+
+[metadata]
+benchmark = "document-pipelines"
+family = "reading-order"
+reward_type = "bounded_continuous"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "docTR 0.8.1 and weights: https://github.com/mindee/doctr/tree/v0.8.1 (Apache-2.0); https://doctr-static.mindee.com/models?id=v0.7.0/db_mobilenet_v3_large-81e9b152.pt&src=0 (Apache-2.0); https://doctr-static.mindee.com/models?id=v0.3.1/crnn_mobilenet_v3_small_pt-3b919a02.pt&src=0 (Apache-2.0); text: https://www.gutenberg.org/ebooks/1342 (public domain); ReportLab 4.2.5: https://www.reportlab.com/ (BSD-3-Clause); PyTorch 2.2.2: https://pytorch.org/ (BSD-3-Clause); Pillow: https://python-pillow.org/ (HPND); PDFium: https://pdfium.googlesource.com/pdfium/ (BSD-3-Clause)"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024

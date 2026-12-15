@@ -1,0 +1,7 @@
+{
+  "name": "stop",
+  "owner": "bridge",
+  "summary": "Stop a channel record",
+  "requires": [],
+  "enabled": true
+}

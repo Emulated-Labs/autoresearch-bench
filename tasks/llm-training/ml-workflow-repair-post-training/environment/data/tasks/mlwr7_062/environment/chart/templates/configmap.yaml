@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-model
+data:
+  model-uri: {{ .Values.model.uri | quote }}
+  effective-values.json: {{ .Values | toJson | quote }}

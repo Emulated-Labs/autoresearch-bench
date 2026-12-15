@@ -1,0 +1,7 @@
+{
+  "name": "open",
+  "owner": "stream",
+  "summary": "Open a channel record",
+  "requires": [],
+  "enabled": true
+}

@@ -1,0 +1,17 @@
+session,iteration,top_budget,config_id,loss,model_based_pick,optimizer,lr,momentum
+session_1,0,27,0-0-18,0.037778,true,adam,0.0725555,
+session_1,1,27,1-0-3,0.026667,true,adam,0.0582718,
+session_1,2,27,2-0-4,0.035556,true,adam,0.0727659,
+session_1,3,27,3-0-1,0.001000,true,adam,0.0685457,
+session_1,4,27,none,,,,,
+session_1,5,27,5-0-6,0.037778,true,adam,0.0737474,
+session_1,6,27,6-0-2,0.035556,true,adam,0.0704374,
+session_1,7,27,7-0-0,0.035556,true,adam,0.0723578,
+session_2,0,27,0-0-6,0.037778,true,adam,0.0714143,
+session_2,1,27,1-0-1,0.037778,true,adam,0.0724227,
+session_2,2,27,2-0-0,0.037778,false,adam,0.0738865,
+session_2,3,27,3-0-0,0.001000,false,adam,0.00319762,
+session_2,4,27,4-0-6,0.031111,true,sgd,0.0697861,0.661946
+session_2,5,27,5-0-0,0.037778,true,adam,0.0723991,
+session_2,6,27,6-0-0,0.033333,true,adam,0.0691611,
+session_2,7,27,7-0-2,0.040000,true,adam,0.0677622,

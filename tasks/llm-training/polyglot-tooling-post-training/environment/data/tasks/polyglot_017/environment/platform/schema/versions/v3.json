@@ -1,0 +1,1 @@
+{"version":"3","requires":["scoped","cursor"],"types":{"Item":["id:string","namespace:Namespace","page:CursorPage","status:active|disabled|retired","label:string|null?"],"Namespace":["tenant:string","name:string"],"CursorPage":["cursor:string","limit:integer"]}}

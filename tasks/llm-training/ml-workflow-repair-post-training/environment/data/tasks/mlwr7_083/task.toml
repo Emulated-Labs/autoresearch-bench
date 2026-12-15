@@ -1,0 +1,51 @@
+version = "1.0"
+name = "prefix-materialization"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/out/prefix.safetensors"]
+artifacts = ["/app/out/prefix.safetensors"]
+
+[metadata]
+benchmark = "model-artifact-workshop"
+family = "tensor-materialization"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/huggingface/peft/tree/431c0e2d5ca56fa512dc4c96876c4145bb538f62"
+source_license = "Apache-2.0"
+model_source = "https://huggingface.co/HuggingFaceTB/SmolLM2-135M/tree/93efa2f097d58c2a74874c7e644dbc9b0cee75a2"
+model_license = "Apache-2.0"
+data_license = "MIT"
+torch_source = "https://github.com/pytorch/pytorch/tree/v2.5.1"
+torch_license = "BSD-3-Clause"
+safetensors_source = "https://github.com/huggingface/safetensors/tree/v0.4.5"
+safetensors_license = "Apache-2.0"
+base_image_source = "https://github.com/docker-library/python"
+base_image_license = "Apache-2.0"
+
+[agent]
+timeout_sec = 1800
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+user = "root"
+network_mode = "no-network"
+environment_mode = "separate"
+
+[environment]
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 8192
+storage_mb = 15000
+gpus = 0
+network_mode = "public"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 2000
+gpus = 0

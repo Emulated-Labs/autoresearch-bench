@@ -1,0 +1,35 @@
+version = "1.0"
+name = "hippocampus-dice"
+submit_paths = ["/app/out/dice.json"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/dice.json"]
+[metadata]
+benchmark = "segmentation-workflows"
+family = "label-reconciliation"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Vanderbilt hippocampus labels https://msd-for-monai.s3-us-west-2.amazonaws.com/Task04_Hippocampus.tar (CC-BY-SA-4.0); NiBabel (MIT); NumPy (BSD-3-Clause); Python (PSF-2.0)"
+software = "Python 3.11 https://www.python.org/ PSF-2.0; NumPy 1.26.4 https://numpy.org/ BSD-3-Clause; NiBabel 5.2.1 https://nipy.org/nibabel/ MIT; packaging 24.2 https://pypi.org/project/packaging/ Apache-2.0 OR BSD-2-Clause; Debian bookworm packages https://packages.debian.org/ including bash GPL-3.0-or-later, tmux ISC, asciinema GPL-3.0-or-later, and version control GPL-2.0-only"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[verifier]
+timeout_sec = 60
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+platforms = ["linux/amd64"]

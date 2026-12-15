@@ -1,0 +1,625 @@
+{
+  "packages": [
+    {
+      "name": "@vonage/accounts",
+      "version": "1.23.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/applications",
+      "version": "1.23.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/audit",
+      "version": "1.24.0",
+      "bump": "minor"
+    },
+    {
+      "name": "@vonage/auth",
+      "version": "2.0.0",
+      "bump": "major"
+    },
+    {
+      "name": "@vonage/conversations",
+      "version": "1.17.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/identity-insights",
+      "version": "2.0.1",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/jwt",
+      "version": "1.17.1",
+      "bump": "none"
+    },
+    {
+      "name": "@vonage/media",
+      "version": "1.9.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/messages",
+      "version": "1.27.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/network-client",
+      "version": "1.10.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/network-number-verification",
+      "version": "1.9.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/network-sim-swap",
+      "version": "1.9.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/number-insight-v2",
+      "version": "1.15.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/number-insights",
+      "version": "1.23.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/numbers",
+      "version": "1.25.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/pricing",
+      "version": "1.23.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/redact",
+      "version": "1.22.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/reports",
+      "version": "1.2.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/server-client",
+      "version": "1.24.0",
+      "bump": "minor"
+    },
+    {
+      "name": "@vonage/server-sdk",
+      "version": "3.30.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/sms",
+      "version": "1.25.0",
+      "bump": "minor"
+    },
+    {
+      "name": "@vonage/subaccounts",
+      "version": "1.19.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/users",
+      "version": "1.17.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/verify",
+      "version": "1.23.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/verify2",
+      "version": "1.22.2",
+      "bump": "patch"
+    },
+    {
+      "name": "@vonage/vetch",
+      "version": "1.14.1",
+      "bump": "none"
+    },
+    {
+      "name": "@vonage/video",
+      "version": "1.32.0",
+      "bump": "minor"
+    },
+    {
+      "name": "@vonage/voice",
+      "version": "1.24.2",
+      "bump": "patch"
+    }
+  ],
+  "ownership": [
+    {
+      "name": "@vonage/accounts",
+      "path": "packages/accounts"
+    },
+    {
+      "name": "@vonage/applications",
+      "path": "packages/applications"
+    },
+    {
+      "name": "@vonage/audit",
+      "path": "packages/audit"
+    },
+    {
+      "name": "@vonage/auth",
+      "path": "packages/auth"
+    },
+    {
+      "name": "@vonage/conversations",
+      "path": "packages/conversations"
+    },
+    {
+      "name": "@vonage/identity-insights",
+      "path": "packages/identity-insights"
+    },
+    {
+      "name": "@vonage/jwt",
+      "path": "packages/jwt"
+    },
+    {
+      "name": "@vonage/media",
+      "path": "packages/media"
+    },
+    {
+      "name": "@vonage/messages",
+      "path": "packages/messages"
+    },
+    {
+      "name": "@vonage/network-client",
+      "path": "packages/network-client"
+    },
+    {
+      "name": "@vonage/network-number-verification",
+      "path": "packages/network-number-verification"
+    },
+    {
+      "name": "@vonage/network-sim-swap",
+      "path": "packages/network-sim-swap"
+    },
+    {
+      "name": "@vonage/number-insight-v2",
+      "path": "packages/number-insight-v2"
+    },
+    {
+      "name": "@vonage/number-insights",
+      "path": "packages/number-insights"
+    },
+    {
+      "name": "@vonage/numbers",
+      "path": "packages/numbers"
+    },
+    {
+      "name": "@vonage/pricing",
+      "path": "packages/pricing"
+    },
+    {
+      "name": "@vonage/redact",
+      "path": "packages/redact"
+    },
+    {
+      "name": "@vonage/reports",
+      "path": "packages/reports"
+    },
+    {
+      "name": "@vonage/server-client",
+      "path": "packages/server-client"
+    },
+    {
+      "name": "@vonage/server-sdk",
+      "path": "packages/server-sdk"
+    },
+    {
+      "name": "@vonage/sms",
+      "path": "packages/sms"
+    },
+    {
+      "name": "@vonage/subaccounts",
+      "path": "packages/subaccounts"
+    },
+    {
+      "name": "@vonage/users",
+      "path": "packages/users"
+    },
+    {
+      "name": "@vonage/verify",
+      "path": "packages/verify"
+    },
+    {
+      "name": "@vonage/verify2",
+      "path": "packages/verify2"
+    },
+    {
+      "name": "@vonage/vetch",
+      "path": "packages/vetch"
+    },
+    {
+      "name": "@vonage/video",
+      "path": "packages/video"
+    },
+    {
+      "name": "@vonage/voice",
+      "path": "packages/voice"
+    }
+  ],
+  "public_edges": [
+    {
+      "from": "@vonage/accounts",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/applications",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/audit",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/audit",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/audit",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/auth",
+      "to": "@vonage/jwt",
+      "range": "1.17.1"
+    },
+    {
+      "from": "@vonage/conversations",
+      "to": "@vonage/messages",
+      "range": "1.27.2"
+    },
+    {
+      "from": "@vonage/conversations",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/conversations",
+      "to": "@vonage/users",
+      "range": "1.17.2"
+    },
+    {
+      "from": "@vonage/conversations",
+      "to": "@vonage/voice",
+      "range": "1.24.2"
+    },
+    {
+      "from": "@vonage/identity-insights",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/media",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/messages",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/messages",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/network-client",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/network-client",
+      "to": "@vonage/jwt",
+      "range": "1.17.1"
+    },
+    {
+      "from": "@vonage/network-client",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/network-client",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/network-number-verification",
+      "to": "@vonage/network-client",
+      "range": "1.10.2"
+    },
+    {
+      "from": "@vonage/network-sim-swap",
+      "to": "@vonage/network-client",
+      "range": "1.10.2"
+    },
+    {
+      "from": "@vonage/network-sim-swap",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/number-insight-v2",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/number-insights",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/number-insights",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/number-insights",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/numbers",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/numbers",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/numbers",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/pricing",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/pricing",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/pricing",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/redact",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/reports",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/reports",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/server-client",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/server-client",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/accounts",
+      "range": "1.23.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/applications",
+      "range": "1.23.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/conversations",
+      "range": "1.17.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/messages",
+      "range": "1.27.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/number-insights",
+      "range": "1.23.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/numbers",
+      "range": "1.25.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/pricing",
+      "range": "1.23.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/redact",
+      "range": "1.22.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/reports",
+      "range": "1.2.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/sms",
+      "range": "1.25.0"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/users",
+      "range": "1.17.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/verify",
+      "range": "1.23.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/verify2",
+      "range": "1.22.2"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/video",
+      "range": "1.32.0"
+    },
+    {
+      "from": "@vonage/server-sdk",
+      "to": "@vonage/voice",
+      "range": "1.24.2"
+    },
+    {
+      "from": "@vonage/sms",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/sms",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/subaccounts",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/users",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/verify",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/verify",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/verify",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/verify2",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/video",
+      "to": "@vonage/auth",
+      "range": "2.0.0"
+    },
+    {
+      "from": "@vonage/video",
+      "to": "@vonage/jwt",
+      "range": "1.17.1"
+    },
+    {
+      "from": "@vonage/video",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/video",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    },
+    {
+      "from": "@vonage/voice",
+      "to": "@vonage/server-client",
+      "range": "1.24.0"
+    },
+    {
+      "from": "@vonage/voice",
+      "to": "@vonage/vetch",
+      "range": "1.14.1"
+    }
+  ],
+  "build_order": [
+    "@vonage/jwt",
+    "@vonage/auth",
+    "@vonage/vetch",
+    "@vonage/server-client",
+    "@vonage/accounts",
+    "@vonage/applications",
+    "@vonage/audit",
+    "@vonage/identity-insights",
+    "@vonage/media",
+    "@vonage/messages",
+    "@vonage/network-client",
+    "@vonage/network-number-verification",
+    "@vonage/network-sim-swap",
+    "@vonage/number-insight-v2",
+    "@vonage/number-insights",
+    "@vonage/numbers",
+    "@vonage/pricing",
+    "@vonage/redact",
+    "@vonage/reports",
+    "@vonage/sms",
+    "@vonage/subaccounts",
+    "@vonage/users",
+    "@vonage/verify",
+    "@vonage/verify2",
+    "@vonage/video",
+    "@vonage/voice",
+    "@vonage/conversations",
+    "@vonage/server-sdk"
+  ]
+}

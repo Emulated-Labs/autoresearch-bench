@@ -1,0 +1,1 @@
+{"name":"stream-sieve","version":"1.0.0","type":"module","license":"MIT","exports":{".":{"browser":"./dist/node.js","default":"./dist/node.js"},"./worker":"./dist/worker.js"},"files":["dist/*.js"],"scripts":{"compile":"tsc -p tsconfig.json","assets":"node scripts/assets.mjs"},"devDependencies":{"typescript":"5.5.3"}}

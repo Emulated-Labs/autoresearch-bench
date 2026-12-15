@@ -1,0 +1,11 @@
+{
+  "name": "@relay/shared",
+  "version": "1.4.2",
+  "description": "Relay workflow shared",
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "x-owner": "platform"
+}

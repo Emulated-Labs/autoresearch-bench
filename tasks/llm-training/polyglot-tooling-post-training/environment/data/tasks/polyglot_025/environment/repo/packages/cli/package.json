@@ -1,0 +1,12 @@
+{
+  "name": "@stream/cli",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "@stream/schema": "workspace:*",
+    "@stream/adapter-http": "workspace:*",
+    "@stream/auth": "workspace:*",
+    "commander": "catalog:common"
+  }
+}

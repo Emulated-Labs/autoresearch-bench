@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Print the names and values in a GGUF or safetensors file as JSON."""
+import json
+import sys
+from pathlib import Path
+
+path = Path(sys.argv[1])
+if path.suffix == '.gguf':
+    import gguf
+    values = {tensor.name: tensor.data.tolist() for tensor in gguf.GGUFReader(str(path)).tensors}
+elif path.suffix == '.safetensors':
+    from safetensors.numpy import load_file
+    values = {name: array.tolist() for name, array in load_file(str(path)).items()}
+else:
+    raise SystemExit('expected a .gguf or .safetensors file')
+print(json.dumps(values, indent=2))

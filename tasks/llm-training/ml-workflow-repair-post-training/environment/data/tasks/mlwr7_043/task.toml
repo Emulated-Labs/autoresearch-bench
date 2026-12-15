@@ -1,0 +1,37 @@
+reward_type = "bounded_continuous"
+name = "sweep-outcome-ledger"
+submit_paths = ["/app/out/ledger.json"]
+version = "1.0"
+artifacts = ["/app/out/ledger.json"]
+[metadata]
+benchmark = "operations-reconstruction"
+family = "experiment-tracking"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/facebookincubator/submitit/tree/1.5.3"
+source_license = "MIT"
+data_source = "https://scikit-learn.org/1.5/modules/generated/sklearn.datasets.load_wine.html"
+data_license = "CC-BY-4.0 (UCI Wine); BSD-3-Clause (scikit-learn)"
+data_origin = "https://archive.ics.uci.edu/dataset/109/wine"
+software = "https://github.com/cloudpipe/cloudpickle/tree/v3.1.2 (BSD-3-Clause); https://github.com/scikit-learn/scikit-learn/tree/1.5.2 (BSD-3-Clause)"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[verifier]
+network_mode = "no-network"
+timeout_sec = 60
+environment_mode = "separate"
+[verifier.environment]
+network_mode = "no-network"
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+[verifier.reward]
+reward_type = "bounded_continuous"

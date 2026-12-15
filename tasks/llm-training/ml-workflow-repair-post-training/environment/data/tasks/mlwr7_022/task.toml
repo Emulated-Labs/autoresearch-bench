@@ -1,0 +1,31 @@
+name = "envoy-shadow-diff-report"
+submit_paths = ["/app/out/shadow_report.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/shadow_report.json"]
+[metadata]
+benchmark = "traffic-ledger"
+family = "serving-infra"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Envoy 1.32.3 https://www.envoyproxy.io/; Python 3.11 https://www.python.org/; Debian https://www.debian.org/"
+source_license = "Apache-2.0; synthetic task data MIT"
+[verifier]
+network_mode = "no-network"
+timeout_sec = 60
+environment_mode = "separate"
+[verifier.environment]
+network_mode = "no-network"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"

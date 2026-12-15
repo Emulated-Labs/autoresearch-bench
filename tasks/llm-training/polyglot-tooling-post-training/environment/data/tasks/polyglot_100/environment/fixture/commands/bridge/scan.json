@@ -1,0 +1,9 @@
+{
+  "name": "scan",
+  "owner": "bridge",
+  "summary": "Scan a channel record",
+  "requires": [
+    "inspect"
+  ],
+  "enabled": true
+}

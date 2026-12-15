@@ -1,0 +1,13 @@
+{
+  "requires": [
+    "z-schema"
+  ],
+  "inputs": [
+    "api/types.yaml",
+    "templates/sdk.tmpl"
+  ],
+  "outputs": [
+    "gen/types.go",
+    "gen/codec.go"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "command": "events",
+  "description": "List recent events",
+  "version": 4
+}

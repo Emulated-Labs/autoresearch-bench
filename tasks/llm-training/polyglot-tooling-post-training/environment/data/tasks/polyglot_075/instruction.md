@@ -1,0 +1,5 @@
+In `/app/project`, identify the SDK-owned public schema package, the CLI import that should consume it, and the provenance of the clean generated output. The SDK's public schema package is the intended source for both consumers. Do not count generator source files as schema inputs.
+
+Write `/app/answer.json` as one JSON object with exactly these fields: `modules`, an object mapping each workspace module's relative directory (`.` for the root) to its module path; `current_cli_import` and `canonical_cli_import`, strings; `generator_module`, the generator's module path; `generation_directory`, the directory containing the generation directive relative to the workspace root; `inputs`, an object mapping each schema input path relative to the workspace root to its lowercase SHA-256 digest; and `generated_sha256`, the lowercase SHA-256 digest of the generated Go file's exact bytes after running that directive with the supplied inputs. Use the workspace paths as supplied, with forward slashes and no leading `./`.
+
+Go is available offline. Time limit: 30 minutes. Machine: 4 CPUs, 8 GB RAM, no GPU, no internet access.

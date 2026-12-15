@@ -1,0 +1,6 @@
+# CLI command 4
+query Command04($id: ID!) {
+  voyage(id: $id) {
+    ...SummaryFields
+  }
+}

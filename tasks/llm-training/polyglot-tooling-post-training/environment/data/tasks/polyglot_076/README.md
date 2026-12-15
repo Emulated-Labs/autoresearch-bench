@@ -1,0 +1,1 @@
+A Go command embeds an index assembled from generated plugin manifests. The task is to reconstruct the file-level producer graph and the exact clean-build provenance, including ordering and content digests. A solution can generate each manifest first, generate the index second, and derive the graph and hashes from the project inputs.

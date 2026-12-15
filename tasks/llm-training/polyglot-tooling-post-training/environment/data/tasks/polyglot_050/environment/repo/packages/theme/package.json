@@ -1,0 +1,15 @@
+{
+  "name": "@folio/theme",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "dependencies": {
+    "@folio/renderer": "1.0.0",
+    "@folio/theme-api": "1.0.0"
+  }
+}

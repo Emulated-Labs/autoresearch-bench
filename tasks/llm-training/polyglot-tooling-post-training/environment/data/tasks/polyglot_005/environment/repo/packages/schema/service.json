@@ -1,0 +1,17 @@
+{
+  "name": "Service",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "owner",
+      "type": "string"
+    },
+    {
+      "name": "enabled",
+      "type": "boolean"
+    }
+  ]
+}

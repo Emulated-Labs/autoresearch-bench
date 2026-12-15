@@ -1,0 +1,11 @@
+{
+  "name": "verify",
+  "owner": "inspect",
+  "summary": "Verify a channel record",
+  "requires": [
+    "snapshot",
+    "show",
+    "rename"
+  ],
+  "enabled": true
+}

@@ -1,0 +1,19 @@
+{
+  "dataset": {
+    "hf_repo": "EleutherAI/hendrycks_math",
+    "repo_type": "dataset",
+    "split": "test",
+    "file": "<subject>/test-00000-of-00001.parquet, one for each of the seven subjects",
+    "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+    "license": "MIT, as the repository declares and as the MATH dataset itself is (hendrycks/math)",
+    "n_items": 500,
+    "selection": "500 of the 1190 Level 5 problems of the MATH test set that are not in MATH-500 (HuggingFaceH4/MATH-500 at revision 6e4ed1a2), drawn in proportion to subject by a fixed rule: algebra 116, counting_and_probability 47, geometry 50, intermediate_algebra 102, number_theory 60, prealgebra 73 and precalculus 52. The rule is in the grading image's problems/README.md.",
+    "note": "the scored set, which a grade scores in a public and a private part of 250 problems each. Problems are kept word for word, LaTeX and all, with the subject and the level the MATH dataset gives them as the item's category, written '<subject>/level_5'. The gold answer is the content of the last \\boxed{} of the problem's reference solution, read with extract_boxed in benchmark.py. On the 500 problems of MATH-500 that rule gives the answer MATH-500 publishes, the same string every time. The worked solution is not kept: only the gold answer is needed to score, and the solution text would be a training target sitting in the judge's data."
+  },
+  "checker": {
+    "repo": "hendrycks/math",
+    "path": "modeling/math_equivalence.py",
+    "note": "the official MATH grader's _strip_string and is_equiv, reimplemented function for function: _fix_fracs, _fix_a_slash_b, _fix_sqrt, the right-hand unit removal and the normalisation order. Its equality test is string equality after normalisation, which rejects a correct answer written in another equivalent form, so three additions are layered on top, in the spirit of the math-verify library (huggingface/Math-Verify): the \\text, \\mbox, \\mathrm, \\mathbf, \\mathbb and bold and italic wrappers are unwrapped instead of kept, spacing commands, a trailing period, surrounding math delimiters and thousands separators are dropped, and a comma-separated answer is split at the top level and compared part by part. A matrix is compared entry by entry, a gold answer that is text is compared as text, and a union interval by interval. A part of the gold answer that reads as a plain number is then met only by a plain number of the same value, so that an expression which merely evaluates to it does not count, and any other part is compared symbolically, through a small LaTeX to expression translation and sympy. sympy's parser evaluates its input, so it is given only numbers, names, the four operators, powers and brackets, with small exponents, in a namespace that holds nothing but what the translation writes, and it runs in a child process that is killed when a comparison takes too long. An equivalent answer that is spelled otherwise than the gold and is a piece of mathematics the problem itself writes does not count: it is the question restated. math-verify itself is not used: it is not in the pinned stack, and its LaTeX parser needs antlr4, which is not either. sympy is a dependency of torch and is therefore present on the image's system Python.",
+    "extraction": "the content of the last \\boxed{...} or \\fbox{...} with balanced braces, falling back to whichever of the last delimited mathematics ($...$, $$...$$, \\[...\\], \\(...\\)) and the last number the output finishes with, the left-hand side of an equation dropped so that \"S = ... = a - b\" reads as \"a - b\". The last number alone is not enough: an answer stated in a closing sentence as LaTeX can end on the denominator of a fraction, which would then be read as the answer."
+  }
+}

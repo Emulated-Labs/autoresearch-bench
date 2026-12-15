@@ -1,0 +1,12 @@
+{
+  "name": "@tracelit/example-node",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "@tracelit/sdk-node": "workspace:*",
+    "@tracelit/adapter-http": "workspace:^"
+  }
+}

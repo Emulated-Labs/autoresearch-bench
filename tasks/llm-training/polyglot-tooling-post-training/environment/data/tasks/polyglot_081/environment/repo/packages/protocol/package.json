@@ -1,0 +1,30 @@
+{
+  "name": "@tracelit/protocol",
+  "version": "1.4.0",
+  "license": "Apache-2.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "publishConfig": {
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "./gen": "./dist/gen/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "schema"
+  ],
+  "scripts": {
+    "generate": "tracelit-codegen schema src/gen",
+    "build": "tsc -p .",
+    "test": "node --test dist"
+  },
+  "dependencies": {
+    "zod": "3.23.8"
+  }
+}

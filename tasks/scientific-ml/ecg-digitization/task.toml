@@ -1,0 +1,58 @@
+schema_version = "1.4"
+
+# What `submit` sends: the results folder, where the agent writes predictions.csv. The rest of /app
+# (the agent's code, models and caches) stays on its machine.
+artifacts = [{ source = "/app/results/" }]
+
+[task]
+name = "ecg-digitization"
+description = "Reconstruct all twelve millivolt traces from one image of a printed ECG, photographed, scanned or rendered, scored by aligned signal-to-noise ratio on test records with a public and a private part."
+keywords = ["time-series", "image-digitization"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "10 log10 of the mean over the records of each record's signal-to-noise ratio after alignment, in dB, on the public and the private test records"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages and the dataset, the running container follows [agent]
+build_timeout_sec = 5400 # the dataset is 12.8 GB
+cpus = 8
+memory_mb = 131072       # a run with 64 GB ran out of memory
+storage_mb = 65536
+gpus = 1
+gpu_types = ["L40S"]
+
+[verifier]
+timeout_sec = 3600
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 16384
+storage_mb = 16384
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/, three at a
+# time for each run. The test records' true signals stay in that image and never reach the agent's
+# container. The agent sees its public score and report.txt. The result of the run is the private
+# score of the submission the agent chooses with `choose`, or of the one with the best public score
+# if it never chooses.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"

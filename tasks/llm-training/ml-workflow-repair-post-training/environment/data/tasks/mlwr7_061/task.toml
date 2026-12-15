@@ -1,0 +1,36 @@
+name = "keras-restart-trace"
+submit_paths = ["/app/out/resume.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/resume.json"]
+
+[metadata]
+benchmark = "operational-tracework"
+family = "training-forensics"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Keras 3.8.0 https://github.com/keras-team/keras/tree/v3.8.0 (Apache-2.0); PyTorch 2.5.1 https://github.com/pytorch/pytorch/tree/v2.5.1 (BSD-3-Clause); Fashion-MNIST https://github.com/zalandoresearch/fashion-mnist (MIT)"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 2048
+gpus = 0
+allow_internet = false
+
+[solution]
+timeout_sec = 120
+

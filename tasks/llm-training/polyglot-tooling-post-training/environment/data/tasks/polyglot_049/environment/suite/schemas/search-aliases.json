@@ -1,0 +1,39 @@
+{
+  "target": "search",
+  "operations": [
+    {
+      "id": "FindByID",
+      "verb": "get",
+      "resource": "document",
+      "alias": "custom_search"
+    },
+    {
+      "id": "SearchHTTPLogs",
+      "verb": "post",
+      "resource": "http-log"
+    },
+    {
+      "id": "DeleteIndex",
+      "verb": "delete",
+      "resource": "index"
+    },
+    {
+      "id": "GetURLByID",
+      "verb": "get",
+      "resource": "url",
+      "alias": "lookup_url"
+    }
+  ],
+  "fields": [
+    {
+      "name": "query_text",
+      "wire": "queryText",
+      "optional": false
+    },
+    {
+      "name": "max_hits",
+      "wire": "maxHits",
+      "optional": true
+    }
+  ]
+}

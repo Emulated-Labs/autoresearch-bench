@@ -1,0 +1,63 @@
+schema_version = "1.4"
+
+# What `submit` sends: the design folder. A grade reads its layout.csv and nothing else.
+artifacts = [{ source = "/app/design/", exclude = [".git", "__pycache__"] }]
+
+[task]
+name = "triplexer-inverse-design"
+description = "Design the silicon layout of a 1310 / 1490 / 1550 nm triplexer on 220 nm silicon-on-insulator, scored by its worst-case transmission minus crosstalk minus reflection over the three bands, simulated on a 5 nm grid under fabrication variations of edge position and film thickness."
+keywords = ["optimize", "photonics", "inverse-design", "silicon-photonics", "fdfd", "cpu"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "optimization"
+budget_hours = 12
+metric = "the smallest merit T - X - R over a set of simulated cases, higher is better and 1 at most: 45 fixed public cases (nine wavelengths, as drawn and at the four corners of the tolerance of edge bias and film thickness), and 36 private cases drawn once and kept hidden (four draws of edge bias and film thickness near the corners of the tolerance, nine wavelengths in the bands each)"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 1800
+cpus = 8
+memory_mb = 32768
+storage_mb = 16384
+gpus = 0
+
+[verifier]
+# A grade simulates 81 cases on the 5 nm grid, which takes 4 to 8 minutes (README.md). Nothing the
+# agent sent is run, so the time does not depend on the design.
+timeout_sec = 2400
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 1800
+cpus = 8
+memory_mb = 16384
+storage_mb = 16384
+gpus = 0
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ with 8 CPUs
+# and no GPU, three at a time for each run. A grade is not timed (its score is a simulated physical
+# quantity and no limit depends on time), so no CPU kind is pinned. The public score is the 45
+# fixed public cases, and the private score the 36 fixed private cases of tests/private_cases.json. The agent sees
+# the public score and report.txt. The result of the run is the private score of the submission the
+# agent chooses with `choose`, or of the one with the best public score if it never chooses. The
+# private cases are one fixed draw (tests/private_cases.json), so a
+# grade is deterministic and nothing is graded again after the run.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+agent_submits = true
+higher_is_better = true
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"

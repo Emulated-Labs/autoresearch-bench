@@ -1,0 +1,7 @@
+[
+  {"package":"@vonage/auth", "bump":"major"},
+  {"package":"@vonage/server-client", "bump":"minor"},
+  {"package":"@vonage/audit", "bump":"minor"},
+  {"package":"@vonage/sms", "bump":"minor"},
+  {"package":"@vonage/video", "bump":"minor"}
+]

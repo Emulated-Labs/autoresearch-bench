@@ -1,0 +1,11 @@
+{
+  "name": "status",
+  "owner": "relay",
+  "summary": "Status a channel record",
+  "requires": [
+    "export",
+    "describe",
+    "close"
+  ],
+  "enabled": true
+}

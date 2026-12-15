@@ -1,0 +1,233 @@
+{
+  "contract_version": 2,
+  "episodes": [
+    {
+      "id": "episode_000",
+      "image": "images/episode_000.tif",
+      "mask": "masks/episode_000.tif",
+      "width": 768,
+      "height": 768,
+      "stratum": "square_sparse",
+      "style": "dense",
+      "requested_cells": 19,
+      "seed": 312809057,
+      "params": {
+        "noise_scale": 1.8951338402879594,
+        "length_scale": 0.6700636860555145,
+        "width_scale": 0.9581041476490286,
+        "mat_cell_fraction": 0.3807759195667309,
+        "sprout_frac": 0.19511789099861376,
+        "waviness": 3.7892992343331753
+      }
+    },
+    {
+      "id": "episode_001",
+      "image": "images/episode_001.tif",
+      "mask": "masks/episode_001.tif",
+      "width": 1024,
+      "height": 512,
+      "stratum": "wide_sparse",
+      "style": "dense",
+      "requested_cells": 20,
+      "seed": 1752097302,
+      "params": {
+        "noise_scale": 2.180963119869713,
+        "length_scale": 1.2278023064080896,
+        "width_scale": 1.1696167805685858,
+        "mat_cell_fraction": 0.6128461477775146,
+        "sprout_frac": 0.13968596479112635,
+        "waviness": 3.0780135970607567
+      }
+    },
+    {
+      "id": "episode_002",
+      "image": "images/episode_002.tif",
+      "mask": "masks/episode_002.tif",
+      "width": 256,
+      "height": 1024,
+      "stratum": "tall_sparse",
+      "style": "dense",
+      "requested_cells": 15,
+      "seed": 131339674,
+      "params": {
+        "noise_scale": 2.3463216221412737,
+        "length_scale": 0.9841631669330323,
+        "width_scale": 1.2830407371018477,
+        "mat_cell_fraction": 0.42913221079696506,
+        "sprout_frac": 0.13730689433298113,
+        "waviness": 2.2888376853112007
+      }
+    },
+    {
+      "id": "episode_003",
+      "image": "images/episode_003.tif",
+      "mask": "masks/episode_003.tif",
+      "width": 768,
+      "height": 768,
+      "stratum": "square_dense",
+      "style": "dense",
+      "requested_cells": 50,
+      "seed": 343352628,
+      "params": {
+        "noise_scale": 1.8234435821073895,
+        "length_scale": 0.630306352865955,
+        "width_scale": 0.7562607161944235,
+        "mat_cell_fraction": 0.3728144996268354,
+        "sprout_frac": 0.07599414766912865,
+        "waviness": 4.543229473340659
+      }
+    },
+    {
+      "id": "episode_004",
+      "image": "images/episode_004.tif",
+      "mask": "masks/episode_004.tif",
+      "width": 1024,
+      "height": 384,
+      "stratum": "wide_dense",
+      "style": "dense",
+      "requested_cells": 40,
+      "seed": 102348537,
+      "params": {
+        "noise_scale": 2.4795794750307794,
+        "length_scale": 0.8009963960907531,
+        "width_scale": 0.9689269620234824,
+        "mat_cell_fraction": 0.6437533317320734,
+        "sprout_frac": 0.09558981561571535,
+        "waviness": 3.7963994226393543
+      }
+    },
+    {
+      "id": "episode_005",
+      "image": "images/episode_005.tif",
+      "mask": "masks/episode_005.tif",
+      "width": 256,
+      "height": 512,
+      "stratum": "tall_dense",
+      "style": "dense",
+      "requested_cells": 18,
+      "seed": 1097150786,
+      "params": {
+        "noise_scale": 2.4512331072944824,
+        "length_scale": 0.7972894422257547,
+        "width_scale": 0.879784446303921,
+        "mat_cell_fraction": 0.30640695857572764,
+        "sprout_frac": 0.07406301427196375,
+        "waviness": 2.6856023074553423
+      }
+    },
+    {
+      "id": "episode_006",
+      "image": "images/episode_006.tif",
+      "mask": "masks/episode_006.tif",
+      "width": 512,
+      "height": 512,
+      "stratum": "square_sparse",
+      "style": "overlap",
+      "requested_cells": 6,
+      "seed": 1829690286,
+      "params": {
+        "noise_scale": 2.306137543889781,
+        "length_scale": 1.2632751248462504,
+        "width_scale": 1.1217191307755845,
+        "cross_prob": 0.4281833621309388,
+        "max_overlap": 0.4502532749452913,
+        "bundle_prob": 0.412746476658244
+      }
+    },
+    {
+      "id": "episode_007",
+      "image": "images/episode_007.tif",
+      "mask": "masks/episode_007.tif",
+      "width": 768,
+      "height": 512,
+      "stratum": "wide_sparse",
+      "style": "overlap",
+      "requested_cells": 18,
+      "seed": 714364151,
+      "params": {
+        "noise_scale": 2.148113203007934,
+        "length_scale": 0.9521899563602861,
+        "width_scale": 1.2813683511923872,
+        "cross_prob": 0.5055294341199104,
+        "max_overlap": 0.3047099939503613,
+        "bundle_prob": 0.5317726029515529
+      }
+    },
+    {
+      "id": "episode_008",
+      "image": "images/episode_008.tif",
+      "mask": "masks/episode_008.tif",
+      "width": 384,
+      "height": 768,
+      "stratum": "tall_sparse",
+      "style": "overlap",
+      "requested_cells": 14,
+      "seed": 2065260322,
+      "params": {
+        "noise_scale": 1.8693461700871776,
+        "length_scale": 1.141316078446426,
+        "width_scale": 1.2919303464771086,
+        "cross_prob": 0.7523195536341456,
+        "max_overlap": 0.32704528332239624,
+        "bundle_prob": 0.3375363947776893
+      }
+    },
+    {
+      "id": "episode_009",
+      "image": "images/episode_009.tif",
+      "mask": "masks/episode_009.tif",
+      "width": 768,
+      "height": 768,
+      "stratum": "square_dense",
+      "style": "overlap",
+      "requested_cells": 49,
+      "seed": 508803366,
+      "params": {
+        "noise_scale": 2.271378366275957,
+        "length_scale": 0.8437815505079294,
+        "width_scale": 0.8883092292178962,
+        "cross_prob": 0.4498522696461625,
+        "max_overlap": 0.3148891680690086,
+        "bundle_prob": 0.41501336456161503
+      }
+    },
+    {
+      "id": "episode_010",
+      "image": "images/episode_010.tif",
+      "mask": "masks/episode_010.tif",
+      "width": 768,
+      "height": 384,
+      "stratum": "wide_dense",
+      "style": "overlap",
+      "requested_cells": 35,
+      "seed": 40996747,
+      "params": {
+        "noise_scale": 2.2726705578542585,
+        "length_scale": 1.3838691298116208,
+        "width_scale": 1.3951851955674444,
+        "cross_prob": 0.835047394731678,
+        "max_overlap": 0.3631864979242121,
+        "bundle_prob": 0.26778433300574406
+      }
+    },
+    {
+      "id": "episode_011",
+      "image": "images/episode_011.tif",
+      "mask": "masks/episode_011.tif",
+      "width": 256,
+      "height": 512,
+      "stratum": "tall_dense",
+      "style": "overlap",
+      "requested_cells": 15,
+      "seed": 667734473,
+      "params": {
+        "noise_scale": 2.1429609874635975,
+        "length_scale": 1.3908298395926848,
+        "width_scale": 1.3576928422277352,
+        "cross_prob": 0.8221681965213162,
+        "max_overlap": 0.25435581998196355,
+        "bundle_prob": 0.4758685154754346
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# primary traversal
+@ parts/alpha.txt
+@ parts/beta.txt

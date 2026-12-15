@@ -1,0 +1,1 @@
+{"name":"trace-rill","version":"0.8.4","main":"dist/index.js","types":"dist/index.d.ts","files":["dist/index.js","dist/index.d.ts","dist/schema.json","dist/trace_rill.node"],"scripts":{"release":"node scripts/schema.js && rustc --crate-type cdylib native/src/lib.rs -o dist/trace_rill.node && node scripts/types.js && node scripts/wrapper.js"}}

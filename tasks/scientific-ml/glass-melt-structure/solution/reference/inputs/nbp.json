@@ -1,0 +1,139 @@
+{
+ "material": "glasses of the (Nb2O5)x(NaPO3)1-x system; analysed compositions differ slightly from nominal and are given below",
+ "glasses": {
+  "x0.025": {
+   "nominal_x_Nb2O5": 0.025,
+   "analysed_mole_fractions": {
+    "Nb2O5": 0.027,
+    "Na2O": 0.538,
+    "P2O5": 0.435
+   },
+   "atomic_fractions": {
+    "Nb": 0.01114,
+    "Na": 0.22195,
+    "P": 0.17946,
+    "O": 0.58746
+   },
+   "mass_density_g_cm3": 2.575,
+   "mass_density_uncertainty_g_cm3": 0.002,
+   "number_density_per_A3": 0.07351
+  },
+  "x0.10": {
+   "nominal_x_Nb2O5": 0.1,
+   "analysed_mole_fractions": {
+    "Nb2O5": 0.11,
+    "Na2O": 0.473,
+    "P2O5": 0.417
+   },
+   "atomic_fractions": {
+    "Nb": 0.04307,
+    "Na": 0.1852,
+    "P": 0.16327,
+    "O": 0.60846
+   },
+   "mass_density_g_cm3": 2.766,
+   "mass_density_uncertainty_g_cm3": 0.002,
+   "number_density_per_A3": 0.07226
+  },
+  "x0.20": {
+   "nominal_x_Nb2O5": 0.2,
+   "analysed_mole_fractions": {
+    "Nb2O5": 0.224,
+    "Na2O": 0.406,
+    "P2O5": 0.37
+   },
+   "atomic_fractions": {
+    "Nb": 0.08333,
+    "Na": 0.15104,
+    "P": 0.13765,
+    "O": 0.62798
+   },
+   "mass_density_g_cm3": 3.038,
+   "mass_density_uncertainty_g_cm3": 0.002,
+   "number_density_per_A3": 0.07168
+  },
+  "x0.40": {
+   "nominal_x_Nb2O5": 0.4,
+   "analysed_mole_fractions": {
+    "Nb2O5": 0.416,
+    "Na2O": 0.303,
+    "P2O5": 0.281
+   },
+   "atomic_fractions": {
+    "Nb": 0.14375,
+    "Na": 0.1047,
+    "P": 0.0971,
+    "O": 0.65446
+   },
+   "mass_density_g_cm3": 3.551,
+   "mass_density_uncertainty_g_cm3": 0.003,
+   "number_density_per_A3": 0.07313
+  }
+ },
+ "preparation": "each batch melted for 30 min at 850-1150 C (higher for more Nb2O5) and quenched by pressing the melt between two steel plates; not annealed; all structure factors measured at room temperature",
+ "measured": {
+  "neutron": "total structure factor S_N(k) of each of the four glasses, measured for k = 0.40-23.21 1/A",
+  "xray": "total structure factor S_X(k) of each of the four glasses, measured for k = 0.60-23.97 1/A (high-energy X-rays). The data set's curve for x0.10 is a copy of the x0.025 one"
+ },
+ "neutron_coherent_scattering_lengths_fm": {
+  "Na": 3.63,
+  "P": 5.13,
+  "Nb": 7.054,
+  "O": 5.803
+ },
+ "xray_form_factor": {
+  "definition": "neutral-atom f(k) = sum_{i=1..4} a_i exp(-b_i (k/(4 pi))^2) + c, k in 1/A",
+  "coefficients_a1_b1_a2_b2_a3_b3_a4_b4_c": {
+   "O": [
+    3.0485,
+    13.2771,
+    2.2868,
+    5.7011,
+    1.5463,
+    0.3239,
+    0.867,
+    32.9089,
+    0.2508
+   ],
+   "Na": [
+    4.7626,
+    3.285,
+    3.1736,
+    8.8422,
+    1.2674,
+    0.3136,
+    1.1128,
+    129.424,
+    0.676
+   ],
+   "P": [
+    6.4345,
+    1.9067,
+    4.1791,
+    27.157,
+    1.78,
+    0.526,
+    1.4908,
+    68.1645,
+    1.1149
+   ],
+   "Nb": [
+    17.6142,
+    1.18865,
+    12.0144,
+    11.766,
+    4.04183,
+    0.204785,
+    3.53346,
+    69.7957,
+    3.75591
+   ]
+  }
+ },
+ "structure_factor_convention": "Faber-Ziman total structure factor S(k) = 1 + sum_{i,j} c_i c_j w_i w_j [S_ij(k) - 1] / (sum_i c_i w_i)^2, summed over all ordered pairs (i, j), with S_ij(k) = 1 + 4 pi rho_0 integral r^2 [g_ij(r) - 1] sin(k r)/(k r) dr, rho_0 the total number density and g_ij the partial pair distribution functions; w_i is the coherent scattering length b_i for neutrons and the form factor f_i(k) for X-rays. S(k) tends to 1 at high k.",
+ "output_grid_k_per_A": {
+  "start": 0.5,
+  "stop": 23.5,
+  "step": 0.01
+ }
+}

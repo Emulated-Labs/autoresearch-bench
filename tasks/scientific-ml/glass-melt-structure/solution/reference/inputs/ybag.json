@@ -1,0 +1,30 @@
+{
+ "material": "Yb3Al5O12 melt (ytterbium aluminium garnet composition)",
+ "atomic_fractions": {"Yb": 0.15, "Al": 0.25, "O": 0.60},
+ "temperature_K": 2250,
+ "temperature_uncertainty_K": 27,
+ "mass_density_g_cm3": 5.50,
+ "number_density_per_A3": 0.07830,
+ "samples": {
+  "n172": "neutron diffraction, Yb enriched in 172Yb",
+  "n174": "neutron diffraction, Yb enriched in 174Yb",
+  "nnat": "neutron diffraction, natural Yb",
+  "xray": "X-ray diffraction, natural Yb"
+ },
+ "measured_Q_ranges_per_A": {"xray": [0.555, 17.985], "neutron": [0.2, 22.0]},
+ "neutron_normalisation_note": "the absolute normalisation of each neutron S(Q) is uncertain by about 5 %",
+ "neutron_coherent_scattering_lengths_fm": {
+  "Al": 3.449, "O": 5.805,
+  "Yb_in_n172": 9.5, "Yb_in_n174": 19.2, "Yb_in_nnat": 12.41
+ },
+ "xray_form_factor": {
+  "definition": "neutral-atom f(Q) = sum_{i=1..4} a_i exp(-b_i (Q/(4 pi))^2) + c, Q in 1/A",
+  "coefficients_a1_b1_a2_b2_a3_b3_a4_b4_c": {
+   "O": [3.0485, 13.2771, 2.2868, 5.7011, 1.5463, 0.3239, 0.8670, 32.9089, 0.2508],
+   "Al": [6.4202, 3.0387, 1.9002, 0.7426, 1.5936, 31.5472, 1.9646, 85.0886, 1.1151],
+   "Yb": [28.6641, 1.9889, 15.4345, 0.257119, 15.3087, 10.6647, 2.98963, 100.417, 7.56672]
+  }
+ },
+ "structure_factor_convention": "Faber-Ziman total structure factor S(Q) = 1 + sum_{i,j} c_i c_j w_i w_j [S_ij(Q) - 1] / (sum_i c_i w_i)^2, summed over all ordered pairs (i, j), with S_ij(Q) = 1 + 4 pi rho_0 integral r^2 [g_ij(r) - 1] sin(Q r)/(Q r) dr, rho_0 the total number density and g_ij the partial pair distribution functions; w_i is the coherent scattering length b_i for neutrons and the form factor f_i(Q) for X-rays",
+ "output_grid_Q_per_A": {"start": 0.50, "stop": 20.00, "step": 0.01}
+}

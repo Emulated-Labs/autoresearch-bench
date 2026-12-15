@@ -1,0 +1,7 @@
+{
+  "name": "leave",
+  "owner": "stream",
+  "summary": "Leave a channel record",
+  "requires": [],
+  "enabled": true
+}

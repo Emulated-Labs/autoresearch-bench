@@ -1,0 +1,15 @@
+{
+  "name": "@relay/ui",
+  "version": "1.6.3",
+  "description": "Relay workflow ui",
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "x-owner": "experience",
+  "dependencies": {
+    "@relay/client": "workspace:*",
+    "@relay/shared": "workspace:^"
+  }
+}

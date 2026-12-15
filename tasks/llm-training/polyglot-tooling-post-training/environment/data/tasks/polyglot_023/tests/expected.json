@@ -1,0 +1,224 @@
+{
+  "packages": [
+    {
+      "name": "geo-bench",
+      "production": null,
+      "development": []
+    },
+    {
+      "name": "geo-cli",
+      "production": [],
+      "development": null
+    },
+    {
+      "name": "geo-codec",
+      "production": [
+        "compact"
+      ],
+      "development": [
+        "compact"
+      ]
+    },
+    {
+      "name": "geo-derive",
+      "production": [],
+      "development": null
+    },
+    {
+      "name": "geo-examples",
+      "production": null,
+      "development": []
+    },
+    {
+      "name": "geo-geometry",
+      "production": [
+        "serde"
+      ],
+      "development": [
+        "serde"
+      ]
+    },
+    {
+      "name": "geo-package",
+      "production": [],
+      "development": null
+    },
+    {
+      "name": "geo-plugin",
+      "production": [],
+      "development": null
+    },
+    {
+      "name": "geo-render",
+      "production": null,
+      "development": [
+        "headless",
+        "visual"
+      ]
+    },
+    {
+      "name": "geo-sdk",
+      "production": [
+        "codecs",
+        "plugins"
+      ],
+      "development": [
+        "codecs",
+        "headless",
+        "visual"
+      ]
+    },
+    {
+      "name": "geo-service",
+      "production": [],
+      "development": null
+    },
+    {
+      "name": "geo-window",
+      "production": null,
+      "development": []
+    }
+  ],
+  "ownership": [
+    {
+      "name": "geo-bench",
+      "scope": "development"
+    },
+    {
+      "name": "geo-cli",
+      "scope": "production"
+    },
+    {
+      "name": "geo-codec",
+      "scope": "shared"
+    },
+    {
+      "name": "geo-derive",
+      "scope": "production"
+    },
+    {
+      "name": "geo-examples",
+      "scope": "development"
+    },
+    {
+      "name": "geo-geometry",
+      "scope": "shared"
+    },
+    {
+      "name": "geo-package",
+      "scope": "production"
+    },
+    {
+      "name": "geo-plugin",
+      "scope": "production"
+    },
+    {
+      "name": "geo-render",
+      "scope": "development"
+    },
+    {
+      "name": "geo-sdk",
+      "scope": "shared"
+    },
+    {
+      "name": "geo-service",
+      "scope": "production"
+    },
+    {
+      "name": "geo-window",
+      "scope": "development"
+    }
+  ],
+  "public_edges": [
+    [
+      "geo-bench",
+      "geo-codec"
+    ],
+    [
+      "geo-bench",
+      "geo-sdk"
+    ],
+    [
+      "geo-cli",
+      "geo-codec"
+    ],
+    [
+      "geo-cli",
+      "geo-sdk"
+    ],
+    [
+      "geo-codec",
+      "geo-geometry"
+    ],
+    [
+      "geo-examples",
+      "geo-render"
+    ],
+    [
+      "geo-examples",
+      "geo-sdk"
+    ],
+    [
+      "geo-package",
+      "geo-sdk"
+    ],
+    [
+      "geo-package",
+      "geo-service"
+    ],
+    [
+      "geo-plugin",
+      "geo-derive"
+    ],
+    [
+      "geo-plugin",
+      "geo-geometry"
+    ],
+    [
+      "geo-render",
+      "geo-geometry"
+    ],
+    [
+      "geo-render",
+      "geo-window"
+    ],
+    [
+      "geo-sdk",
+      "geo-codec"
+    ],
+    [
+      "geo-sdk",
+      "geo-geometry"
+    ],
+    [
+      "geo-sdk",
+      "geo-plugin"
+    ],
+    [
+      "geo-sdk",
+      "geo-render"
+    ],
+    [
+      "geo-service",
+      "geo-plugin"
+    ],
+    [
+      "geo-service",
+      "geo-sdk"
+    ]
+  ],
+  "build_order": [
+    "geo-derive",
+    "geo-geometry",
+    "geo-codec",
+    "geo-plugin",
+    "geo-window",
+    "geo-render",
+    "geo-sdk",
+    "geo-bench",
+    "geo-cli",
+    "geo-examples",
+    "geo-service",
+    "geo-package"
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "build_layers": [
+    [
+      "tools/codegen"
+    ],
+    [
+      "packages/protocol"
+    ],
+    [
+      "packages/client",
+      "packages/core"
+    ],
+    [
+      "packages/sdk-browser",
+      "packages/sdk-node"
+    ],
+    [
+      "packages/adapter-react",
+      "packages/cli"
+    ],
+    [
+      "examples/web-demo",
+      "tools/release"
+    ],
+    [
+      "packages/adapter-http"
+    ],
+    [
+      "examples/node-demo"
+    ]
+  ],
+  "consumers": {
+    "api-service": {
+      "ok": false,
+      "problems": [
+        "peer-mismatch:@tracelit/adapter-http@0.6.2:@tracelit/sdk-node@1.3.4"
+      ]
+    },
+    "cli-tools": {
+      "ok": true,
+      "problems": []
+    },
+    "legacy-spa": {
+      "ok": true,
+      "problems": []
+    },
+    "web-app": {
+      "ok": false,
+      "problems": [
+        "peer-mismatch:@tracelit/adapter-react@2.1.0:react-dom@18.1.0",
+        "peer-mismatch:@tracelit/adapter-react@2.1.0:react@18.1.0"
+      ]
+    },
+    "worker": {
+      "ok": false,
+      "problems": [
+        "peer-missing:@tracelit/adapter-http@0.6.2:@tracelit/sdk-node"
+      ]
+    }
+  },
+  "importers": {
+    ".": {
+      "devDependencies": {
+        "react": {
+          "specifier": "catalog:",
+          "version": "18.3.1"
+        },
+        "semver": {
+          "specifier": "7.6.3",
+          "version": "7.6.3"
+        },
+        "typescript": {
+          "specifier": "catalog:",
+          "version": "5.4.5"
+        }
+      }
+    },
+    "examples/node-demo": {
+      "dependencies": {
+        "@tracelit/adapter-http": {
+          "specifier": "workspace:^",
+          "version": "link:../../packages/adapter-http"
+        },
+        "@tracelit/sdk-node": {
+          "specifier": "workspace:*",
+          "version": "link:../../packages/sdk-node"
+        }
+      }
+    },
+    "examples/web-demo": {
+      "dependencies": {
+        "@tracelit/adapter-react": {
+          "specifier": "workspace:^",
+          "version": "link:../../packages/adapter-react"
+        },
+        "react": {
+          "specifier": "catalog:",
+          "version": "18.3.1"
+        },
+        "react-dom": {
+          "specifier": "catalog:",
+          "version": "18.3.1(react@18.3.1)"
+        }
+      },
+      "devDependencies": {
+        "esbuild": {
+          "specifier": "catalog:",
+          "version": "0.21.5"
+        }
+      }
+    },
+    "packages/adapter-http": {
+      "dependencies": {
+        "ajv": {
+          "specifier": "catalog:legacy",
+          "version": "8.12.0"
+        },
+        "ajv-formats": {
+          "specifier": "catalog:",
+          "version": "2.1.1(patch_hash=d3b0f7ccba03cf838754f060e5891a098780f8a645b3c0afc107a8fa86f5f061)(ajv@8.12.0)"
+        }
+      },
+      "devDependencies": {
+        "@tracelit/sdk-node": {
+          "specifier": "workspace:^1.4.0",
+          "version": "link:../sdk-node"
+        }
+      }
+    },
+    "packages/adapter-react": {
+      "dependencies": {
+        "@tracelit/sdk-browser": {
+          "specifier": "workspace:~",
+          "version": "link:../sdk-browser"
+        },
+        "react": {
+          "specifier": "^18.2.0",
+          "version": "18.3.1"
+        },
+        "react-dom": {
+          "specifier": "^18.2.0",
+          "version": "18.3.1(react@18.3.1)"
+        }
+      }
+    },
+    "packages/cli": {
+      "dependencies": {
+        "@tracelit/core": {
+          "specifier": "workspace:^1.0.0",
+          "version": "link:../core"
+        },
+        "@tracelit/sdk-node": {
+          "specifier": "workspace:^",
+          "version": "link:../sdk-node"
+        },
+        "esbuild": {
+          "specifier": "catalog:",
+          "version": "0.21.5"
+        }
+      }
+    },
+    "packages/client": {
+      "dependencies": {
+        "@tracelit/protocol": {
+          "specifier": "workspace:1.4.0",
+          "version": "link:../protocol"
+        }
+      }
+    },
+    "packages/core": {
+      "dependencies": {
+        "@tracelit/protocol": {
+          "specifier": "workspace:^1.2.0",
+          "version": "link:../protocol"
+        },
+        "ajv": {
+          "specifier": "catalog:",
+          "version": "8.17.1"
+        },
+        "ajv-formats": {
+          "specifier": "catalog:",
+          "version": "2.1.1(patch_hash=d3b0f7ccba03cf838754f060e5891a098780f8a645b3c0afc107a8fa86f5f061)(ajv@8.17.1)"
+        }
+      }
+    },
+    "packages/protocol": {
+      "dependencies": {
+        "zod": {
+          "specifier": "catalog:",
+          "version": "3.23.8"
+        }
+      }
+    },
+    "packages/sdk-browser": {
+      "dependencies": {
+        "@tracelit/core": {
+          "specifier": "workspace:^",
+          "version": "link:../core"
+        },
+        "react": {
+          "specifier": ">=17.0.0 <20",
+          "version": "19.3.1"
+        }
+      },
+      "devDependencies": {
+        "typescript": {
+          "specifier": "catalog:",
+          "version": "5.4.5"
+        }
+      }
+    },
+    "packages/sdk-node": {
+      "dependencies": {
+        "@tracelit/core": {
+          "specifier": "workspace:*",
+          "version": "link:../core"
+        }
+      },
+      "optionalDependencies": {
+        "chokidar": {
+          "specifier": "catalog:",
+          "version": "3.6.0"
+        }
+      }
+    },
+    "tools/codegen": {
+      "dependencies": {
+        "zod": {
+          "specifier": "^3.23.8",
+          "version": "3.25.76"
+        }
+      }
+    },
+    "tools/release": {
+      "dependencies": {
+        "semver": {
+          "specifier": "7.6.3",
+          "version": "7.6.3"
+        }
+      },
+      "devDependencies": {
+        "@tracelit/cli": {
+          "specifier": "workspace:*",
+          "version": "link:../../packages/cli"
+        },
+        "typescript": {
+          "specifier": "catalog:",
+          "version": "5.4.5"
+        }
+      }
+    }
+  },
+  "optional_by_platform": {
+    "examples/web-demo": {
+      "darwin-arm64": [
+        "@esbuild/darwin-arm64@0.21.5"
+      ],
+      "linux-x64": [
+        "@esbuild/linux-x64@0.21.5"
+      ],
+      "win32-x64": [
+        "@esbuild/win32-x64@0.21.5"
+      ]
+    },
+    "packages/cli": {
+      "darwin-arm64": [
+        "@esbuild/darwin-arm64@0.21.5"
+      ],
+      "linux-x64": [
+        "@esbuild/linux-x64@0.21.5"
+      ],
+      "win32-x64": [
+        "@esbuild/win32-x64@0.21.5"
+      ]
+    },
+    "packages/sdk-node": {
+      "darwin-arm64": [
+        "fsevents@2.3.3"
+      ],
+      "linux-x64": [],
+      "win32-x64": []
+    }
+  },
+  "peer_contexts": {
+    "ajv-formats@2.1.1": [
+      "ajv-formats@2.1.1(patch_hash=d3b0f7ccba03cf838754f060e5891a098780f8a645b3c0afc107a8fa86f5f061)(ajv@8.12.0)",
+      "ajv-formats@2.1.1(patch_hash=d3b0f7ccba03cf838754f060e5891a098780f8a645b3c0afc107a8fa86f5f061)(ajv@8.17.1)"
+    ],
+    "react-dom@18.3.1": [
+      "react-dom@18.3.1(react@18.3.1)"
+    ]
+  },
+  "tarballs": {
+    "@tracelit/adapter-http": {
+      "dependencies": {
+        "ajv": "8.12.0",
+        "ajv-formats": "2.1.1"
+      },
+      "devDependencies": {
+        "@tracelit/sdk-node": "^1.4.0"
+      },
+      "main": "dist/index.js",
+      "peerDependencies": {
+        "@tracelit/sdk-node": "^1.4.0"
+      },
+      "types": "dist/index.d.ts",
+      "version": "0.6.2"
+    },
+    "@tracelit/adapter-react": {
+      "dependencies": {
+        "@tracelit/sdk-browser": "~1.4.0"
+      },
+      "main": "dist/index.js",
+      "peerDependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+      },
+      "types": "dist/index.d.ts",
+      "version": "2.1.0"
+    },
+    "@tracelit/cli": {
+      "bin": {
+        "tracelit": "dist/cli.js"
+      },
+      "dependencies": {
+        "@tracelit/core": "^1.0.0",
+        "@tracelit/sdk-node": "^1.4.0",
+        "esbuild": "0.21.5"
+      },
+      "version": "1.4.0"
+    },
+    "@tracelit/client": {
+      "dependencies": {
+        "@tracelit/protocol": "1.4.0"
+      },
+      "main": "dist/index.js",
+      "types": "dist/index.d.ts",
+      "version": "1.4.0"
+    },
+    "@tracelit/core": {
+      "dependencies": {
+        "@tracelit/protocol": "^1.2.0",
+        "ajv": "8.17.1",
+        "ajv-formats": "2.1.1"
+      },
+      "main": "dist/index.js",
+      "types": "dist/index.d.ts",
+      "version": "1.4.0"
+    },
+    "@tracelit/protocol": {
+      "dependencies": {
+        "zod": "3.23.8"
+      },
+      "exports": {
+        ".": {
+          "default": "./dist/index.js",
+          "types": "./dist/index.d.ts"
+        },
+        "./gen": "./dist/gen/index.js"
+      },
+      "main": "dist/index.js",
+      "types": "dist/index.d.ts",
+      "version": "1.4.0"
+    },
+    "@tracelit/sdk-browser": {
+      "dependencies": {
+        "@tracelit/core": "^1.4.0"
+      },
+      "devDependencies": {
+        "typescript": "5.4.5"
+      },
+      "main": "dist/index.js",
+      "module": "dist/index.mjs",
+      "peerDependencies": {
+        "react": ">=17.0.0 <20"
+      },
+      "peerDependenciesMeta": {
+        "react": {
+          "optional": true
+        }
+      },
+      "types": "dist/index.d.ts",
+      "version": "1.4.0"
+    },
+    "@tracelit/sdk-node": {
+      "dependencies": {
+        "@tracelit/core": "1.4.0"
+      },
+      "main": "dist/index.js",
+      "optionalDependencies": {
+        "chokidar": "3.6.0"
+      },
+      "types": "dist/index.d.ts",
+      "version": "1.4.0"
+    }
+  }
+}

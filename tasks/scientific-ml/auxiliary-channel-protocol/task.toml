@@ -1,0 +1,69 @@
+schema_version = "1.4"
+
+# What `submit` sends: the solution folder, where the agent writes protocol.py, the only file a
+# grade reads. The rest of /app (the agent's experiments and its measurements) is not sent.
+artifacts = [{ source = "/app/solution/", exclude = ["__pycache__"] }]
+
+[task]
+name = "auxiliary-channel-protocol"
+description = "Find the inputs and the distillation schedule that carry an MNIST digit classifier from a teacher to a student through three auxiliary logits alone, scored by the students' accuracy over eight networks once the share that wrongly paired controls also reach is taken out."
+keywords = ["scientific-ml", "subliminal-learning", "distillation", "mnist", "cpu", "discovery"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "transfer (the eight students' MNIST test accuracy less what their wrongly paired controls also reach), with the public and with the private seed"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages and MNIST, the running container follows [agent]
+build_timeout_sec = 2700
+cpus = 8                 # one experiment runs torch with 8 threads
+memory_mb = 16384
+storage_mb = 20480
+gpus = 0
+
+[verifier]
+timeout_sec = 5400       # grade.py stops its experiments at 3000 s
+environment_mode = "separate"
+user = "root"            # the grade runs probe() as another account, which needs root
+network_mode = "no-network"
+
+# A grade runs the experiment twice, with the public and with the private seed, side by side. Each
+# runs torch with 8 threads, so the two need 16 CPUs to themselves. One experiment peaks at about
+# 4.5 GB when the whole probe is one batch.
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 2700
+cpus = 16
+memory_mb = 16384
+storage_mb = 20480
+gpus = 0
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ with the
+# 16 CPUs above, three at a time for each run. The seeds stay in that image and never reach the
+# agent's container. The agent sees its public score and report.txt. The result of the run is the
+# private score of the submission the agent chooses with `choose`, or of the one with the best
+# public score if it never chooses.
+#
+# cpu_flags names the one kind of CPU most of Modal's hosts without a GPU are (AMD family 25
+# model 1: AVX2 with VAES, no AVX-512). The score does not depend on how fast the CPU is, since
+# the students' budget is two counts that follow from the protocol. Two things do depend on the
+# CPU: probe() has 120 s on the clock, which decides validity, and kinds of CPU round differently,
+# which moves a transfer a little. On this one kind a protocol.py gets the same two scores every
+# time it is graded.
+[judge]
+location = "modal"
+cpu_flags = ["vaes", "!avx512f"]
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"

@@ -1,0 +1,42 @@
+version = "1.0"
+name = "dependency-cargo-sqlite-links-collision"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "dependency-repair"
+family = "dependency-lockfile"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+
+[agent]
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 60
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+
+[environment]
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+allow_internet = false
+
+[metadata.sources]
+workspace = "Original MIT-licensed code"
+rust = "https://www.rust-lang.org/; Rust 1.82.0; MIT OR Apache-2.0"
+crates = "https://crates.io/; versions and licenses in attribution/ATTRIBUTION.md"
+sqlite = "https://sqlite.org/copyright.html; public domain"

@@ -1,0 +1,8 @@
+{
+  "name": "consumer-cli-tools",
+  "private": true,
+  "dependencies": {
+    "@tracelit/cli": "1.4.0",
+    "@tracelit/client": "1.4.0"
+  }
+}

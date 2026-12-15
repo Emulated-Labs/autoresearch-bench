@@ -1,0 +1,11 @@
+{
+  "name": "@stream/migration",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "@bufbuild/protobuf": "catalog:next",
+    "@stream/next-generated": "workspace:*",
+    "yaml": "catalog:common"
+  }
+}

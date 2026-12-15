@@ -1,0 +1,36 @@
+version = "1.0"
+name = "oci-run-provenance"
+submit_paths = ["/app/out/runs_resolved.csv"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/runs_resolved.csv"]
+[metadata]
+benchmark = "artifact-trails"
+family = "image-provenance"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/opencontainers/image-spec/tree/v1.1.0 ; https://github.com/containers/skopeo/tree/v1.9.3 ; https://www.debian.org/"
+source_license = "Apache-2.0; Apache-2.0; Debian package licenses"
+data_license = "MIT"
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+[solution]
+timeout_sec = 60
+[verifier.environment]
+cpus = 1
+memory_mb = 512
+storage_mb = 1024

@@ -1,0 +1,8 @@
+# Adapter platform input
+module: c-adapters
+kind: adapters
+revision: 20
+fields:
+  - id: string
+  - capability: string
+  - enabled: bool

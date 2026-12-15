@@ -1,0 +1,11 @@
+[package]
+name = "geo-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+geo-sdk = { version = "0.1.0", path = "../geo-sdk", default-features = true, features = ["headless", "codecs"] }
+geo-codec = { version = "0.1.0", path = "../geo-codec", default-features = true, features = ["compact"] }
+
+[features]

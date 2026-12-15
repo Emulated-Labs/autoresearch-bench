@@ -1,0 +1,15 @@
+go 1.24
+
+use (
+	./api
+	./policy-sdk
+	./control
+	./agent
+	./cli
+	./provider-cloud
+	./provider-local
+	./generator
+	./examples
+)
+
+replace github.com/aurora-mesh/policy-sdk => ./policy-sdk

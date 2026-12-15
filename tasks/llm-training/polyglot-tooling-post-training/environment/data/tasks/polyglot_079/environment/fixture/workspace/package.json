@@ -1,0 +1,6 @@
+{
+  "name": "ledger-lens-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.4.0"
+}

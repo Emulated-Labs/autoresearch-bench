@@ -1,0 +1,7 @@
+# Replay policy
+
+The app's event names are `classify`, `summarize`, and `embed`. Read the concurrency limits, shared concurrency ID, batching settings, and queue maximum from app.py. The default limit applies to events without an explicit limit. All limits count running calls, not jobs; a batch is one call.
+
+Each row of arrivals.csv gives a unique integer job ID, integer arrival time in milliseconds, event name, and integer compute duration in milliseconds. For embed, ignore the row's duration and use batch_cost.csv: its `size` and `compute_ms` columns give the duration of a batch of that size. Each job in a batch starts and ends together.
+
+At each timestamp, first release all calls ending then. Next process all arrivals at that timestamp by increasing job ID. Reject an arrival if the number of waiting jobs is already at the queue maximum; otherwise append it to the waiting queue. Finally dispatch repeatedly until no waiting job can start. For each dispatch, choose the earliest waiting job whose concurrency group has a free slot. For a non-batch event, dispatch that job alone. For a batch event, take that job and up to max_batch_size minus one further waiting jobs of the same event, in waiting order, even if other events lie between them. Remove dispatched jobs from the waiting queue and occupy one group slot until the call ends. Advance to the next arrival or completion time. A completion at an arrival time frees its slot before that arrival is admitted.

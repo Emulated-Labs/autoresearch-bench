@@ -1,0 +1,210 @@
+[
+  {
+    "package": "toolkit-cli",
+    "legacy": [
+      "toolkit-cli v0.1.0 ",
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"default\" (*)",
+      "toolkit-core feature \"trace\"",
+      "toolkit-core v0.1.0 default,trace"
+    ],
+    "migrated": [
+      "toolkit-cli v0.1.0 ",
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"default\" (*)",
+      "toolkit-core feature \"trace\"",
+      "toolkit-core v0.1.0 default,trace"
+    ],
+    "retained": [
+      "default",
+      "trace"
+    ],
+    "compatible": true
+  },
+  {
+    "package": "toolkit-core",
+    "legacy": [
+      "toolkit-core v0.1.0 default"
+    ],
+    "migrated": [
+      "toolkit-core v0.1.0 default"
+    ],
+    "retained": [
+      "default"
+    ],
+    "compatible": true
+  },
+  {
+    "package": "toolkit-db",
+    "legacy": [
+      "toolkit-core feature \"default\"",
+      "toolkit-core v0.1.0 default",
+      "toolkit-db v0.1.0 "
+    ],
+    "migrated": [
+      "toolkit-core feature \"db\"",
+      "toolkit-core feature \"default\"",
+      "toolkit-core v0.1.0 db,default",
+      "toolkit-db v0.1.0 "
+    ],
+    "retained": [
+      "default"
+    ],
+    "compatible": false
+  },
+  {
+    "package": "toolkit-derive",
+    "legacy": [
+      "toolkit-derive v0.1.0 (proc-macro) "
+    ],
+    "migrated": [
+      "toolkit-derive v0.1.0 (proc-macro) "
+    ],
+    "retained": [],
+    "compatible": true
+  },
+  {
+    "package": "toolkit-examples",
+    "legacy": [
+      "toolkit-core feature \"db\"",
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"default\" (*)",
+      "toolkit-core feature \"json\"",
+      "toolkit-core feature \"tls\"",
+      "toolkit-core v0.1.0 db,default,json,tls",
+      "toolkit-db feature \"default\"",
+      "toolkit-db v0.1.0 ",
+      "toolkit-examples v0.1.0 ",
+      "toolkit-sdk feature \"default\"",
+      "toolkit-sdk v0.1.0 ",
+      "toolkit-tls feature \"default\"",
+      "toolkit-tls v0.1.0 "
+    ],
+    "migrated": [
+      "toolkit-core feature \"db\"",
+      "toolkit-core feature \"db\" (*)",
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"default\" (*)",
+      "toolkit-core feature \"json\"",
+      "toolkit-core feature \"json\" (*)",
+      "toolkit-core feature \"tls\"",
+      "toolkit-core feature \"tls\" (*)",
+      "toolkit-core v0.1.0 db,default,json,tls",
+      "toolkit-db feature \"default\"",
+      "toolkit-db v0.1.0 ",
+      "toolkit-examples v0.1.0 ",
+      "toolkit-sdk feature \"default\"",
+      "toolkit-sdk v0.1.0 ",
+      "toolkit-tls feature \"default\"",
+      "toolkit-tls v0.1.0 "
+    ],
+    "retained": [
+      "db",
+      "default",
+      "json",
+      "tls"
+    ],
+    "compatible": false
+  },
+  {
+    "package": "toolkit-integration",
+    "legacy": [
+      "toolkit-core feature \"db\"",
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"default\" (*)",
+      "toolkit-core feature \"json\"",
+      "toolkit-core feature \"tls\"",
+      "toolkit-core v0.1.0 db,default,json,tls",
+      "toolkit-db feature \"default\"",
+      "toolkit-db v0.1.0 ",
+      "toolkit-integration v0.1.0 ",
+      "toolkit-sdk feature \"default\"",
+      "toolkit-sdk v0.1.0 ",
+      "toolkit-tls feature \"default\"",
+      "toolkit-tls v0.1.0 "
+    ],
+    "migrated": [
+      "toolkit-core feature \"db\"",
+      "toolkit-core feature \"db\" (*)",
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"default\" (*)",
+      "toolkit-core feature \"json\"",
+      "toolkit-core feature \"json\" (*)",
+      "toolkit-core feature \"tls\"",
+      "toolkit-core feature \"tls\" (*)",
+      "toolkit-core v0.1.0 db,default,json,tls",
+      "toolkit-db feature \"default\"",
+      "toolkit-db v0.1.0 ",
+      "toolkit-integration v0.1.0 ",
+      "toolkit-sdk feature \"default\"",
+      "toolkit-sdk v0.1.0 ",
+      "toolkit-tls feature \"default\"",
+      "toolkit-tls v0.1.0 "
+    ],
+    "retained": [
+      "db",
+      "default",
+      "json",
+      "tls"
+    ],
+    "compatible": false
+  },
+  {
+    "package": "toolkit-sdk",
+    "legacy": [
+      "toolkit-core feature \"default\"",
+      "toolkit-core v0.1.0 default",
+      "toolkit-sdk v0.1.0 "
+    ],
+    "migrated": [
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"json\"",
+      "toolkit-core v0.1.0 default,json",
+      "toolkit-sdk v0.1.0 "
+    ],
+    "retained": [
+      "default"
+    ],
+    "compatible": false
+  },
+  {
+    "package": "toolkit-tls",
+    "legacy": [
+      "toolkit-core feature \"default\"",
+      "toolkit-core v0.1.0 default",
+      "toolkit-tls v0.1.0 "
+    ],
+    "migrated": [
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"tls\"",
+      "toolkit-core v0.1.0 default,tls",
+      "toolkit-tls v0.1.0 "
+    ],
+    "retained": [
+      "default"
+    ],
+    "compatible": false
+  },
+  {
+    "package": "toolkit-tools",
+    "legacy": [
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"default\" (*)",
+      "toolkit-core feature \"json\"",
+      "toolkit-core v0.1.0 default,json",
+      "toolkit-tools v0.1.0 "
+    ],
+    "migrated": [
+      "toolkit-core feature \"default\"",
+      "toolkit-core feature \"json\"",
+      "toolkit-core v0.1.0 default",
+      "toolkit-core v0.1.0 default,json",
+      "toolkit-tools v0.1.0 "
+    ],
+    "retained": [
+      "default",
+      "json"
+    ],
+    "compatible": false
+  }
+]

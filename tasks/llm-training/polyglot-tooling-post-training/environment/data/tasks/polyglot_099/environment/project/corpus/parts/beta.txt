@@ -1,0 +1,3 @@
+@ nested.txt
+KELP = +31|kelp:31
+broken=1x|invalid

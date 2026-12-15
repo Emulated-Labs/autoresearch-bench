@@ -1,0 +1,13 @@
+[package]
+name = "geo-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+geo-geometry = { version = "0.1.0", path = "../geo-geometry", default-features = true }
+geo-window = { version = "0.1.0", path = "../geo-window", default-features = true, optional = true }
+
+[features]
+visual = ["dep:geo-window"]
+headless = []

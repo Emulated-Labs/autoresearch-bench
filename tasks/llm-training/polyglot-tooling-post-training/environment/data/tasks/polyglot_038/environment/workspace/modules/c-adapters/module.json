@@ -1,0 +1,14 @@
+{
+  "requires": [
+    "a-sdk",
+    "d-policy"
+  ],
+  "inputs": [
+    "config/adapters.yaml",
+    "templates/adapter.tmpl"
+  ],
+  "outputs": [
+    "gen/registry.go",
+    "gen/capabilities.go"
+  ]
+}

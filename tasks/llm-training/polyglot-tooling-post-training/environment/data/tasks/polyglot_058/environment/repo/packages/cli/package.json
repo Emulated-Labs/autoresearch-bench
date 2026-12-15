@@ -1,0 +1,17 @@
+{
+  "name": "@shipyard/cli",
+  "version": "1.4.0",
+  "description": "Deployment toolkit cli",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "shipyard": "dist/cli.js",
+    "shipyard-admin": "dist/admin.js"
+  }
+}

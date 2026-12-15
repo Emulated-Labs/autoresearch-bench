@@ -1,0 +1,39 @@
+name = "retail-interaction-graph"
+submit_paths = ["/app/out/graph.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/graph.json"]
+
+[metadata]
+benchmark = "practical-data-graphs"
+family = "data-pipelines"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Online Retail II, https://archive.ics.uci.edu/dataset/502/online+retail+ii, CC-BY-4.0"
+software = "Python https://www.python.org/ PSF-2.0; Debian https://www.debian.org/ DFSG licenses"
+
+[agent]
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+

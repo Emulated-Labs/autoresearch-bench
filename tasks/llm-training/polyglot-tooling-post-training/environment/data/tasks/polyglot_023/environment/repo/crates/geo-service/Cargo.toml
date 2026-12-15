@@ -1,0 +1,11 @@
+[package]
+name = "geo-service"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+geo-sdk = { version = "0.1.0", path = "../geo-sdk", default-features = true, features = ["codecs", "plugins"] }
+geo-plugin = { version = "0.1.0", path = "../geo-plugin", default-features = true }
+
+[features]

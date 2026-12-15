@@ -1,0 +1,12 @@
+# job 8840, commit 91be0d4 (pnpm spike branch, sdk-node file: spec replaced)
+$ pnpm install --lockfile-only
+Scope: all 13 workspace projects
+Progress: resolved 56, reused 0, downloaded 0, added 0, done
+ WARN  Issues with peer dependencies found
+packages/core
+└─┬ ajv-formats 2.1.1
+  └── ✕ unmet peer ajv@8.12.0: found 8.17.1
+Done in 820ms using pnpm v10.18.3
+$ pnpm -r --workspace-concurrency=1 run build   # order seen on that commit
+@tracelit/protocol  @tracelit/core  @tracelit/sdk-browser  @tracelit/sdk-node  @tracelit/cli
+@tracelit/adapter-react  @tracelit/build-codegen  @tracelit/build-release

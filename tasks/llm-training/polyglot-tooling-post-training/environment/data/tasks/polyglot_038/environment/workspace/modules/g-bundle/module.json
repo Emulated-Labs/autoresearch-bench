@@ -1,0 +1,12 @@
+{
+  "requires": [
+    "c-adapters",
+    "f-cli"
+  ],
+  "inputs": [
+    "config/bundle.yaml"
+  ],
+  "outputs": [
+    "gen/bundle.go"
+  ]
+}

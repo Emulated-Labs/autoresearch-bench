@@ -1,0 +1,12 @@
+packages:
+  - 'packages/*'
+catalogs:
+  stable:
+    '@bufbuild/protobuf': 1.10.0
+  next:
+    '@bufbuild/protobuf': 1.10.1
+  common:
+    zod: 3.24.2
+    eventemitter3: 5.0.1
+    yaml: 2.7.0
+    commander: 12.1.0

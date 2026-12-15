@@ -1,0 +1,35 @@
+name = "theil-decomposition"
+submit_paths = ["/app/out/theil.json"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/out/theil.json"]
+[metadata]
+benchmark = "applied-metrics-workbench"
+family = "fairness-decomposition"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "UCI Adult, https://archive.ics.uci.edu/dataset/2/adult, CC-BY-4.0; scikit-learn https://scikit-learn.org/, BSD-3-Clause"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+[reward]
+reward_type = "bounded_continuous"

@@ -1,0 +1,11 @@
+{
+  "name": "reconcile",
+  "owner": "channel",
+  "summary": "Reconcile a channel record",
+  "requires": [
+    "fetch",
+    "create",
+    "export"
+  ],
+  "enabled": true
+}

@@ -1,0 +1,183 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+catalogs:
+  common:
+    commander:
+      specifier: 12.1.0
+      version: 12.1.0
+    eventemitter3:
+      specifier: 5.0.1
+      version: 5.0.1
+    yaml:
+      specifier: 2.7.0
+      version: 2.7.0
+    zod:
+      specifier: 3.24.2
+      version: 3.24.2
+  next:
+    '@bufbuild/protobuf':
+      specifier: 1.10.1
+      version: 1.10.1
+  stable:
+    '@bufbuild/protobuf':
+      specifier: 1.10.0
+      version: 1.10.0
+
+importers:
+
+  .: {}
+
+  packages/adapter-archive:
+    dependencies:
+      '@bufbuild/protobuf':
+        specifier: catalog:stable
+        version: 1.10.0
+      '@stream/generated':
+        specifier: workspace:*
+        version: link:../generated
+      yaml:
+        specifier: catalog:common
+        version: 2.7.0
+
+  packages/adapter-http:
+    dependencies:
+      '@bufbuild/protobuf':
+        specifier: 1.10.1
+        version: 1.10.1
+      '@stream/generated':
+        specifier: workspace:*
+        version: link:../generated
+      yaml:
+        specifier: catalog:common
+        version: 2.7.0
+
+  packages/adapter-kafka:
+    dependencies:
+      '@bufbuild/protobuf':
+        specifier: catalog:stable
+        version: 1.10.0
+      '@stream/generated':
+        specifier: workspace:*
+        version: link:../generated
+      eventemitter3:
+        specifier: catalog:common
+        version: 5.0.1
+
+  packages/auth:
+    dependencies:
+      zod:
+        specifier: catalog:common
+        version: 3.24.2
+
+  packages/cli:
+    dependencies:
+      '@stream/adapter-http':
+        specifier: workspace:*
+        version: link:../adapter-http
+      '@stream/auth':
+        specifier: workspace:*
+        version: link:../auth
+      '@stream/schema':
+        specifier: workspace:*
+        version: link:../schema
+      commander:
+        specifier: catalog:common
+        version: 12.1.0
+
+  packages/console:
+    dependencies:
+      '@bufbuild/protobuf':
+        specifier: catalog:stable
+        version: 1.10.0
+      '@stream/adapter-http':
+        specifier: workspace:*
+        version: link:../adapter-http
+      '@stream/adapter-kafka':
+        specifier: workspace:*
+        version: link:../adapter-kafka
+      '@stream/auth':
+        specifier: workspace:*
+        version: link:../auth
+      '@stream/generated':
+        specifier: workspace:*
+        version: link:../generated
+      '@stream/schema':
+        specifier: workspace:*
+        version: link:../schema
+      zod:
+        specifier: catalog:common
+        version: 3.24.2
+
+  packages/generated:
+    dependencies:
+      '@bufbuild/protobuf':
+        specifier: catalog:stable
+        version: 1.10.0
+
+  packages/migration:
+    dependencies:
+      '@bufbuild/protobuf':
+        specifier: catalog:next
+        version: 1.10.1
+      '@stream/next-generated':
+        specifier: workspace:*
+        version: link:../next-generated
+      yaml:
+        specifier: catalog:common
+        version: 2.7.0
+
+  packages/next-generated:
+    dependencies:
+      '@bufbuild/protobuf':
+        specifier: catalog:next
+        version: 1.10.1
+
+  packages/schema:
+    dependencies:
+      '@stream/generated':
+        specifier: workspace:*
+        version: link:../generated
+      zod:
+        specifier: catalog:common
+        version: 3.24.2
+
+packages:
+
+  '@bufbuild/protobuf@1.10.0':
+    resolution: {integrity: sha512-QDdVFLoN93Zjg36NoQPZfsVH9tZew7wKDKyV5qRdj8ntT4wQCOradQjRaTdwMhWUYsgKsvCINKKm87FdEk96Ag==}
+
+  '@bufbuild/protobuf@1.10.1':
+    resolution: {integrity: sha512-wJ8ReQbHxsAfXhrf9ixl0aYbZorRuOWpBNzm8pL8ftmSxQx/wnJD5Eg861NwJU/czy2VXFIebCeZnZrI9rktIQ==}
+
+  commander@12.1.0:
+    resolution: {integrity: sha512-Vw8qHK3bZM9y/P10u3Vib8o/DdkvA2OtPtZvD871QKjy74Wj1WSKFILMPRPSdUSx5RFK1arlJzEtA4PkFgnbuA==}
+    engines: {node: '>=18'}
+
+  eventemitter3@5.0.1:
+    resolution: {integrity: sha512-GWkBvjiSZK87ELrYOSESUYeVIc9mvLLf/nXalMOS5dYrgZq9o5OVkbZAVM06CVxYsCwH9BDZFPlQTlPA1j4ahA==}
+
+  yaml@2.7.0:
+    resolution: {integrity: sha512-+hSoy/QHluxmC9kCIJyL/uyFmLmc+e5CFR5Wa+bpIhIj85LVb9ZH2nVnqrHoSvKogwODv0ClqZkmiSSaIH5LTA==}
+    engines: {node: '>= 14'}
+    hasBin: true
+
+  zod@3.24.2:
+    resolution: {integrity: sha512-lY7CDW43ECgW9u1TcT3IoXHflywfVqDYze4waEz812jR/bZ8FHDsl7pFQoSZTz5N+2NqRXs8GBwnAwo3ZNxqhQ==}
+
+snapshots:
+
+  '@bufbuild/protobuf@1.10.0': {}
+
+  '@bufbuild/protobuf@1.10.1': {}
+
+  commander@12.1.0: {}
+
+  eventemitter3@5.0.1: {}
+
+  yaml@2.7.0: {}
+
+  zod@3.24.2: {}

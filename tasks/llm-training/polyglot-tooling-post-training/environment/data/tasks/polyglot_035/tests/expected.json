@@ -1,0 +1,339 @@
+{
+  "order": [
+    "contract",
+    "backend-fixtures",
+    "data-schema"
+  ],
+  "inputs": [
+    {
+      "path": ".prettierrc",
+      "sha256": "7ccad723b91ac6e4b66a3156fdf8cbef3a2af4cc782015fc9a5d6d57c615b165"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/artifacts.ts",
+      "sha256": "80b1da5fcd5f64a64f52d1412fee661327e694a6a74443910bfcd7d57921f3c3"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/ejson.ts",
+      "sha256": "56c9d6602b9dd960ad7e2d5677f13706fb6e743c293588f161e5a29dc5e7eae5"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/egress-ingress.ts",
+      "sha256": "7a7248572be9d8c65d0c3cd3c2b37de5692963458e066e0172330c4b3d7f0aa4"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/events.ts",
+      "sha256": "3a1b98a572a10cb8b2c3216ac5d9a9e4faf162c3083cdd07756fb3a821b6a162"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/index.ts",
+      "sha256": "9c1212f9b5feffe81b416226c5aa5667020141f2764711fe7e0a1e49896f7867"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/participants.ts",
+      "sha256": "71ef7b2b9505a7e187d6af30cc00f545bb5e8a0c133853af51aaa1b32dae856d"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/rooms.ts",
+      "sha256": "f75f21b4b2de8b684754fa7cdfaafff341eead5e869c5730c19bf86949781c82"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/scenario.ts",
+      "sha256": "8728f5d2686b3e2cd10ba3972a2dca481067d3b5430b36db4c5a896726cf3855"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/stats-and-rollups.ts",
+      "sha256": "4d658260006377c2134a4fff7e41109fcf060e0752e645a298405261e7089579"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/system.ts",
+      "sha256": "e199d29e9452ba7cf41a378b10b566314895b02b796bddbfa902bdcebe32a2a0"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/fixtures/tracks.ts",
+      "sha256": "3f4e112b852e0108aa453be8ac8d1333b052655d77bdd143c6374e2b3c960857"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/generate.ts",
+      "sha256": "e5f56e8dce816351786b691dd20d543ea8b182f60b48ebe3dbd4419d9727bb02"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/indexes.ts",
+      "sha256": "b5e01aad3ac542a8c138d08ed9a44433e1edc8084bd041f8b346bf8b3d2b6127"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/schema-builder.ts",
+      "sha256": "58fab0ac3485f15f0bc7d0f95aa28a1816a1b7cce9398b12f1fdbee9ce34f217"
+    },
+    {
+      "path": "dashboard-ce/typings/contract/schemas.ts",
+      "sha256": "f44f37848b49bb132b4dc774dd92ab758b62b4c1d428df603148994e093588d8"
+    },
+    {
+      "path": "dashboard-ce/typings/package.json",
+      "sha256": "889698105e02926b75c181d67a82ae58cea18de6630534a16dc89dee481fdded"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/analytics.ts",
+      "sha256": "3ba222d25b909269814c7c4a4102b88ef839f654ef80b61bf749379accc1bed9"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/auth.ts",
+      "sha256": "54531d5450c3e3dfd9a26aaf5540e11f065b861be64db3ce8cf3bf6a118a6d18"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/egress.ts",
+      "sha256": "d5827859f6fce41f52633b0dc69e4f5af24bc2cf556873ebf13405587c0d9659"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/errors.ts",
+      "sha256": "a657a47678bfeb8888b9c4626681a6b5b98e4bfdd4f0f83367dde00ac678871a"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/features.ts",
+      "sha256": "8e0ea6fed730efac5dace66c044e853a788369a3606e84f14d32961670f060b1"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/freshness.ts",
+      "sha256": "a7aba8e245fd9f3630e542e3b75369fb7ea4da2850369accd2efb69abd007af2"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/ids.ts",
+      "sha256": "fecb3442bba00847893891ff0cfd9aea0c0d57665a79a66ba96597007e8be2f1"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/info.ts",
+      "sha256": "4a4df6fb569230aefcf4f24139b8fd3620df384d2139bf549099fa8e2e4231f2"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/ingress.ts",
+      "sha256": "000b4316469d4da9f533ec2c464824b436e2653ab49e1de5be6edb8ee1ae2338"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/lists.ts",
+      "sha256": "294fc4da8385f1ddf25d35e60a6d1a1040a0ecf5ac9e62235e93cb82f6d6adc4"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/overview.ts",
+      "sha256": "189b116fb26590675c09a18df671fcc415db7ec49704d080712657137f21841b"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/participants.ts",
+      "sha256": "c0a26e8bfe26026e36d13e866f5ae3370673f69a781aaa3df26e6020652bccdc"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/probes.ts",
+      "sha256": "0db0235095bcd043ca6a3c3e6ccaca720bd832dcda6b021b2d522f32a14f445b"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/retention.ts",
+      "sha256": "737b28a1792daf2462a13f77c7b58698f04fea9396be19c37ff1d60db4ceeb75"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/rooms.ts",
+      "sha256": "073c28a99c9325b0cd3d2c2fa0e01a0223499ce45dd94cc52fb931a7c28f3eaa"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/status.ts",
+      "sha256": "e586d171716956f9224b9b14cd522d3bb19ae072d145b496761378b9dc35bb50"
+    },
+    {
+      "path": "dashboard-ce/typings/src/api/time-series.ts",
+      "sha256": "c7b34a4ecc78044937309747677ee3406c43f6e729486eafbe08c3eaf5c3e2f3"
+    },
+    {
+      "path": "dashboard-ce/typings/src/data-model/collections.ts",
+      "sha256": "09e3eab7b33061b90e0d4212f5a17b41a37ece26467dab98e6cb1143234420f1"
+    },
+    {
+      "path": "dashboard-ce/typings/src/data-model/common.ts",
+      "sha256": "f1421f7e0192526caaf29644f150e2926d5bcd6f8ec51f272914040af2b44771"
+    },
+    {
+      "path": "dashboard-ce/typings/src/data-model/entities.ts",
+      "sha256": "47d2da019118bef56e2c5391bc9d1965a3d73433476cd563bf49768653b11a0f"
+    },
+    {
+      "path": "dashboard-ce/typings/src/data-model/enums.ts",
+      "sha256": "36a7bb68824489ad0f80ede87850ac9b87a94c248901c9bdd8d0050e4be0859b"
+    },
+    {
+      "path": "dashboard-ce/typings/src/data-model/events-and-stats.ts",
+      "sha256": "572bdfc60a5f37df98be9428645f8b477276c69ca3cde65388b209e11d37558d"
+    },
+    {
+      "path": "dashboard-ce/typings/src/data-model/indexes.ts",
+      "sha256": "50c4e9abcd07d5c3c7d1faf40b45320fe8a9f880d2dbf4fc998d34b74b7b1d13"
+    },
+    {
+      "path": "dashboard-ce/typings/src/data-model/rollups.ts",
+      "sha256": "fac6da3c6f1ec755d004b2ff1e11c95196d1e7a6e648e9acb7ec1789bced8bac"
+    },
+    {
+      "path": "dashboard-ce/typings/src/data-model/system.ts",
+      "sha256": "ebe194a0a0c843b153623ea1d8d13e767c5b2e8746ec9ef0d342f259542d22aa"
+    },
+    {
+      "path": "dashboard-ce/typings/src/index.ts",
+      "sha256": "15e52342c503bb3d73db3de7f1fec61efff201c38bae11db6ed64bc72985caef"
+    },
+    {
+      "path": "dashboard-ce/typings/src/schema-version.ts",
+      "sha256": "53cbedbda99006e1fd4a0413b482543a52ce0092373e61ff0089df2ccdda75a4"
+    },
+    {
+      "path": "dashboard-ce/typings/src/ui/navigation.ts",
+      "sha256": "9cad0d557393f40a959029b1b7635e5ca8fad686ca341db88abcddaed18bd871"
+    },
+    {
+      "path": "dashboard-ce/typings/src/ui/preferences.ts",
+      "sha256": "9713bd04a005471c6aff2548d669841d0e9fa51e047253726076b7a61fc3ee90"
+    },
+    {
+      "path": "dashboard-ce/typings/tsconfig.json",
+      "sha256": "056d55817113555c4737d1454f4373073e117aba60b3771b764ff5decba3aaa9"
+    },
+    {
+      "path": "package.json",
+      "sha256": "ee0ebfb838b3bb9d6f41129f297b5e244fa30a437d206f38a896a134cac93dae"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "99dccbddfec2feb8eb0f6af27afd4225d02c91a3ac391de5b5bddeb3d864e3f9"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "adace91cdda5485c225f75683e45c9be3091b2dcb8d4a8a602eee2e28b9535ce"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "sha256": "5981e4391963d4e2884987b8dd5558868e54dd1b301fc6d46a8a722f88dd42ee"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "dashboard-ce/typings/fixtures/analytics_5min.json",
+      "sha256": "483c4620189d0c74340240a61b150fcb46f7bd1c921d004c16d1f14dab58fe73"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/analytics_daily.json",
+      "sha256": "593b6f41504628c194961c564b4349d292863638c5bc078ff0505ed908c29be8"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/analytics_hourly.json",
+      "sha256": "18e33af15ec9a052ef94797e1be79ec2648f9df150a83e6be7c1d9098fe3f026"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/egresses.json",
+      "sha256": "c4867c13a5235eed4662ba0e39858bc7ccfa997715f965d2ad386547026a0f5c"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/events.json",
+      "sha256": "bc64133e9318a3e180a1344b7f630164d13f0911af7ffc4f15706a74f3555ba6"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/ingress_sessions.json",
+      "sha256": "1fe3e7bb7892d45aed7637b5e6e42aa3910f5a4801437ca1504e150a660f1fe1"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/ingresses.json",
+      "sha256": "810f0898b3d4ef68685951c922191b49d17f09e92b81b58a865fce5e74ccdae9"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/nodes.json",
+      "sha256": "ef280ee591e8db08a2fab39d7e784a394dee73c2f7c7f854f34a86ac9c379b43"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/participants.json",
+      "sha256": "ff1e322ea270a4d2a86d1107b524d3ffe4905af9d8586552d162b734319c44fe"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/rooms.json",
+      "sha256": "ba7aa4718c3171697194f22d4e6be1c71a062c886da0dc900b7442592d5b92d0"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/schema_meta.json",
+      "sha256": "a128660c354ffa76fd4625a26eb73fe19a7afb369fe67ca1d0c1773c625e259b"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/track_stats.json",
+      "sha256": "e7db4af16367f972d55b081e36012352e152214bb9d5bdaa133dc97a23a8cb64"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/track_subscriptions.json",
+      "sha256": "efb2dc252c5d642c43d4762418c0281f7d3e8bed54ccfaac4c5a434161b8a73c"
+    },
+    {
+      "path": "dashboard-ce/typings/fixtures/tracks.json",
+      "sha256": "26b6512514bd05f6da02e907f221cdaf9f4c1cdd816412974b475d1195b530f9"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/analytics_5min.schema.json",
+      "sha256": "f5ee82da932d72088cf40b5a84478865a42c15367d280156ca2b7386f5fb5380"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/analytics_daily.schema.json",
+      "sha256": "6bcfcf4bb8424c346da796f43c2f57d9b1d29e74cebf6a59cff18ce649390cb7"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/analytics_hourly.schema.json",
+      "sha256": "9950c415ba66c9003e442d5c266a5e5b1aade2d80703e4511c4a53b5e84ab0ca"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/collections.json",
+      "sha256": "bfc39fff7679c6e901c7efa010e2818f55e6238c44e3962ff535a3b5d8b2cbd6"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/contract_version.txt",
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/egresses.schema.json",
+      "sha256": "69f434a3c689e9c30ea6fb0aa7c7b6368ccfd4f3464f244df6e65d0b39e709fd"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/events.schema.json",
+      "sha256": "4e6072c6b987e6c142908e0b1ac65fb7a0e985963db69f7e89e8edd413f2f68a"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/indexes.json",
+      "sha256": "7ff33395ee454c269ed91dcf61531592eb66c61d15a42c8a31aaec988b8ff9c7"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/ingress_sessions.schema.json",
+      "sha256": "d998f0dd0fcc8dca06a4618ce9c34c7a9c2f2004e782ce06f6a70463e9d49ffb"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/ingresses.schema.json",
+      "sha256": "e4902aea3aa813d3b1570d682382a313c8ecaa96c60b6db0601385771c96860c"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/nodes.schema.json",
+      "sha256": "4afdb136dde873353acbd582a9dcd7d8b1019019f208f284bf0dd8f60caa4274"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/participants.schema.json",
+      "sha256": "982ad9867095931e4c7017b4777cae66c6faacbb8b37612c48c43a3369bf8ab2"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/rooms.schema.json",
+      "sha256": "3e5b56875b8e6f4119abce2239c4293aa19f4d59d0edd205e6451377e38ceb14"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/schema_meta.schema.json",
+      "sha256": "55f1cc1b43a52c1df54e07f04140323f916e75cb3ef35663a69ce77e58ba26bf"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/track_stats.schema.json",
+      "sha256": "cea9ed72ad85683419a40e8d91af289210041ca898f836eea82c33340b9d0372"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/track_subscriptions.schema.json",
+      "sha256": "edbc03474d6a182b4329c38ae325f9f01cea7add555016ee3862fe4242381d0f"
+    },
+    {
+      "path": "dashboard-ce/typings/schema/tracks.schema.json",
+      "sha256": "68804901b6cd4edcfc771069f9b83632fde20dc044fa7b61adb9dd3ceacc052c"
+    }
+  ]
+}

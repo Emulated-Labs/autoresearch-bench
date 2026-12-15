@@ -1,0 +1,8 @@
+[package]
+name = "reef-macro"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+include = ["src/**", "templates/**", "Cargo.toml"]
+[lib]
+proc-macro = true

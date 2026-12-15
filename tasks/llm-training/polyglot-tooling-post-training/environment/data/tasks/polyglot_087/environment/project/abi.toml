@@ -1,0 +1,13 @@
+[profiles.dev]
+prefix = ""
+[profiles.release]
+prefix = "vr7_"
+[api.vault_open]
+result = "uint64_t"
+args = "uint64_t seed"
+[api.vault_mix]
+result = "uint64_t"
+args = "uint64_t value, uint64_t salt"
+[api.vault_close]
+result = "void"
+args = "uint64_t handle"

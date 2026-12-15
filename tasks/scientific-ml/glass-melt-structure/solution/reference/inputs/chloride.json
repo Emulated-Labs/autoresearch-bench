@@ -1,0 +1,25 @@
+{
+ "temperature_K": 1173,
+ "pressure": "ambient (about 1 bar)",
+ "melts": [
+  {"column": "S_LaK_20_80", "melt": "LaCl3-KCl 20:80", "salt_mole_fractions": {"LaCl3": 0.2, "KCl": 0.8}, "atomic_fractions": {"La": 0.083333, "Cl": 0.583333, "K": 0.333333}, "number_density_per_A3": 0.02493, "mass_density_g_cm3": 1.8751},
+  {"column": "S_LaK_50_50", "melt": "LaCl3-KCl 50:50", "salt_mole_fractions": {"LaCl3": 0.5, "KCl": 0.5}, "atomic_fractions": {"La": 0.166667, "Cl": 0.666667, "K": 0.166667}, "number_density_per_A3": 0.02788, "mass_density_g_cm3": 2.4673},
+  {"column": "S_LaNa_20_80", "melt": "LaCl3-NaCl 20:80", "salt_mole_fractions": {"LaCl3": 0.2, "NaCl": 0.8}, "atomic_fractions": {"La": 0.083333, "Cl": 0.583333, "Na": 0.333333}, "number_density_per_A3": 0.03083, "mass_density_g_cm3": 2.0439},
+  {"column": "S_LaNa_50_50", "melt": "LaCl3-NaCl 50:50", "salt_mole_fractions": {"LaCl3": 0.5, "NaCl": 0.5}, "atomic_fractions": {"La": 0.166667, "Cl": 0.666667, "Na": 0.166667}, "number_density_per_A3": 0.03076, "mass_density_g_cm3": 2.5857},
+  {"column": "S_LaMg_20_80", "melt": "LaCl3-MgCl2 20:80", "salt_mole_fractions": {"LaCl3": 0.2, "MgCl2": 0.8}, "atomic_fractions": {"La": 0.0625, "Cl": 0.6875, "Mg": 0.25}, "number_density_per_A3": 0.03125, "mass_density_g_cm3": 2.0306},
+  {"column": "S_LaMg_50_50", "melt": "LaCl3-MgCl2 50:50", "salt_mole_fractions": {"LaCl3": 0.5, "MgCl2": 0.5}, "atomic_fractions": {"La": 0.142857, "Cl": 0.714286, "Mg": 0.142857}, "number_density_per_A3": 0.03127, "mass_density_g_cm3": 2.5258},
+  {"column": "S_LaNaMg_20_50_30", "melt": "LaCl3-NaCl-MgCl2 20:50:30", "salt_mole_fractions": {"LaCl3": 0.2, "NaCl": 0.5, "MgCl2": 0.3}, "atomic_fractions": {"La": 0.074074, "Cl": 0.62963, "Na": 0.185185, "Mg": 0.111111}, "number_density_per_A3": 0.03137, "mass_density_g_cm3": 2.061}
+ ],
+ "xray_form_factor": {
+  "definition": "neutral-atom f(Q) = sum_{i=1..5} a_i exp(-b_i (Q/(4 pi))^2) + c, Q in 1/A",
+  "coefficients_a1_a5_b1_b5_c": {
+   "La": [19.96602, 27.32966, 11.01842, 3.0867, 17.33546, 3.19741, 0.00345, 19.95549, 141.38197, 0.34182, -21.74549],
+   "Na": [4.91013, 3.08178, 1.26207, 1.09894, 0.56099, 3.28143, 9.11918, 0.10276, 132.01395, 0.40588, 0.07971],
+   "K": [8.16399, 7.14694, 1.07014, 0.87732, 1.48643, 12.81632, 0.80894, 210.32701, 39.59765, 0.05282, 0.25361],
+   "Mg": [4.70897, 1.19481, 1.55816, 1.17041, 3.2394, 4.87521, 108.50608, 0.11152, 48.29241, 1.92817, 0.12684],
+   "Cl": [1.44607, 6.87061, 6.1518, 1.75035, 0.63417, 0.05236, 1.19316, 18.34342, 46.3984, 0.401, 0.14677]
+  }
+ },
+ "structure_factor_convention": "Faber-Ziman X-ray total structure factor S(Q) = 1 + sum_{i,j} c_i c_j f_i(Q) f_j(Q) [S_ij(Q) - 1] / (sum_i c_i f_i(Q))^2, summed over all ordered pairs (i, j), with S_ij(Q) = 1 + 4 pi rho_0 integral r^2 [g_ij(r) - 1] sin(Q r)/(Q r) dr, rho_0 the total number density, c_i the atomic fractions and g_ij the partial pair distribution functions; S(Q) tends to 1 at high Q",
+ "output_grid_Q_per_A": {"start": 0.5, "stop": 15.0, "step": 0.01}
+}

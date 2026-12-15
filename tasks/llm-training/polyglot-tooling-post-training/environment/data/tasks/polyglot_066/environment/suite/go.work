@@ -1,0 +1,11 @@
+go 1.19
+
+use (
+ ./api
+ ./storage
+ ./config
+ ./agent
+ ./admin
+ ./backup
+ ./restore
+)

@@ -1,0 +1,6 @@
+[source.crates-io]
+replace-with = "vendor"
+[source.vendor]
+directory = "/opt/crates/vendor"
+[net]
+offline = true

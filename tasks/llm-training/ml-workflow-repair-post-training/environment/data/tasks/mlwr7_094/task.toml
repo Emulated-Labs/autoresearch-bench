@@ -1,0 +1,35 @@
+name = "gguf-block-provenance"
+submit_paths = ["/app/bad_tensors.txt"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/bad_tensors.txt"]
+[metadata]
+benchmark = "artifact-provenance"
+family = "tensor-conversion"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source_urls = "https://github.com/ggml-org/llama.cpp; https://github.com/huggingface/safetensors; https://numpy.org/; https://pypi.org/project/gguf/0.17.1/; https://pypi.org/project/safetensors/0.5.3/; https://pypi.org/project/tqdm/4.67.1/; https://pypi.org/project/PyYAML/6.0.2/"
+source_license = "MIT; Apache-2.0; BSD-3-Clause; MPL-2.0"
+[verifier]
+network_mode = "no-network"
+timeout_sec = 60
+environment_mode = "separate"
+[verifier.environment]
+network_mode = "no-network"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+[environment.platforms]
+linux = ["amd64"]
+[reward]
+reward_type = "bounded_continuous"

@@ -1,0 +1,41 @@
+schema_version = "1.4"
+name = "spot-billing-run-cost"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/out/"]
+artifacts = [{ source = "/app/out", destination = "out" }]
+
+[task]
+name = "ledger-work/spot-billing-run-cost"
+description = "Allocate cloud instance charges to concurrent training runs"
+keywords = ["billing", "intervals", "accounting"]
+
+[metadata]
+benchmark = "ledger-work"
+family = "cost-attribution"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+license = "MIT"
+source = "Original synthetic data and code, MIT; Python 3.11 https://www.python.org/downloads/ Python-2.0; Debian packages https://www.debian.org/ various free software licenses"
+
+[agent]
+user = "agent"
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+user = "root"
+timeout_sec = 120
+network_mode = "no-network"
+environment_mode = "separate"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+gpu_types = []

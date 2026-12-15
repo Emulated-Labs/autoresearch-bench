@@ -1,0 +1,32 @@
+name = "cargo-corpus-boundary"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+version = "1.0"
+artifacts = ["/app/answer.json"]
+[metadata]
+benchmark = "artifact-workbench"
+family = "published-artifact"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Original task data and code, MIT: https://opensource.org/license/mit/; Rust 1.82: https://github.com/rust-lang/rust/tree/1.82.0 (MIT OR Apache-2.0); Cargo: https://github.com/rust-lang/cargo (MIT OR Apache-2.0)"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10000
+gpus = 0
+allow_internet = false

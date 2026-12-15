@@ -1,0 +1,6 @@
+instance_id,instance_type,pricing_model,usage_start,usage_end,hourly_rate,interrupted
+sample-a,c6i.large,on-demand,2025-04-01T00:00:00Z,2025-04-01T01:00:00Z,3.6000,false
+sample-b,c6i.large,on-demand,2025-04-01T00:00:00Z,2025-04-01T00:00:30Z,6.0000,false
+sample-c,c6i.large,spot,2025-04-01T00:00:00Z,2025-04-01T01:30:00Z,1.0000,true
+sample-d,c6i.large,spot,2025-04-01T00:00:00Z,2025-04-01T00:30:00Z,2.0000,true
+sample-e,c6i.large,on-demand,2025-04-01T00:00:00Z,2025-04-01T01:00:00Z,2.0000,false

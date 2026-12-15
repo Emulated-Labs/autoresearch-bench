@@ -1,0 +1,15 @@
+{
+  "name": "@stream/console",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "@stream/schema": "workspace:*",
+    "@stream/adapter-kafka": "workspace:*",
+    "@stream/adapter-http": "workspace:*",
+    "@stream/auth": "workspace:*",
+    "@bufbuild/protobuf": "catalog:stable",
+    "zod": "catalog:common",
+    "@stream/generated": "workspace:*"
+  }
+}

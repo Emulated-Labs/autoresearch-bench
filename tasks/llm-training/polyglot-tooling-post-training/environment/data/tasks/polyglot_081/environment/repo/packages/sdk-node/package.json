@@ -1,0 +1,24 @@
+{
+  "name": "@tracelit/sdk-node",
+  "version": "1.4.0",
+  "license": "Apache-2.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "publishConfig": {
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "node --test dist"
+  },
+  "dependencies": {
+    "@tracelit/core": "file:../core"
+  },
+  "optionalDependencies": {
+    "chokidar": "3.6.0"
+  }
+}

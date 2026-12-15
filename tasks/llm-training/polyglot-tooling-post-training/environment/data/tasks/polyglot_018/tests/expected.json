@@ -1,0 +1,82 @@
+[
+  {
+    "scope": "browser",
+    "case": "renders into the supplied node",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "jsdom",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "cli",
+    "case": "commonjs facade invokes the ESM compiler",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "core",
+    "case": "reports missing variables",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "core",
+    "case": "tracks non-comment source lines and expands variables",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "integration",
+    "case": "plugins apply in order",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "parser",
+    "case": "parser reports the physical line",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "plugin-default",
+    "case": "explicit values beat defaults",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "plugin-env",
+    "case": "only prefixed variables are imported",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "resolver",
+    "case": "last duplicate definition wins",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  },
+  {
+    "scope": "worker",
+    "case": "worker returns a compile result",
+    "legacy": "passed",
+    "migrated": "passed",
+    "environment": "node",
+    "verdict": "compatible"
+  }
+]

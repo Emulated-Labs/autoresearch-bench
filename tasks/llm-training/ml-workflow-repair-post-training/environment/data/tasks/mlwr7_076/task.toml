@@ -1,0 +1,35 @@
+schema_version = "1.4"
+name = "embedding-collapse-onset"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/out/"]
+artifacts = [{ source = "/app/out", destination = "out" }]
+[task]
+name = "training-forensics/embedding-collapse-onset"
+description = "Find collapse onset in self-supervised embedding histories"
+keywords = ["training", "embeddings", "forensics"]
+[metadata]
+benchmark = "training-forensics"
+family = "embedding-diagnostics"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Fashion-MNIST (MIT) https://github.com/zalandoresearch/fashion-mnist; lightly 1.5.22 (MIT) https://github.com/lightly-ai/lightly; PyTorch 2.5.1 (BSD-3-Clause) https://github.com/pytorch/pytorch; NumPy 1.26.4 (BSD-3-Clause) https://numpy.org; task code and derived data MIT"
+sources_extra = "Fashion-MNIST training images gzip SHA256 3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84; torchvision 0.20.1 BSD-3-Clause https://github.com/pytorch/vision; CPython 3.11 PSF-2.0 https://www.python.org; Debian packages https://www.debian.org (various free licenses); Docker base https://hub.docker.com/_/python PSF-2.0"
+[agent]
+user = "agent"
+timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+user = "root"
+timeout_sec = 120
+network_mode = "no-network"
+environment_mode = "separate"
+[environment]
+cpus = 4
+memory_mb = 8192
+storage_mb = 2048
+gpus = 0
+gpu_types = []
+build_timeout_sec = 1200

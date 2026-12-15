@@ -1,0 +1,5 @@
+Determine the schema identity and provenance of the release produced by the trace-rill SDK sources in `/app/sdk`. The checked-in generated files may be stale, so use the source schema and release scripts rather than checked-in generated contents.
+
+Write exactly one JSON object to `/app/answer.json` with keys `identity`, `producers`, `inputs`, and `packed`. `identity` is the lowercase SHA-256 of the schema JSON serialized with keys sorted recursively, no whitespace, and UTF-8 encoding. `producers` is the ordered array of commands from the release script. `inputs` is the sorted array of paths relative to `/app/sdk` read by those commands, including command scripts and generated files but excluding package metadata. `packed` is the sorted array of file paths listed in the package manifest, relative to the package root. Arrays must contain no duplicates.
+
+The SDK source is in `/app/sdk`; the installed Node and Rust tools are available offline. Time limit: 30 minutes. Machine: 2 CPU cores, 2048 MB memory, no GPU, no internet access.

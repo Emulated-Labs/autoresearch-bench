@@ -1,0 +1,5 @@
+# Release policy
+
+All packages at version 0.4.0 are maintained together. Packages marked publish = false are internal; the remaining packages are public. Dependency edges in a release plan include normal dependencies between public packages only. The dependency must be built before its dependent.
+
+The runtime must remain usable by a no-std consumer with Rust and Cargo 1.64, edition 2018. Its public API and release status must be preserved. All other packages target Rust 1.85 and edition 2021. Every public package must supply license, repository, homepage, description and readme. Descriptions are crate-specific. Metadata common to compatible crates belongs in workspace.package; crate-specific descriptions remain local. Each compatible crate opts into workspace lints; the runtime does not opt in because Cargo 1.64 does not enforce workspace lints. Cargo 1.64 supports workspace package inheritance. The runtime inherits compatible common metadata but sets its edition and rust-version locally. Do not duplicate the workspace manifest in each other crate.

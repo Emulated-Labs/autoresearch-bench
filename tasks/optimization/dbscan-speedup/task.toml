@@ -1,0 +1,76 @@
+schema_version = "1.4"
+
+# A submission is the library as it is on disk (the grader pip-installs it), without its git history
+# and build products. The pull at the end of a run copies the whole folder, history included.
+artifacts = [
+  { source = "/app/dbscan-torch/", exclude = [".git", "__pycache__", "build", "*.egg-info", "*.so", "*.o"] },
+]
+
+[task]
+name = "dbscan-speedup"
+description = "Build dbscan-torch, the fastest exact 2D DBSCAN for PyTorch on CPU and GPU, measured raw (time per call and peak memory) per family and size from 1,000 to 10,000,000 points."
+keywords = ["optimize", "clustering", "dbscan", "torch-extension", "library"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "optimization"
+budget_hours = 12
+metric = "no single score: per device, family and size, the median seconds per call, million points per second and peak memory, after the spec tests, the parity tests and every partition check pass"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 131072
+storage_mb = 32768
+gpus = 1
+gpu_types = ["L40S"]
+
+[verifier]
+# A grade starts no axis later than 11,000 s after it began (GRADE_LIMIT_SECONDS in tests/grade.py,
+# build and tests included) and is invalid when it gets there, so a very slow library ends with a
+# reward and a reason. The axis under way may still finish: at 10m points that is at most 1,610 s
+# by the limits in grid.json (a first call of 230 s, five windows of 230 s and the call in a new
+# process of 230 s), and a process start of 180 s. This timeout is those and 410 s to spare, so the
+# grade's own limit always comes first. A fast library's grade is a few minutes.
+timeout_sec = 13200
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 3600  # the reference labels of every graded cloud are made at build
+cpus = 8
+memory_mb = 65536
+storage_mb = 32768
+gpus = 1
+gpu_types = ["L40S"]
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ with its own
+# L40S, three at a time for each run. No submission is the result of the run (final = "none"): every
+# grade is kept, and the agent sees report.txt. reward.json holds valid, the gates and every axis's
+# seconds, mpts_per_second and peak_gb, but no public or private score.
+#
+# The CPU work a grade times is float32 distance tests, sorting and union-find on integers: no bf16
+# arithmetic, and nothing that needs AVX-512. So cpu_flags pins the kind of CPU the agent's own
+# machine has (AMD family 25 model 1: AVX2 with VAES, no AVX-512, which the leading `!` refuses),
+# and what the agent times on its CPU is what a grade times. A grade also compiles the library on
+# its own host, so a build tuned to the machine it is built on is graded as the build the agent
+# tested. The other kind of L40S host (Intel with avx512_bf16) is refused.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "none"
+agent_submits = true
+max_parallel = 3
+shown_file = "report.txt"
+cpu_flags = ["vaes", "!avx512f"]  # one kind of grading CPU, any region

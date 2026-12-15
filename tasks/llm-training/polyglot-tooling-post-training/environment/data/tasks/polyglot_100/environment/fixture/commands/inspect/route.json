@@ -1,0 +1,10 @@
+{
+  "name": "route",
+  "owner": "inspect",
+  "summary": "Route a channel record",
+  "requires": [
+    "attach",
+    "export"
+  ],
+  "enabled": true
+}

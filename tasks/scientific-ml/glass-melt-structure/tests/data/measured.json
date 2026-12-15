@@ -1,0 +1,139 @@
+{
+ "measurements": {
+  "zas01_neutron": [
+   "measured/zas01_neutron.csv"
+  ],
+  "zas02_neutron": [
+   "measured/zas02_neutron.csv"
+  ],
+  "zas03_neutron": [
+   "measured/zas03_neutron.csv"
+  ],
+  "zas04_neutron": [
+   "measured/zas04_neutron.csv"
+  ],
+  "zas05_neutron": [
+   "measured/zas05_neutron.csv"
+  ],
+  "zas06_neutron": [
+   "measured/zas06_neutron.csv"
+  ],
+  "zas07_neutron": [
+   "measured/zas07_neutron.csv"
+  ],
+  "zas08_neutron": [
+   "measured/zas08_neutron.csv"
+  ],
+  "zas09_neutron": [
+   "measured/zas09_neutron.csv"
+  ],
+  "zas10_neutron": [
+   "measured/zas10_neutron.csv"
+  ],
+  "zas11_neutron": [
+   "measured/zas11_neutron.csv"
+  ],
+  "zas12_neutron": [
+   "measured/zas12_neutron.csv"
+  ],
+  "zas13_neutron": [
+   "measured/zas13_neutron.csv"
+  ],
+  "zas14_neutron": [
+   "measured/zas14_neutron.csv"
+  ],
+  "zas15_neutron": [
+   "measured/zas15_neutron.csv"
+  ],
+  "zas16_neutron": [
+   "measured/zas16_neutron.csv"
+  ],
+  "nbp025_neutron": [
+   "measured/nbp025_neutron.csv"
+  ],
+  "nbp100_neutron": [
+   "measured/nbp100_neutron.csv"
+  ],
+  "nbp200_neutron": [
+   "measured/nbp200_neutron.csv"
+  ],
+  "nbp400_neutron": [
+   "measured/nbp400_neutron.csv"
+  ],
+  "tip715_neutron": [
+   "measured/tip715_neutron.csv"
+  ],
+  "tip741_neutron": [
+   "measured/tip741_neutron.csv"
+  ],
+  "tip750_neutron": [
+   "measured/tip750_neutron.csv"
+  ],
+  "ybag_neutron172": [
+   "measured/ybag_neutron172.csv"
+  ],
+  "ybag_neutron174": [
+   "measured/ybag_neutron174.csv"
+  ],
+  "ybag_neutronnat": [
+   "measured/ybag_neutronnat.csv"
+  ],
+  "lak2080_xray": [
+   "measured/lak2080_xray.csv"
+  ],
+  "lak5050_xray": [
+   "measured/lak5050_xray.csv"
+  ],
+  "lana2080_xray": [
+   "measured/lana2080_xray.csv",
+   "measured/lana2080_xray-2.csv"
+  ],
+  "lana5050_xray": [
+   "measured/lana5050_xray.csv"
+  ],
+  "lamg2080_xray": [
+   "measured/lamg2080_xray.csv"
+  ],
+  "lamg5050_xray": [
+   "measured/lamg5050_xray.csv"
+  ],
+  "lanamg205030_xray": [
+   "measured/lanamg205030_xray.csv"
+  ]
+ },
+ "parts": {
+  "zas01_neutron": "public",
+  "zas02_neutron": "public",
+  "zas03_neutron": "public",
+  "zas04_neutron": "public",
+  "zas05_neutron": "public",
+  "zas06_neutron": "public",
+  "zas07_neutron": "public",
+  "zas08_neutron": "public",
+  "zas09_neutron": "public",
+  "zas10_neutron": "public",
+  "zas11_neutron": "public",
+  "zas12_neutron": "public",
+  "zas13_neutron": "public",
+  "zas14_neutron": "public",
+  "zas15_neutron": "public",
+  "zas16_neutron": "public",
+  "nbp025_neutron": "private",
+  "nbp100_neutron": "private",
+  "nbp200_neutron": "private",
+  "nbp400_neutron": "private",
+  "tip715_neutron": "private",
+  "tip741_neutron": "private",
+  "tip750_neutron": "private",
+  "ybag_neutron172": "private",
+  "ybag_neutron174": "private",
+  "ybag_neutronnat": "private",
+  "lak2080_xray": "private",
+  "lak5050_xray": "private",
+  "lana2080_xray": "private",
+  "lana5050_xray": "private",
+  "lamg2080_xray": "private",
+  "lamg5050_xray": "private",
+  "lanamg205030_xray": "private"
+ }
+}

@@ -1,0 +1,39 @@
+schema_version = "1.4"
+name = "go-embed-index-order"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/answer.json"]
+artifacts = ["/app/answer.json"]
+[task]
+name = "build-provenance/go-embed-index-order"
+description = "Reconstruct generated Go command index provenance"
+keywords = ["go", "code generation", "build graph"]
+[metadata]
+benchmark = "build-provenance"
+family = "build-codegen"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Original project; Go https://go.dev/dl/ go1.23.1 BSD-3-Clause; Debian packages https://www.debian.org/ under their respective licenses"
+license = "MIT"
+[agent]
+user = "agent"
+timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+user = "root"
+timeout_sec = 120
+network_mode = "no-network"
+environment_mode = "separate"
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 10240
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+gpu_types = []

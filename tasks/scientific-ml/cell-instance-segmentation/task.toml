@@ -1,0 +1,58 @@
+schema_version = "1.4"
+
+# What `submit` sends: the results folder, where the agent writes predictions.csv. The rest of /app
+# (the agent's code, models and caches) stays on its machine.
+artifacts = [{ source = "/app/results/" }]
+
+[task]
+name = "cell-instance-segmentation"
+description = "Instance segmentation of cells across five kinds of light-microscopy images, scored by mean average precision on held-out test images with a public and a private part."
+keywords = ["instance-segmentation", "microscopy"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "mean average precision of instance matches over IoU thresholds 0.5 to 0.95, on the public and the private test images"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 131072
+storage_mb = 65536
+gpus = 1
+gpu_types = ["L40S"]
+
+[verifier]
+timeout_sec = 600        # a grade takes under a minute
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+
+# arx only (Harbor ignores it): every grade runs on Modal, in a fresh container of tests/ with 2 CPUs
+# and 4 GB, three at a time for each run. The held-out masks stay in that image and never reach the
+# agent's container. A grade is not timed, so no kind of CPU is pinned. The agent sees its public
+# score and report.txt. The result of the run is the private score of the submission the agent
+# chooses with `choose`, or of the one with the best public score if it never chooses.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+agent_submits = true
+max_parallel = 3
+shown_file = "report.txt"

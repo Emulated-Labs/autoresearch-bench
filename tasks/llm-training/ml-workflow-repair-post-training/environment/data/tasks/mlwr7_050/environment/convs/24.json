@@ -1,0 +1,137 @@
+{
+  "turns": [
+    {
+      "user": "Use a limit of 2 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 2
+        }
+      ],
+      "assistant": [
+        {
+          "text": "zero Ⅳ symbols",
+          "regenerated": true
+        },
+        {
+          "text": "café and moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Replace the current rule with the lowercase rule. Use a limit of 2 words.",
+      "directives": [
+        {
+          "op": "replace",
+          "type": "lowercase"
+        },
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 2
+        }
+      ],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": true
+        },
+        {
+          "text": "İstanbul",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "one two three four five six seven",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Stop applying the rule forbidding decimal digits.",
+      "directives": [
+        {
+          "op": "revoke",
+          "type": "no_digits"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "lowercase only",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use a limit of 4 words.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "max_words",
+          "value": 4
+        }
+      ],
+      "assistant": [
+        {
+          "text": "quiet ٣ apples",
+          "regenerated": true
+        },
+        {
+          "text": "the amber light",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Use the lowercase rule. Use the required word orbit.",
+      "directives": [
+        {
+          "op": "add",
+          "type": "lowercase"
+        },
+        {
+          "op": "add",
+          "type": "keyword",
+          "value": "orbit"
+        }
+      ],
+      "assistant": [
+        {
+          "text": "the amber light",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "café, then moss",
+          "regenerated": false
+        }
+      ]
+    },
+    {
+      "user": "Please continue.",
+      "directives": [],
+      "assistant": [
+        {
+          "text": "No digits here",
+          "regenerated": true
+        },
+        {
+          "text": "the amber light",
+          "regenerated": false
+        }
+      ]
+    }
+  ]
+}

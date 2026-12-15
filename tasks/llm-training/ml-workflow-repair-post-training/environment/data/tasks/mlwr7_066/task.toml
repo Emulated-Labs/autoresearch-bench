@@ -1,0 +1,41 @@
+reward_type = "bounded_continuous"
+name = "ort-admission"
+submit_paths = ["/app/out/outcomes.csv"]
+version = "1.0"
+artifacts = ["/app/out/outcomes.csv"]
+
+[metadata]
+benchmark = "service-forensics"
+family = "model-serving"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source_url = "https://huggingface.co/optimum/distilbert-base-uncased-finetuned-sst-2-english"
+source_license = "Apache-2.0"
+software_sources = "ONNX Runtime 1.20.1 (https://github.com/microsoft/onnxruntime, MIT); NumPy 1.26.4 (https://numpy.org, BSD-3-Clause); FastAPI 0.115.6 (https://fastapi.tiangolo.com, MIT); synthetic request data (MIT)"
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048

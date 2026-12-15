@@ -1,0 +1,1 @@
+{"fixture_sha256": "35e3d460c0c7c85ce30d8673754d15d52a9b4db3ba74641ec32046a83e782f97", "producer": ["golang.org/x/tools/cmd/stringer", "-type=State", "-output=state_string.go"], "runtime_modules": ["github.com/google/uuid@v1.6.0"], "tool_modules": ["golang.org/x/mod@v0.21.0", "golang.org/x/sync@v0.8.0", "golang.org/x/tools@v0.26.0"]}

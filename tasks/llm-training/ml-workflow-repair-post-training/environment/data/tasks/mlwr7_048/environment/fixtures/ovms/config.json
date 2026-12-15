@@ -1,0 +1,37 @@
+{
+  "model_config_list": [
+    {
+      "config": {
+        "name": "atlas",
+        "base_path": "/app/ovms/models/atlas",
+        "nireq": 2,
+        "plugin_config": {
+          "NUM_STREAMS": "1"
+        },
+        "shape": "auto"
+      }
+    },
+    {
+      "config": {
+        "name": "boreal",
+        "base_path": "/app/ovms/models/boreal",
+        "nireq": 2,
+        "plugin_config": {
+          "NUM_STREAMS": "1"
+        },
+        "shape": "(1,3,3:7,4:8)"
+      }
+    },
+    {
+      "config": {
+        "name": "cinder",
+        "base_path": "/app/ovms/models/cinder",
+        "nireq": 2,
+        "plugin_config": {
+          "NUM_STREAMS": "1"
+        },
+        "batch_size": "auto"
+      }
+    }
+  ]
+}

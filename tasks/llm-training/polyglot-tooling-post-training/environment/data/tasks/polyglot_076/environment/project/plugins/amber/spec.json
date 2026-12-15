@@ -1,0 +1,5 @@
+{
+  "command": "status",
+  "description": "Show runtime status",
+  "version": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "close",
+  "owner": "bridge",
+  "summary": "Close a channel record",
+  "requires": [
+    "audit",
+    "attach"
+  ],
+  "enabled": true
+}

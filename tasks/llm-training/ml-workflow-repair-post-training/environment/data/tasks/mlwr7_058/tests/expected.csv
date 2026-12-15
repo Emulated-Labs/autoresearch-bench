@@ -1,0 +1,6 @@
+service,slo,total,bad,budget,remaining
+embedding,availability,7217,23,7.217000,-15.783000
+embedding,latency,7218,62,18.045000,-43.955000
+gateway,availability,12801,27,6.400500,-20.599500
+gateway,latency,12805,43,64.025000,21.025000
+inference,availability,5584,21,0.558400,-20.441600

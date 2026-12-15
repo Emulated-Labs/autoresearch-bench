@@ -1,0 +1,59 @@
+schema_version = "1.4"
+
+# What `submit` sends: the results folder holding kappa.npy (50 MiB as float16 or 100 MiB as
+# float32). All training code, checkpoints, and cached simulations stay on the agent machine.
+artifacts = [{ source = "/app/results/" }]
+
+[task]
+name = "strong-lensing-convergence"
+description = "Infer the smoothed, log-compressed spatial dark-matter substructure convergence map kappa_sub(x, y) inside the lensing annulus for 1,600 held-out 128x128 strong gravitational lenses built from disjoint real COSMOS background and foreground galaxies with rare NFW subhalos, m=3,4 multipoles, and unknown elliptical PSFs."
+keywords = ["astrophysics", "cosmology", "dark-matter", "strong-lensing", "inverse-problems", "computer-vision", "tpu"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "coefficient of determination (R^2) over all scoring-annulus pixels (0.50 <= r <= 1.65 arcsec) of the smoothed log-compressed substructure convergence map y = log1p(kappa_s / 0.015), higher is better, on 800 public and 800 private held-out lenses"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # package install and COSMOS 23.5 archive download at build time only
+build_timeout_sec = 7200
+# Sized for a ct6e-standard-4t VM: libtpu compilation scratch and caches take tens of GiB of RAM,
+# and storage_mb sizes the GCE boot disk without enforcing a per-container write cap.
+cpus = 64
+memory_mb = 409600
+storage_mb = 262144
+
+[environment.tpu]
+type = "v6e"
+topology = "2x2"
+
+[verifier]
+timeout_sec = 600        # grades 1,600 masked 128x128 maps on CPU in about one second
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 1800
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+agent_submits = true
+max_parallel = 3
+shown_file = "report.txt"

@@ -1,0 +1,13 @@
+[package]
+name = "sdk-cli"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+json = []
+blocking = []
+tls = []
+
+[dependencies]
+runtime = { path = "../runtime", default-features = false }

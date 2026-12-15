@@ -1,0 +1,9 @@
+{
+  "peft_type": "PREFIX_TUNING",
+  "prefix_projection": true,
+  "inference_mode": false,
+  "token_dim": 192,
+  "num_layers": 30,
+  "encoder_hidden_size": 128,
+  "num_virtual_tokens": 12
+}

@@ -1,0 +1,9 @@
+{
+  "name": "polyglot-tooling-post-training",
+  "metric": "polyglot_tooling_pass_rate of the checkpoint, each item under three fixed seeds",
+  "higher_is_better": true,
+  "evaluate_timeout_sec": 12600,
+  "engine": {
+    "graphs": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "requires": [],
+  "inputs": [
+    "schema/core.yaml",
+    "schema/extensions.yaml"
+  ],
+  "outputs": [
+    "gen/descriptor.json",
+    "gen/names.go"
+  ]
+}

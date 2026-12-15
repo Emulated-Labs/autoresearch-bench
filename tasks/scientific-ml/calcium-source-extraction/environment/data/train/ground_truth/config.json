@@ -1,0 +1,8 @@
+{
+  "video": {
+    "height": 512,
+    "width": 512,
+    "fps": 15,
+    "um_per_px": 1.5
+  }
+}

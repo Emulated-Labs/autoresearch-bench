@@ -1,0 +1,9 @@
+[package]
+name = "device-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+device-model = { path = "../model" }
+device-transport = { path = "../transport" }
+device-sdk = { path = "../sdk" }

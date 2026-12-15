@@ -1,0 +1,16 @@
+{
+  "name": "@tracelit/example-web",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.tsx --bundle --outfile=dist/app.js"
+  },
+  "dependencies": {
+    "@tracelit/adapter-react": "workspace:^",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.21.5"
+  }
+}

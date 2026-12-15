@@ -1,0 +1,6 @@
+# CLI command 12
+query Command12($id: ID!) {
+  voyage(id: $id) {
+    ...VoyageFields
+  }
+}

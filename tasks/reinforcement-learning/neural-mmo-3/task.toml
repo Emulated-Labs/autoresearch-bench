@@ -1,0 +1,64 @@
+schema_version = "1.4"
+
+# What `submit` sends: the model folder, model.json and weights.bin (at most 16 MB together) in a
+# folder of at most 1 GB. The rest of /app (the agent's training code, runs and other checkpoints)
+# stays on its machine.
+artifacts = [{ source = "/app/model/" }]
+
+[task]
+name = "neural-mmo-3"
+description = "Train a recurrent policy from random weights that 64 players of Neural MMO 3 share, scored by how far each player gets in the weaker of its combat and profession levels, on a public and a private bank of unseen worlds."
+keywords = ["reinforcement-learning", "multi-agent", "neural-mmo", "pufferlib", "from-scratch"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "reinforcement-learning"
+budget_hours = 12
+metric = "mean over the three kinds of world of the mean episode score, where an episode's score is the mean over its 64 players of each one's best (min(combat level, profession level) - 1) / 39 in 4096 steps, on the public bank of 24 worlds and on the private bank of 48"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 16384
+storage_mb = 32768
+gpus = 1
+gpu_types = ["L40S"]
+
+[verifier]
+# grade.py ends the two evaluations as invalid when they reach 1800 s (EVALUATION_SECONDS), and the
+# time above that is for reading the policy and writing the report (README.md, "How long a grade takes").
+timeout_sec = 2400
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 8
+memory_mb = 8192         # a grade of the largest policy peaked at 179 MB (README.md)
+storage_mb = 4096
+gpus = 0
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/, on eight
+# CPUs and no GPU, three at a time for each run. The private bank stays in that image and never
+# reaches the agent's container. The agent sees its public score and report.txt. The result of the
+# run is the private score of the submission the agent chooses with `choose`, or of the one with the
+# best public score if it never chooses. No cpu_flags: the score
+# is not a time, and the time limit is far above what any policy the checks accept takes
+# (README.md).
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+agent_submits = true
+max_parallel = 3
+shown_file = "report.txt"

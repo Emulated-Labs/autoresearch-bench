@@ -1,0 +1,1 @@
+{"name":"device-consumer","version":"1.0.0","private":true,"dependencies":{"@ably/pubsub-device":"file:../archives/device.tgz"}}

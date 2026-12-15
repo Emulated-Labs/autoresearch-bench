@@ -1,0 +1,47 @@
+{
+  "order": [
+    "schema",
+    "generator",
+    "client"
+  ],
+  "inputs": [
+    {
+      "path": "packages/generator/generate.cjs",
+      "sha256": "a1d6e1955324d70d43534ded54f6128f5f1d665c4df0e44847547ffd87986c1a"
+    },
+    {
+      "path": "packages/schema/catalog.json",
+      "sha256": "35968af331a13cce4c612e32db98dddd9f07d5d9a9afab5a5c9fc146d24d0629"
+    },
+    {
+      "path": "packages/schema/common.json",
+      "sha256": "e80596c074fa5383bc8dc49b196145ad1f294cbd5503e5d2d7f596bfb21f90a8"
+    },
+    {
+      "path": "packages/schema/incident.json",
+      "sha256": "095694dee806d69ce74c1a6c547882fbb010026a10d0a499c2e30b316d7790c1"
+    },
+    {
+      "path": "packages/schema/service.json",
+      "sha256": "55232053af4d2558b7c8cfb212f5967a58fb366491b7d05de35ed0c33f368f49"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "packages/client/generated/client/common.ts",
+      "sha256": "b2c847604141e60da2f480ffa3a359272c7e682e55641d31d6e5889636f81375"
+    },
+    {
+      "path": "packages/client/generated/client/incident.ts",
+      "sha256": "08aca20949d232125c8bf7895d56440afd2b1abf9351a0f4ed209e440fa4fa8c"
+    },
+    {
+      "path": "packages/client/generated/client/index.ts",
+      "sha256": "07db0656acfa2e6add66b037c7ae852791d0b43afd1adf351b8531e12884b006"
+    },
+    {
+      "path": "packages/client/generated/client/service.ts",
+      "sha256": "eb2692491dbaf08a17537025d2065dabb632eb1b85375e62a980fdf22ba97bd7"
+    }
+  ]
+}

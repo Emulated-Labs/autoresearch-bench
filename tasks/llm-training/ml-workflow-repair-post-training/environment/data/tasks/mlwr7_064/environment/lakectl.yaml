@@ -1,0 +1,5 @@
+credentials:
+  access_key_id: AKIAJ5SYBD4KFCGIMNWQ
+  secret_access_key: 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
+server:
+  endpoint_url: http://127.0.0.1:8000

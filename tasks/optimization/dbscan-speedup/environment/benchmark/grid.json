@@ -1,0 +1,18 @@
+{
+  "grids": {
+    "in-run": [1000, 3000, 10000, 30000, 100000, 300000, 1000000, 3000000, 10000000],
+    "curve": [1000, 1500, 2000, 3000, 5000, 7000, 10000, 15000, 20000, 30000, 50000, 70000, 100000, 150000, 200000, 300000, 500000, 700000, 1000000, 1500000, 2000000, 3000000, 5000000, 7000000, 10000000]
+  },
+  "devices": ["cpu", "cuda"],
+  "families": ["uniform", "blobs", "dense_blobs", "worst_case"],
+  "timed_windows": 5,
+  "points_per_window": 1000000,
+  "max_calls_per_window": 200,
+  "determinism_repeats": 2,
+  "determinism_threads": [1, 2, 4],
+  "limit_base_seconds": 30,
+  "limit_per_point_seconds": 2e-05,
+  "limit_cap_seconds": 400,
+  "session_start_seconds": 180,
+  "slowest_mpts_per_second": 0.05
+}

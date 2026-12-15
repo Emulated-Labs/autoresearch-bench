@@ -1,0 +1,87 @@
+{
+  "order": [
+    "migrations/1_change.up.sql",
+    "migrations/2_change.up.sql",
+    "migrations/3_change.up.sql",
+    "migrations/4_change.up.sql",
+    "migrations/5_change.up.sql",
+    "migrations/6_change.up.sql",
+    "migrations/7_change.up.sql",
+    "migrations/8_change.up.sql",
+    "migrations/9_change.up.sql",
+    "migrations/10_change.up.sql",
+    "migrations/11_change.up.sql"
+  ],
+  "inputs": [
+    {
+      "path": "migrations/10_change.up.sql",
+      "sha256": "ec7b0a5b7684d1285a70dfda80bba0865eff63e1c770914d2abd40fd1678b141"
+    },
+    {
+      "path": "migrations/11_change.up.sql",
+      "sha256": "2a26c7a5e94f3ef79e8947ddc6b0e94544f5d90a8acf7891f4896906f2c5dc53"
+    },
+    {
+      "path": "migrations/1_change.up.sql",
+      "sha256": "ce6405006a70f9565f413f48791c1d89c43d27c94b9f436ff8a5a8dcb43d01c8"
+    },
+    {
+      "path": "migrations/2_change.up.sql",
+      "sha256": "94be281e617ed32b691591395ca36f8e63fde81dfa088a92750b5c2bd792adcb"
+    },
+    {
+      "path": "migrations/3_change.up.sql",
+      "sha256": "93f17ea229a9fad137c6fadcec6f4e0b3d83e99a44dad7547c7e79235b591f82"
+    },
+    {
+      "path": "migrations/4_change.up.sql",
+      "sha256": "666439ff53ab4fb745685076db062824dff2e070d5db5a8312e5422345780c77"
+    },
+    {
+      "path": "migrations/5_change.up.sql",
+      "sha256": "08a083df403b44a6d7074f6a6b987ff1a5a64b9ab087c0a2e40fa8cd463173f5"
+    },
+    {
+      "path": "migrations/6_change.up.sql",
+      "sha256": "52b0cc23c28831722a00d615f4059a8f40ebb8822b903e119b3f4ff52862b6a4"
+    },
+    {
+      "path": "migrations/7_change.up.sql",
+      "sha256": "148981a4ad6d0c82eafb81deff949b11c81d3f7725c9c392be6d88e8ec398bd8"
+    },
+    {
+      "path": "migrations/8_change.up.sql",
+      "sha256": "74159669da5e11e1cc1788c3f57ebedf841a3a005541f8c5bd6e3bb736da76f7"
+    },
+    {
+      "path": "migrations/9_change.up.sql",
+      "sha256": "722b05d48838a0525b9d2524b0a2797e68a5f9e9af06f687ceadcaae755ceea3"
+    },
+    {
+      "path": "queries/catalog.sql",
+      "sha256": "f9c40ee019c00535724c1d68365d896967766812dd608b49df3506066e6452ac"
+    },
+    {
+      "path": "queries/fines.sql",
+      "sha256": "c6b308d2a50e3d5935bd0c1f86b920d00115ff821813017be0d6277ae1f7faba"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "internal/db/catalog.sql.go",
+      "sha256": "3ec1af587092f72c44619f1c28822023235bcc23ce393f522a179e1d0c0d04c6"
+    },
+    {
+      "path": "internal/db/db.go",
+      "sha256": "038e288ecc0ad0115fa52da9876e1cd3ad1c5d66bc34b531fd4c6df1f3d36530"
+    },
+    {
+      "path": "internal/db/fines.sql.go",
+      "sha256": "9a521666f8379f35f2f3d663e5c48568c6f142ba5a07c3b87429ad549c7bce83"
+    },
+    {
+      "path": "internal/db/models.go",
+      "sha256": "928839f423b3b2cab4aa3933e1d6d7baee4d8bb52e7b8229b4fe70401e52565d"
+    }
+  ]
+}

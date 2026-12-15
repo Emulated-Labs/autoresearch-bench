@@ -1,0 +1,17 @@
+{
+  "name": "@relay/plugin-cron",
+  "version": "1.1.1",
+  "description": "Relay workflow plugin-cron",
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "x-owner": "integrations",
+  "dependencies": {
+    "@relay/engine": "workspace:^"
+  },
+  "peerDependencies": {
+    "@relay/sdk": "workspace:*"
+  }
+}

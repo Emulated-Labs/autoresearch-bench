@@ -1,0 +1,220 @@
+{
+  "packages": [
+    {
+      "name": "@relay/cli",
+      "version": "3.1.0"
+    },
+    {
+      "name": "@relay/client",
+      "version": "1.8.0"
+    },
+    {
+      "name": "@relay/engine",
+      "version": "2.3.1"
+    },
+    {
+      "name": "@relay/plugin-cron",
+      "version": "1.1.1"
+    },
+    {
+      "name": "@relay/plugin-http",
+      "version": "1.1.0"
+    },
+    {
+      "name": "@relay/plugin-mail",
+      "version": "1.1.2"
+    },
+    {
+      "name": "@relay/plugin-shell",
+      "version": "1.1.4"
+    },
+    {
+      "name": "@relay/plugin-sql",
+      "version": "1.1.3"
+    },
+    {
+      "name": "@relay/plugin-webhook",
+      "version": "1.1.5"
+    },
+    {
+      "name": "@relay/release",
+      "version": "1.2.0"
+    },
+    {
+      "name": "@relay/sdk",
+      "version": "2.2.0"
+    },
+    {
+      "name": "@relay/shared",
+      "version": "1.4.2"
+    },
+    {
+      "name": "@relay/ui",
+      "version": "1.6.3"
+    }
+  ],
+  "ownership": {
+    "@relay/cli": "experience",
+    "@relay/client": "integrations",
+    "@relay/engine": "runtime",
+    "@relay/plugin-cron": "integrations",
+    "@relay/plugin-http": "integrations",
+    "@relay/plugin-mail": "integrations",
+    "@relay/plugin-shell": "integrations",
+    "@relay/plugin-sql": "integrations",
+    "@relay/plugin-webhook": "integrations",
+    "@relay/release": "platform",
+    "@relay/sdk": "runtime",
+    "@relay/shared": "platform",
+    "@relay/ui": "experience"
+  },
+  "public_edges": [
+    {
+      "from": "@relay/cli",
+      "to": "@relay/client",
+      "kind": "dependencies",
+      "range": "^1.8.0"
+    },
+    {
+      "from": "@relay/cli",
+      "to": "@relay/engine",
+      "kind": "dependencies",
+      "range": "^2.3.1"
+    },
+    {
+      "from": "@relay/cli",
+      "to": "@relay/sdk",
+      "kind": "dependencies",
+      "range": "^2.2.0"
+    },
+    {
+      "from": "@relay/client",
+      "to": "@relay/shared",
+      "kind": "dependencies",
+      "range": "^1.4.2"
+    },
+    {
+      "from": "@relay/engine",
+      "to": "@relay/shared",
+      "kind": "dependencies",
+      "range": "^1.4.2"
+    },
+    {
+      "from": "@relay/plugin-cron",
+      "to": "@relay/engine",
+      "kind": "dependencies",
+      "range": "^2.3.1"
+    },
+    {
+      "from": "@relay/plugin-cron",
+      "to": "@relay/sdk",
+      "kind": "peerDependencies",
+      "range": "^2.2.0"
+    },
+    {
+      "from": "@relay/plugin-http",
+      "to": "@relay/client",
+      "kind": "dependencies",
+      "range": "^1.8.0"
+    },
+    {
+      "from": "@relay/plugin-http",
+      "to": "@relay/sdk",
+      "kind": "peerDependencies",
+      "range": "^2.2.0"
+    },
+    {
+      "from": "@relay/plugin-mail",
+      "to": "@relay/client",
+      "kind": "dependencies",
+      "range": "^1.8.0"
+    },
+    {
+      "from": "@relay/plugin-mail",
+      "to": "@relay/sdk",
+      "kind": "peerDependencies",
+      "range": "^2.2.0"
+    },
+    {
+      "from": "@relay/plugin-shell",
+      "to": "@relay/sdk",
+      "kind": "peerDependencies",
+      "range": "^2.2.0"
+    },
+    {
+      "from": "@relay/plugin-shell",
+      "to": "@relay/shared",
+      "kind": "dependencies",
+      "range": "^1.4.2"
+    },
+    {
+      "from": "@relay/plugin-sql",
+      "to": "@relay/engine",
+      "kind": "dependencies",
+      "range": "^2.3.1"
+    },
+    {
+      "from": "@relay/plugin-sql",
+      "to": "@relay/sdk",
+      "kind": "peerDependencies",
+      "range": "^2.2.0"
+    },
+    {
+      "from": "@relay/plugin-webhook",
+      "to": "@relay/client",
+      "kind": "dependencies",
+      "range": "^1.8.0"
+    },
+    {
+      "from": "@relay/plugin-webhook",
+      "to": "@relay/sdk",
+      "kind": "peerDependencies",
+      "range": "^2.2.0"
+    },
+    {
+      "from": "@relay/release",
+      "to": "@relay/shared",
+      "kind": "dependencies",
+      "range": "^1.4.2"
+    },
+    {
+      "from": "@relay/sdk",
+      "to": "@relay/engine",
+      "kind": "dependencies",
+      "range": "^2.3.1"
+    },
+    {
+      "from": "@relay/sdk",
+      "to": "@relay/shared",
+      "kind": "dependencies",
+      "range": "^1.4.2"
+    },
+    {
+      "from": "@relay/ui",
+      "to": "@relay/client",
+      "kind": "dependencies",
+      "range": "^1.8.0"
+    },
+    {
+      "from": "@relay/ui",
+      "to": "@relay/shared",
+      "kind": "dependencies",
+      "range": "^1.4.2"
+    }
+  ],
+  "build_order": [
+    "@relay/shared",
+    "@relay/client",
+    "@relay/engine",
+    "@relay/release",
+    "@relay/sdk",
+    "@relay/cli",
+    "@relay/plugin-cron",
+    "@relay/plugin-http",
+    "@relay/plugin-mail",
+    "@relay/plugin-shell",
+    "@relay/plugin-sql",
+    "@relay/plugin-webhook",
+    "@relay/ui"
+  ]
+}

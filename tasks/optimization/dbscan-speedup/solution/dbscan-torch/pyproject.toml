@@ -1,0 +1,44 @@
+[build-system]
+# The C++ extension is built against whatever torch is installed (no build
+# isolation on this task), so there is no separate build-time torch to pin.
+requires = ["setuptools>=61", "wheel", "torch>=2.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dbscan-torch"
+version = "0.2.0"
+description = "Grid-hashed 2D DBSCAN as a native PyTorch extension (CPU + CUDA)."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9"
+keywords = ["dbscan", "clustering", "pytorch", "cuda", "gpu"]
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.20",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: C++",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "scikit-learn"]
+bench = ["matplotlib", "scikit-learn"]
+
+[tool.setuptools.packages.find]
+include = ["dbscan_torch*"]
+
+[tool.setuptools.package-data]
+dbscan_torch = ["py.typed", "*.pyi"]

@@ -1,0 +1,243 @@
+{
+  "versions": [
+    "1",
+    "2",
+    "3"
+  ],
+  "layouts": {
+    "1": {
+      "Item": [
+        "id:string",
+        "namespace:string",
+        "page:integer",
+        "status:active|disabled",
+        "label:string?"
+      ]
+    },
+    "2": {
+      "Item": [
+        "id:string",
+        "namespace:Namespace",
+        "page:OffsetPage",
+        "status:active|disabled",
+        "label:string|null?"
+      ],
+      "Namespace": [
+        "tenant:string",
+        "name:string"
+      ],
+      "OffsetPage": [
+        "offset:integer",
+        "limit:integer"
+      ]
+    },
+    "3": {
+      "Item": [
+        "id:string",
+        "namespace:Namespace",
+        "page:CursorPage",
+        "status:active|disabled|retired",
+        "label:string|null?"
+      ],
+      "Namespace": [
+        "tenant:string",
+        "name:string"
+      ],
+      "CursorPage": [
+        "cursor:string",
+        "limit:integer"
+      ]
+    }
+  },
+  "cases": {
+    "case-00": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "55b51c99fcf530fa3cd63fb11d8136b1599b8643853113741bcd68766d21416a"
+    },
+    "case-01": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "a73ed49d22260835d4cee3c08c1296f0f01a547971200b811cec128af992cf66"
+    },
+    "case-02": {
+      "decision": "accept",
+      "version": "3",
+      "sha256": "168e8058a4c14bcf7bddc9cddff3dce18c2aa78bfc8ab57560ac6e3649122ebe"
+    },
+    "case-03": {
+      "decision": "reject"
+    },
+    "case-04": {
+      "decision": "accept",
+      "version": "2",
+      "sha256": "c1235faf17bf0f8cdc9168ee58b5e10b2eb9064ac08964b4a4f0f1b39c5f0130"
+    },
+    "case-05": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "21b7b07b3efe77bc4a500b63644106807433ee2db9b4392417ef4d07ccdd224d"
+    },
+    "case-06": {
+      "decision": "reject"
+    },
+    "case-07": {
+      "decision": "reject"
+    },
+    "case-08": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "9dfb1e9d4947f2420e9839023677475dd8fd211663797c20af39b7e07bea8026"
+    },
+    "case-09": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "c4e611b64f5b8412ec454a6c6496b4a117bf1dffe8ed45f9c6e6e53186940b10"
+    },
+    "case-10": {
+      "decision": "reject"
+    },
+    "case-11": {
+      "decision": "reject"
+    },
+    "case-12": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "ff9a5cbfa40aa7bf06d2a677803786afa2b63adecc5110ba2237b0ca0df5af44"
+    },
+    "case-13": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "86cd6e69843f2326a3eecdfb1eddb88cb9a5d68a7ba1090af98a667180682986"
+    },
+    "case-14": {
+      "decision": "accept",
+      "version": "3",
+      "sha256": "39c8697ff3e5af38ddc5ad1f06a03172e9513768010d9c3a9d4a5ec2b15afa4e"
+    },
+    "case-15": {
+      "decision": "reject"
+    },
+    "case-16": {
+      "decision": "accept",
+      "version": "2",
+      "sha256": "895506c40250ee826e942bbbf553b4efaec52713e9f94e45c37ca8b1124c56f7"
+    },
+    "case-17": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "bdfa1b9a9654e2bfd838d8ee74a4ec86df490f3fd75183fea0ef3ab66b718107"
+    },
+    "case-18": {
+      "decision": "reject"
+    },
+    "case-19": {
+      "decision": "reject"
+    },
+    "case-20": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "2bd468a30898115946fa797b4984a57a11980e235c9758706ce10b7ea3e98685"
+    },
+    "case-21": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "cd11be5f4ae6dbb38fe8c345dd1389303f8fa527f185d413f93c10bf795bca87"
+    },
+    "case-22": {
+      "decision": "reject"
+    },
+    "case-23": {
+      "decision": "reject"
+    },
+    "case-24": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "f14ae11536d0557cde95aa1648b962ab4222076a19aa5e136a6f5b5403b49ad5"
+    },
+    "case-25": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "e87b495ec8d98caa525a3087aad5471546ef1f8fea5a9bf7b6fee9ca643b0cd0"
+    },
+    "case-26": {
+      "decision": "accept",
+      "version": "3",
+      "sha256": "6c09b91e5126411705bcc479d9481b021e423e3904dac412a3be1284763644e6"
+    },
+    "case-27": {
+      "decision": "reject"
+    },
+    "case-28": {
+      "decision": "accept",
+      "version": "2",
+      "sha256": "07df856c0f8a087b26571250014d2e1ed5ddfa6971de647e6d1724f7e9fa0989"
+    },
+    "case-29": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "8c4203b52c61229f76d0ef252e5909934ac2493aa546b2b4e68599a5ad66398a"
+    },
+    "case-30": {
+      "decision": "reject"
+    },
+    "case-31": {
+      "decision": "reject"
+    },
+    "case-32": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "5fd5236dce65fa0ab8bc4e05c60babae50600dd1654bd0ce8ae2b74669c4a0d9"
+    },
+    "case-33": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "a8d3d7a01021624e36a6cc52d709e0e4801955bd63a5092b7c04b30c40ade3c8"
+    },
+    "case-34": {
+      "decision": "reject"
+    },
+    "case-35": {
+      "decision": "reject"
+    },
+    "case-36": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "8f00beee132e9e276ec54402fe7ff665e6725cdf3a6bf000285d3e453f1ed7f1"
+    },
+    "case-37": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "6cc02a5cc9b14aba64cfb7598c4d3a2abde73e38b05de4514e723b4c2e19c6d1"
+    },
+    "case-38": {
+      "decision": "accept",
+      "version": "3",
+      "sha256": "12f0705ff52f06d54e7b765407101fd5dfdeb900332cd09b40395ebccbbdc2ab"
+    },
+    "case-39": {
+      "decision": "reject"
+    },
+    "case-40": {
+      "decision": "accept",
+      "version": "2",
+      "sha256": "d8e0e561067c011ad0cb6f5714d7a5f41ef76773a25c0a9b72a31b05442d5a0b"
+    },
+    "case-41": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "b752029b5811a7588131482d80f8a04c995af2c73bf9a34f239e301a676d695a"
+    },
+    "case-42": {
+      "decision": "reject"
+    },
+    "case-43": {
+      "decision": "reject"
+    },
+    "case-44": {
+      "decision": "accept",
+      "version": "1",
+      "sha256": "987ba630df2d980e6237ffa6bcf74f02647c22143fbb9747dacc46cf7cdab221"
+    }
+  }
+}

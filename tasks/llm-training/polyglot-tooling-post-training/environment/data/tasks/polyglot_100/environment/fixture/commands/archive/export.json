@@ -1,0 +1,10 @@
+{
+  "name": "export",
+  "owner": "archive",
+  "summary": "Export a channel record",
+  "requires": [
+    "describe",
+    "drain"
+  ],
+  "enabled": true
+}

@@ -1,0 +1,20 @@
+{
+  "benchmark": "math_competition",
+  "version": "1",
+  "settings": {
+    "max_new_tokens": 2048,
+    "system_prompt": null,
+    "stop": [
+      "<turn|>",
+      "<|turn>",
+      "<|tool_response>"
+    ],
+    "thinking": false
+  },
+  "metric": {
+    "name": "math_accuracy",
+    "direction": "higher_is_better",
+    "definition": "the share of items whose final answer is equivalent to the gold answer, where the final answer is the content of the last \\boxed{...} or \\fbox{...} in the output or, when the output boxes nothing, whichever of the last delimited mathematics and the last number it finishes with, and equivalence is the normalisation of the official MATH grader followed by a comparison by the kind of the gold answer: by value where it is a plain number, which only a plain number meets, entry by entry for a matrix, as text for an answer written as text, part by part for a pair, an interval, a list or a union, a symbolic comparison for any other expression the scorer can read, and the normalised spelling alone for the rest. An equivalent answer in another spelling than the gold's that the problem itself writes, with or without one enclosing pair of brackets, is the question restated, and does not count. Every item carries the same weight. On the scored set this is the accuracy on 500 Level 5 problems of the MATH test set that are not in MATH-500. The subject and level breakdowns are reporting views and carry no weight."
+  },
+  "notes": "These are the benchmark's general settings. A model file's decode block is applied on top of them: its floor on new tokens replaces the cap when it is larger, its thinking setting turns the thinking stage on, and its end-of-turn markers are added after the stop strings here. An output that is cut off at the cap is scored like any other, on the text it reached: under a thinking stage, one that is cut off before its thinking closes has no answer to read. The stop strings name turn markers and a tool-response marker as text, so that the decode ends where the model's turn ends whatever the submitted checkpoint's generation config says. Without them a checkpoint fine-tuned through the template and saved with a base model's generation config, which ends only at end-of-text, would run on past its own turn to the token cap."
+}

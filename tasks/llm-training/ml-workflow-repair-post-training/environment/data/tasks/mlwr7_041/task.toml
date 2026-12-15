@@ -1,0 +1,36 @@
+name = "reward-checkpoint-selection"
+submit_paths = ["/app/out/eval.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/eval.json"]
+[metadata]
+benchmark = "training-trace-forensics"
+family = "training-forensics"
+score_direction = "higher_is_better"
+score_minimum = 0.0
+score_maximum = 1.0
+reference_reward = 1.0
+reference_tolerance = 0.0
+source = "https://huggingface.co/HuggingFaceTB/SmolLM2-135M/tree/93efa2f097d58c2a74874c7e644dbc9b0cee75a2; https://github.com/huggingface/trl/tree/v0.12.2; https://github.com/huggingface/transformers/tree/v4.46.3"
+source_license = "Apache-2.0"
+data_license = "MIT"
+data_source = "Original synthetic text and derived rewards, created for this task"
+software = "PyTorch 2.5.1: https://github.com/pytorch/pytorch/tree/v2.5.1 (BSD-3-Clause); Datasets 3.1.0: https://github.com/huggingface/datasets/tree/3.1.0 (Apache-2.0); Accelerate 1.1.1: https://github.com/huggingface/accelerate/tree/v1.1.1 (Apache-2.0); Python base: https://hub.docker.com/_/python (PSF-2.0); Debian packages: https://www.debian.org/ (various free licenses)"
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+[agent]
+timeout_sec = 1800
+network_mode = "no-network"
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"

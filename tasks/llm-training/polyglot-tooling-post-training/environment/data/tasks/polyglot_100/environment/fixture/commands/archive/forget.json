@@ -1,0 +1,11 @@
+{
+  "name": "forget",
+  "owner": "archive",
+  "summary": "Forget a channel record",
+  "requires": [
+    "describe",
+    "attach",
+    "drain"
+  ],
+  "enabled": true
+}

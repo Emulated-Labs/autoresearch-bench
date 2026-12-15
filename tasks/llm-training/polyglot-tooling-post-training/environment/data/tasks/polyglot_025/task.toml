@@ -1,0 +1,42 @@
+name = "catalog-split"
+submit_paths = ["/app/answer.json"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/answer.json"]
+
+[metadata]
+benchmark = "workspace-dependency-forensics"
+family = "dependency-lockfile"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://github.com/pnpm/pnpm"
+source_license = "MIT"
+data_license = "MIT"
+sources = ["https://nodejs.org/ (Node.js 20, MIT)", "https://github.com/pnpm/pnpm (9.15.9, MIT)", "https://github.com/bufbuild/protobuf-es (1.10.0 and 1.10.1, Apache-2.0)", "https://github.com/tj/commander.js (12.1.0, MIT)", "https://github.com/primus/eventemitter3 (5.0.1, MIT)", "https://github.com/eemeli/yaml (2.7.0, ISC)", "https://github.com/colinhacks/zod (3.24.2, MIT)"]
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 60
+reward_type = "bounded_continuous"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048

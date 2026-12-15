@@ -1,0 +1,1 @@
+{"binseg": {"mean_covering": "0.4673", "mean_f1": "0.3627"}, "pelt_high": {"mean_covering": "0.4379", "mean_f1": "0.3073"}, "pelt_low": {"mean_covering": "0.4307", "mean_f1": "0.3937"}}

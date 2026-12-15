@@ -1,0 +1,23 @@
+{
+ "system": "binary titanium phosphate glasses (TiO2)x(P2O5)1-x",
+ "glasses": {
+  "0750": {"x_TiO2": 0.750, "atomic_fractions": {"Ti": 0.1875, "P": 0.1250, "O": 0.6875}, "mass_density_g_cm3": 3.029, "number_density_per_A3": 0.0765},
+  "0741": {"x_TiO2": 0.741, "atomic_fractions": {"Ti": 0.1836, "P": 0.1283, "O": 0.6881}, "mass_density_g_cm3": 3.024, "number_density_per_A3": 0.0766},
+  "0715": {"x_TiO2": 0.715, "atomic_fractions": {"Ti": 0.1727, "P": 0.1377, "O": 0.6896}, "mass_density_g_cm3": 2.974, "number_density_per_A3": 0.0760}
+ },
+ "preparation": "each glass was melted at 1648 K for 30 min and quenched to room temperature by pouring the melt onto a steel plate and pressing it with a second plate",
+ "measurement_temperature_K": 298,
+ "measurements": "for each glass, one neutron diffraction and one high-energy X-ray diffraction measurement of the total structure factor",
+ "neutron_coherent_scattering_lengths_fm": {"Ti": -3.438, "P": 5.13, "O": 5.803},
+ "xray_form_factor": {
+  "definition": "neutral-atom f(k) = sum_{i=1..4} a_i exp(-b_i (k/(4 pi))^2) + c, k in 1/A",
+  "coefficients_a1_b1_a2_b2_a3_b3_a4_b4_c": {
+   "Ti": [9.7595, 7.8508, 7.3558, 0.5, 1.6991, 35.6338, 1.9021, 116.105, 1.2807],
+   "P": [6.4345, 1.9067, 4.1791, 27.157, 1.78, 0.526, 1.4908, 68.1645, 1.1149],
+   "O": [3.0485, 13.2771, 2.2868, 5.7011, 1.5463, 0.3239, 0.8670, 32.9089, 0.2508]
+  }
+ },
+ "structure_factor_convention": "Faber-Ziman total structure factor S(k) = 1 + sum_{i,j} c_i c_j w_i w_j [S_ij(k) - 1] / (sum_i c_i w_i)^2, summed over all ordered pairs (i, j), with S_ij(k) = 1 + 4 pi rho_0 integral r^2 [g_ij(r) - 1] sin(k r)/(k r) dr, rho_0 the total number density and g_ij the partial pair distribution functions; w_i is the coherent scattering length b_i for neutrons and the form factor f_i(k) for X-rays",
+ "output_grid_k_per_A": {"start": 0.50, "stop": 20.00, "step": 0.01},
+ "output_columns": ["k", "S_N_0750", "S_X_0750", "S_N_0741", "S_X_0741", "S_N_0715", "S_X_0715"]
+}

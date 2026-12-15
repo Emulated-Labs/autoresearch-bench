@@ -1,0 +1,7 @@
+{
+  "name": "audit",
+  "owner": "bridge",
+  "summary": "Obsolete descriptor",
+  "requires": [],
+  "enabled": false
+}

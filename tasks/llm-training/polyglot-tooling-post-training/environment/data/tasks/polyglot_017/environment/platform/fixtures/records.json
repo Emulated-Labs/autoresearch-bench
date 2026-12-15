@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "case-00",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-0",
+      "namespace": "public/item-0",
+      "page": 0,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-01",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-1",
+      "namespace": {
+        "tenant": "Tenant-1",
+        "name": "item/1"
+      },
+      "page": {
+        "offset": 13,
+        "limit": 2
+      },
+      "status": "disabled",
+      "label": "label 1 café"
+    }
+  },
+  {
+    "id": "case-02",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-2",
+      "namespace": {
+        "tenant": "Tenant-2",
+        "name": "item/2"
+      },
+      "page": {
+        "cursor": "o:26"
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-03",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-3",
+      "namespace": "acme/部門/alpha",
+      "page": 39,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-04",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-4",
+      "namespace": {
+        "tenant": "Tenant-4",
+        "name": "item/4"
+      },
+      "page": {
+        "offset": 52
+      },
+      "status": "disabled",
+      "label": "label 4 café"
+    }
+  },
+  {
+    "id": "case-05",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-5",
+      "namespace": {
+        "name": "service/5"
+      },
+      "page": {
+        "cursor": "o:65",
+        "limit": 6
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-06",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-6",
+      "namespace": "public/item-6",
+      "page": 78,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-07",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-7",
+      "namespace": {
+        "tenant": "Tenant-0",
+        "name": "item/7"
+      },
+      "page": {
+        "offset": 91,
+        "limit": 8
+      },
+      "status": "disabled",
+      "label": "label 7 café"
+    }
+  },
+  {
+    "id": "case-08",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-8",
+      "namespace": {
+        "tenant": "Tenant-1",
+        "name": "item/8"
+      },
+      "page": {
+        "cursor": "o:104"
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-09",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-9",
+      "namespace": "acme/部門/alpha",
+      "page": 117,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-10",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-10",
+      "namespace": {
+        "name": "service/10"
+      },
+      "page": {
+        "offset": 130
+      },
+      "status": "disabled",
+      "label": "label 10 café"
+    }
+  },
+  {
+    "id": "case-11",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-11",
+      "namespace": {
+        "tenant": "Tenant-4",
+        "name": "item/11"
+      },
+      "page": {
+        "cursor": "o:143",
+        "limit": 12
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-12",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-12",
+      "namespace": "public/item-12",
+      "page": 156,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-13",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-13",
+      "namespace": {
+        "tenant": "Tenant-6",
+        "name": "item/13"
+      },
+      "page": {
+        "offset": 169,
+        "limit": 14
+      },
+      "status": "disabled",
+      "label": "label 13 café"
+    }
+  },
+  {
+    "id": "case-14",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-14",
+      "namespace": {
+        "tenant": "Tenant-0",
+        "name": "item/14"
+      },
+      "page": {
+        "cursor": "opaque:14"
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-15",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-15",
+      "namespace": "acme/部門/alpha",
+      "page": 195,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-16",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-16",
+      "namespace": {
+        "tenant": "Tenant-2",
+        "name": "item/16"
+      },
+      "page": {
+        "offset": 208
+      },
+      "status": "disabled",
+      "label": "label 16 café"
+    }
+  },
+  {
+    "id": "case-17",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-17",
+      "namespace": {
+        "tenant": "Tenant-3",
+        "name": "item/17"
+      },
+      "page": {
+        "cursor": "o:221",
+        "limit": 18
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-18",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-18",
+      "namespace": "public/item-18",
+      "page": 234,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-19",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-19",
+      "namespace": {
+        "tenant": "Tenant-5",
+        "name": "item/19"
+      },
+      "page": {
+        "offset": 247,
+        "limit": 20
+      },
+      "status": "disabled",
+      "label": "label 19 café"
+    }
+  },
+  {
+    "id": "case-20",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-20",
+      "namespace": {
+        "name": "service/20"
+      },
+      "page": {
+        "cursor": "o:260"
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-21",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-21",
+      "namespace": "acme/部門/alpha",
+      "page": 273,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-22",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-22",
+      "namespace": {
+        "tenant": "Tenant-1",
+        "name": "item/22"
+      },
+      "page": {
+        "offset": 286
+      },
+      "status": "disabled",
+      "label": "label 22 café"
+    }
+  },
+  {
+    "id": "case-23",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-23",
+      "namespace": {
+        "tenant": "Tenant-2",
+        "name": "item/23"
+      },
+      "page": {
+        "cursor": "o:299",
+        "limit": 24
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-24",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-24",
+      "namespace": "public/item-24",
+      "page": 312,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-25",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-25",
+      "namespace": {
+        "name": "service/25"
+      },
+      "page": {
+        "offset": 325,
+        "limit": 26
+      },
+      "status": "disabled",
+      "label": "label 25 café"
+    }
+  },
+  {
+    "id": "case-26",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-26",
+      "namespace": {
+        "tenant": "Tenant-5",
+        "name": "item/26"
+      },
+      "page": {
+        "cursor": "o:338"
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-27",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-27",
+      "namespace": "acme/部門/alpha",
+      "page": 351,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-28",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-28",
+      "namespace": {
+        "tenant": "Tenant-0",
+        "name": "item/28"
+      },
+      "page": {
+        "offset": 364
+      },
+      "status": "disabled",
+      "label": "label 28 café"
+    }
+  },
+  {
+    "id": "case-29",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-29",
+      "namespace": {
+        "tenant": "Tenant-1",
+        "name": "item/29"
+      },
+      "page": {
+        "cursor": "o:377",
+        "limit": 30
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-30",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-30",
+      "namespace": "public/item-30",
+      "page": 390,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-31",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-31",
+      "namespace": {
+        "tenant": "Tenant-3",
+        "name": "item/31"
+      },
+      "page": {
+        "offset": 403,
+        "limit": 32
+      },
+      "status": "disabled",
+      "label": "label 31 café"
+    }
+  },
+  {
+    "id": "case-32",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-32",
+      "namespace": {
+        "tenant": "Tenant-4",
+        "name": "item/32"
+      },
+      "page": {
+        "cursor": "o:416"
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-33",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-33",
+      "namespace": "acme/部門/alpha",
+      "page": 429,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-34",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-34",
+      "namespace": {
+        "tenant": "Tenant-6",
+        "name": "item/34"
+      },
+      "page": {
+        "offset": 442
+      },
+      "status": "disabled",
+      "label": "label 34 café"
+    }
+  },
+  {
+    "id": "case-35",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": [
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-35",
+      "namespace": {
+        "name": "service/35"
+      },
+      "page": {
+        "cursor": "opaque:35",
+        "limit": 36
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-36",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-36",
+      "namespace": "public/item-36",
+      "page": 468,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-37",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-37",
+      "namespace": {
+        "tenant": "Tenant-2",
+        "name": "item/37"
+      },
+      "page": {
+        "offset": 481,
+        "limit": 38
+      },
+      "status": "disabled",
+      "label": "label 37 café"
+    }
+  },
+  {
+    "id": "case-38",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "item": {
+      "id": "resource-38",
+      "namespace": {
+        "tenant": "Tenant-3",
+        "name": "item/38"
+      },
+      "page": {
+        "cursor": "o:494"
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-39",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-39",
+      "namespace": "acme/部門/alpha",
+      "page": 507,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-40",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-40",
+      "namespace": {
+        "name": "service/40"
+      },
+      "page": {
+        "offset": 520
+      },
+      "status": "disabled",
+      "label": "label 40 café"
+    }
+  },
+  {
+    "id": "case-41",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "item": {
+      "id": "resource-41",
+      "namespace": {
+        "tenant": "Tenant-6",
+        "name": "item/41"
+      },
+      "page": {
+        "cursor": "o:533",
+        "limit": 42
+      },
+      "status": "retired"
+    }
+  },
+  {
+    "id": "case-42",
+    "producer": {
+      "version": "1",
+      "offers": [
+        "1"
+      ],
+      "capabilities": [
+        "scoped"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "2",
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-42",
+      "namespace": "public/item-42",
+      "page": 546,
+      "status": "active",
+      "label": null
+    }
+  },
+  {
+    "id": "case-43",
+    "producer": {
+      "version": "2",
+      "offers": [
+        "1",
+        "2"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-43",
+      "namespace": {
+        "tenant": "Tenant-1",
+        "name": "item/43"
+      },
+      "page": {
+        "offset": 559,
+        "limit": 44
+      },
+      "status": "disabled",
+      "label": "label 43 café"
+    }
+  },
+  {
+    "id": "case-44",
+    "producer": {
+      "version": "3",
+      "offers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": [
+        "scoped",
+        "cursor"
+      ]
+    },
+    "consumer": {
+      "accepts": [
+        "1",
+        "2",
+        "3"
+      ],
+      "capabilities": []
+    },
+    "item": {
+      "id": "resource-44",
+      "namespace": {
+        "tenant": "Tenant-2",
+        "name": "item/44"
+      },
+      "page": {
+        "cursor": "o:572"
+      },
+      "status": "retired"
+    }
+  }
+]

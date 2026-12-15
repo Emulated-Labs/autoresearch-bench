@@ -1,0 +1,45 @@
+{
+  "target": "catalog",
+  "operations": [
+    {
+      "id": "ListHTTPItems",
+      "verb": "list",
+      "resource": "item",
+      "alias": "custom_catalog"
+    },
+    {
+      "id": "GetSKU",
+      "verb": "get",
+      "resource": "stock-unit",
+      "alias": "get_stock_unit"
+    },
+    {
+      "id": "CreateItem",
+      "verb": "post",
+      "resource": "item"
+    },
+    {
+      "id": "GetURLByID",
+      "verb": "get",
+      "resource": "url",
+      "alias": "lookup_url"
+    }
+  ],
+  "fields": [
+    {
+      "name": "item_id",
+      "wire": "itemId",
+      "optional": false
+    },
+    {
+      "name": "etag",
+      "wire": "eTag",
+      "optional": true
+    },
+    {
+      "name": "name",
+      "wire": "name",
+      "optional": false
+    }
+  ]
+}

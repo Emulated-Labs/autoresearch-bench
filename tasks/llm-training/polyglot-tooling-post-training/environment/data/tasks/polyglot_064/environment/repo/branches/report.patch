@@ -1,0 +1,10 @@
+--- a/packages/policy/package.json
++++ b/packages/policy/package.json
+@@ -1 +1 @@
+-{"name": "@review/policy", "version": "1.0.0", "main": "index.js", "dependencies": {"lodash": "4.17.20"}}
++{"name":"@review/policy","version":"1.0.0","main":"index.js","dependencies":{"lodash":"4.17.21"}}
+--- a/apps/report/package.json
++++ b/apps/report/package.json
+@@ -1 +1 @@
+-{"name": "@review/report", "version": "1.0.0", "private": true, "dependencies": {"@review/parser": "workspace:*", "@review/plugin": "workspace:*", "marked": "9.1.6"}}
++{"name":"@review/report","version":"1.0.0","private":true,"dependencies":{"@review/parser":"workspace:*","@review/plugin":"workspace:*","marked":"12.0.2"}}

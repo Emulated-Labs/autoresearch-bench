@@ -1,0 +1,35 @@
+version = "1.0"
+name = "offline-go-tool-closure"
+submit_paths = ["/app/answer.json"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/answer.json"]
+[metadata]
+benchmark = "offline-release-forensics"
+family = "clean-offline"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Go 1.23.1 https://go.dev/dl/ BSD-3-Clause; github.com/google/uuid v1.6.0 https://github.com/google/uuid BSD-3-Clause; golang.org/x/tools v0.26.0 https://go.googlesource.com/tools BSD-3-Clause; golang.org/x/mod v0.21.0 https://go.googlesource.com/mod BSD-3-Clause; golang.org/x/sync v0.8.0 https://go.googlesource.com/sync BSD-3-Clause; original fixture MIT"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+network_mode = "no-network"
+platforms = ["linux/amd64"]
+[solution]
+timeout_sec = 600

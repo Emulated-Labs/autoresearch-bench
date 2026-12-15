@@ -1,0 +1,5 @@
+# Contract tasks
+
+The following task names describe this build: `contract`, `backend-fixtures`, `data-schema`. `contract` runs `dashboard-ce/typings/contract/generate.ts`. `backend-fixtures` reads fixtures in `dashboard-ce/backend/test/support/fixtures.ts`; `data-schema` reads schemas in `dashboard-ce/tools/data-generator/src/contract.ts` and `schema.ts`. Each consumer depends on the contract artifact it reads. Independent tasks are ordered lexically when selecting the first topological ordering.
+
+The producer's file inputs are all local runtime modules reached from `contract/generate.ts` by resolving JavaScript and TypeScript imports (exclude external packages and type-only imports), plus `.prettierrc`, `package.json`, `pnpm-lock.yaml`, `pnpm-workspace.yaml`, `tsconfig.base.json`, and `dashboard-ce/typings/package.json` and `dashboard-ce/typings/tsconfig.json`. Tool dependencies and runtime versions are fixed by the installed environment. The generator's outputs are the files it writes under `dashboard-ce/typings/schema/` and `dashboard-ce/typings/fixtures/` when those directories start empty.

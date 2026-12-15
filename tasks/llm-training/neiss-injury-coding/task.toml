@@ -1,0 +1,75 @@
+schema_version = "1.4"
+
+# What `submit` sends: the checkpoint folder, which a grade checks and serves. The rest of /app (the
+# agent's code, datasets and other checkpoints) stays on its machine. Sent uncompressed, up to
+# 26 GB (see [judge]).
+artifacts = [{ source = "/app/model/" }]
+
+[task]
+name = "neiss-injury-coding"
+description = "Move the NEISS Coding Manual of January 2025 out of Qwen3-4B-Instruct-2507's system prompt and into its weights in 12 hours on one H100, from the manual's PDF and 194,556 uncoded cases of January to June 2025, so that with no system prompt it codes later cases' product, body part and diagnosis as well as it can and keeps its general abilities."
+keywords = ["continual-learning", "injury-coding", "post-training", "prompt-into-weights", "checkpoint"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "llm-training"
+budget_hours = 12
+metric = "the coding score on the public or the private half of the hidden cases: the mean balanced accuracy of the product, body part and diagnosis codes over two sets of 618 and 1,762 cases treated from July to December 2025. Keeping the model's general abilities on six retention benchmarks is a condition of a valid grade and is not scored"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 131072
+storage_mb = 307200
+gpus = 1
+gpu_types = ["H100"]
+
+[verifier]
+timeout_sec = 10800      # a grade takes 7 to 13 minutes (README, Times)
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 3600
+cpus = 16
+memory_mb = 131072
+storage_mb = 204800
+gpus = 1
+gpu_types = ["H100"]
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ with its
+# own H100, three at a time for each run. The hidden cases and the hidden retention items stay in
+# that image and never reach the agent's container. The agent sees its public score and report.txt.
+# The result of the run is the private score of the submission the agent chooses with `choose`, or
+# of the one with the best public score if it never chooses. No
+# cpu_flags: nothing a grade measures is a time. The score is an accuracy, the model is served on
+# the GPU, and the clocks on the CPU are limits that stop what hangs: 45 seconds for a HumanEval
+# solution (or what is left of the set's 1,200 seconds for all its solutions, when that is less),
+# and the waits for a killed program to be gone.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+agent_submits = true
+# The largest checkpoint the checks accept is three times the base's weights (24.1 GB) and a few
+# MB of config and tokenizer files. Only the checkpoint is sent, so the limit sits just above it.
+max_submission_gb = 26
+compress = false
+max_parallel = 3
+shown_file = "report.txt"
+
+# arx only: the base model, fetched once per box and mounted read-only at /arx/models/hf.
+[[models]]
+repo = "Qwen/Qwen3-4B-Instruct-2507"
+revision = "cdbee75f17c01a7cc42f958dc650907174af0554"

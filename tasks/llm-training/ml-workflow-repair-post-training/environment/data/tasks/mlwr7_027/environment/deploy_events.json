@@ -1,0 +1,13 @@
+{
+  "models": [
+    {
+      "time": 1700000000,
+      "model": "v3"
+    },
+    {
+      "time": 1700001800,
+      "model": "v4"
+    }
+  ],
+  "versioned_keys_from": 1700002550
+}

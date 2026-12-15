@@ -1,0 +1,60 @@
+schema_version = "1.4"
+
+# What `submit` sends: the results folder, where the agent writes predictions.npz. The rest of /app
+# (the agent's code and intermediate arrays) stays on its machine.
+artifacts = [{ source = "/app/results/" }]
+
+[task]
+name = "calcium-source-extraction"
+description = "Find every neuron in a one-photon calcium imaging movie and recover its fluorescence time course, scored against the movie's true cells, which the agent never sees."
+keywords = ["neuroscience", "calcium-imaging", "source-extraction", "microscopy", "unsupervised"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "scientific-ml"
+budget_hours = 12
+metric = "quality-weighted F1, 0 to 1: predicted neurons matched one to one to the true cells on footprint-core IoU, each match credited with the correlation of its trace to the true somatic dF/F, computed separately on the public and on the private tiles of a 4 by 4 checkerboard of the frame"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages and the movies, the running container follows [agent]
+build_timeout_sec = 3600
+cpus = 8
+memory_mb = 32768
+storage_mb = 32768
+gpus = 0
+
+[verifier]
+timeout_sec = 900        # a grade takes seconds
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 8192         # a grade of the largest file the checks accept (1000 float64 neurons) peaks at 5.5 GiB
+storage_mb = 8192
+gpus = 0
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/, three at a
+# time for each run. The true cells of the graded movie stay in that image and never reach the
+# agent's container. The agent sees its public score and report.txt, which holds totals of the
+# public part and nothing about any one neuron or about the private part. The result of the run is
+# the private score of the submission the agent chooses with `choose`, or of the one with the best
+# public score if it never chooses.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+agent_submits = true
+max_parallel = 3
+max_submission_gb = 4    # the largest file the checks accept (1000 float64 neurons) is 2.1 GB before compression
+shown_file = "report.txt"

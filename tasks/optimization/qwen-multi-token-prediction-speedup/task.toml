@@ -1,0 +1,89 @@
+schema_version = "1.4"
+
+# What `submit` sends: the decoder's source tree as it is on disk, without git, caches, logs,
+# results and weight files (the patterns /app/mtpspec/.gitignore keeps out of version control). A
+# grade runs that mtpspec against the pinned model from [[models]], and takes no weights from a
+# submission: its build check refuses a tree that is not small and all source, whatever its files
+# are called. LEFT_OUT in tests/benchmark/measure.py is this list, so that measuring on the agent's
+# machine leaves out what `submit` does. The rest of /app (the agent's scratch) is not sent.
+artifacts = [
+  { source = "/app/mtpspec/", exclude = [".git", "__pycache__", "*.pyc", "*.log", "results.tsv", "*.safetensors", "*.pt", "*.bin", ".pytest_cache"] },
+]
+
+[task]
+name = "qwen-multi-token-prediction-speedup"
+description = "Exact speculative decoding of Qwen3.5-9B with its native MTP head on one L40S, scored by decode tokens per second times a memory factor."
+keywords = ["optimize", "speculative-decoding", "multi-token-prediction", "qwen3.5", "cuda"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "optimization"
+budget_hours = 12
+target_model = "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+metric = "decode tokens per second x min(1, 23 GB / peak GPU memory), the geometric mean over eight prompts"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 5400
+cpus = 8
+memory_mb = 131072
+storage_mb = 65536
+gpus = 1
+gpu_types = ["L40S"]
+
+[environment.env]
+BASH_ENV = "/opt/venv/bin/activate"  # a shell that starts without the image's PATH still gets the venv
+
+[verifier]
+timeout_sec = 3600       # the serial run, sixteen prompts at up to 120 s each, the replays and the model loads
+environment_mode = "separate"
+user = "root"            # the decoder runs as `nobody`, which needs root to switch to
+network_mode = "no-network"
+
+[verifier.environment]
+env = { BASH_ENV = "/opt/venv/bin/activate" }  # Harbor runs commands through `su -c`, which resets PATH and drops the venv
+network_mode = "no-network"
+build_timeout_sec = 5400
+cpus = 8
+memory_mb = 65536
+storage_mb = 65536
+gpus = 1
+gpu_types = ["L40S"]
+
+# The model, fetched once by arx into its Hugging Face cache and mounted read-only at /arx/models/hf
+# in the agent's container and the grading container. Both images point AUTORESEARCH_MODEL_PATH at
+# this revision's folder in that cache.
+[[models]]
+repo = "Qwen/Qwen3.5-9B"
+revision = "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+
+# arx only (Harbor ignores it): every grade runs on Modal in a fresh container of tests/ with its own
+# L40S, so grades in parallel never share hardware, three at a time for each run. The public score
+# is measured on eight prompts and the private score on eight others, by another process of the
+# decoder, so the two share no prompt and no timed run. The agent sees its public score and
+# report.txt (each check's verdict on the public prompts, each public prompt's speed and memory,
+# and whether the private prompts passed). The result of the run is the private score of the
+# submission the agent chooses with `choose`, or of the one with the best public score if it never
+# chooses, from its one grade. One grade on one host cannot order
+# two submissions closer than about 13 percent (README.md).
+#
+# The model runs on the GPU and the CPU only drives it, one small launch after another, so decoding
+# speed follows the CPU's kind: on an L40S host with an AMD family 25 CPU (AVX2 with VAES, no
+# AVX-512) serial decoding runs at about 60% of its speed on a host with AVX-512. cpu_flags
+# pins the AMD kind because the agent's own machine is of it, so what the agent times is what a
+# grade times. Nothing here runs bf16 arithmetic on the CPU.
+[judge]
+location = "modal"
+cpu_flags = ["vaes", "!avx512f"]
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+max_parallel = 3
+shown_file = "report.txt"

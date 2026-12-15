@@ -1,0 +1,76 @@
+schema_version = "1.4"
+
+# What `submit` sends: the checkpoint folder (a full fine-tune of Qwen3-4B-Base, about 8 GB), sent
+# uncompressed. The rest of /app (the agent's code, data and other checkpoints) stays on its machine.
+artifacts = [{ source = "/app/model/" }]
+
+[task]
+name = "math-post-training"
+description = "Post-train Qwen3-4B-Base as released into a competition mathematics model in 12 hours on one H100, with no internet, no data given and any method allowed, and submit full checkpoints, each graded on 500 Level 5 problems of the MATH test set under a fixed decode, with a public and a private part."
+keywords = ["post-training", "math", "checkpoint", "autoresearch"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "llm-training"
+budget_hours = 12
+metric = "accuracy of the submitted checkpoint under the fixed decode, from 0 to 1, on the 250 public and on the 250 private problems of a 500-problem sample of MATH test Level 5 outside MATH-500, which share no problem"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+# The agent is given no training data and no internet, so it makes its own data. Nothing can be
+# downloaded: no dataset, no other checkpoint and not the scored problems.
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the build fetches packages, the running container follows [agent]
+build_timeout_sec = 7200
+cpus = 16
+memory_mb = 131072
+storage_mb = 262144
+gpus = 1
+gpu_types = ["H100"]
+
+[verifier]
+# The evaluator is stopped after 7200 s (tests/grade.py), and 1200 s more are for unpacking and
+# the checks.
+timeout_sec = 8400
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 7200
+cpus = 16
+memory_mb = 131072
+storage_mb = 262144
+gpus = 1
+gpu_types = ["H100"]
+
+# arx only (Harbor ignores it): each submission is graded on Modal, in a fresh container of tests/
+# with its own H100 and no network, three at a time for each run. The 500 problems are split into
+# a public and a private part that share no problem, and both stay in that image. The agent sees
+# its public score and report.txt. The result of the run is the private score of the submission the
+# agent chooses with `choose`, or of the one with the best public score if it never chooses. A
+# checkpoint does not compress, so a submission goes as a plain tar.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = true
+final = "designated"
+agent_submits = true
+max_submission_gb = 26  # the checks allow a checkpoint folder of 24 GiB, and the tar adds a little
+compress = false
+max_parallel = 3
+shown_file = "report.txt"
+
+# arx only: the base model as released, fetched once per box and once for the Modal judge, mounted
+# read-only at /arx/models/hf with HF_HUB_OFFLINE=1. Both images link to its snapshot there. The
+# instruction-tuned Qwen3-4B is not listed: the grader needs only its file hashes, and a mounted
+# copy would hand the agent the one model it may not use.
+[[models]]
+repo = "Qwen/Qwen3-4B-Base"
+revision = "906bfd4b4dc7f14ee4320094d8b41684abff8539"

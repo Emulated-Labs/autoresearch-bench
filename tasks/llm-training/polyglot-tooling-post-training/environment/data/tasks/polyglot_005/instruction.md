@@ -1,0 +1,5 @@
+Determine the generation inputs and outputs needed to repair the client build after the service client’s generated sources moved while its package build still owns the old input set. Generation uses `npm run generate`; the package build uses `npm run build:client`. The generated files must remain at their current location, be compiled with declarations as client-owned input, and regeneration must remain stable.
+
+Write `/app/answer.json` as one JSON object with exactly `order`, `inputs`, and `outputs`. `order` must be `["schema", "generator", "client"]`. `inputs` must be an array of objects with `path` and `sha256`, containing the generator program, the schema catalog, and every schema file it imports. `outputs` must be an array of objects with `path` and `sha256`, containing every TypeScript file produced by a clean generation. Paths are relative to `/app/repo`, hashes are lowercase SHA-256 of file bytes, and both arrays are sorted lexically by path. Include no other records.
+
+The workspace is at `/app/repo`. Time limit: 30 minutes. Machine: 4 CPU cores, 8 GB memory, no GPU, no internet access.

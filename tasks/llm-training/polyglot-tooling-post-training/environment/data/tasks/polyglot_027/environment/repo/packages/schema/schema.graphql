@@ -1,0 +1,4 @@
+type Query { voyage(id: ID!): Voyage, port(id: ID!): Port }
+type Voyage { id: ID!, name: String!, status: String!, origin: Port!, destination: Port!, captain: Person! }
+type Port { id: ID!, name: String!, country: String! }
+type Person { id: ID!, name: String! }

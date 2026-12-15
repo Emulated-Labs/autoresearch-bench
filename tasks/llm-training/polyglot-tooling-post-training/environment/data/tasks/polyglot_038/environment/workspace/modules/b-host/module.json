@@ -1,0 +1,13 @@
+{
+  "requires": [
+    "a-sdk",
+    "d-policy"
+  ],
+  "inputs": [
+    "config/routes.yaml",
+    "templates/host.tmpl"
+  ],
+  "outputs": [
+    "gen/routes.go"
+  ]
+}

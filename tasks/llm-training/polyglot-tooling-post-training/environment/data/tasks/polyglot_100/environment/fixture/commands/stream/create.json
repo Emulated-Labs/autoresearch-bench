@@ -1,0 +1,10 @@
+{
+  "name": "create",
+  "owner": "stream",
+  "summary": "Create a channel record",
+  "requires": [
+    "audit",
+    "close"
+  ],
+  "enabled": true
+}

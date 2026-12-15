@@ -1,0 +1,1 @@
+{"name": "@review/report", "version": "1.0.0", "private": true, "dependencies": {"@review/parser": "workspace:*", "@review/plugin": "workspace:*", "marked": "9.1.6"}}

@@ -1,0 +1,23 @@
+{
+  "$id": "tracelit.event",
+  "type": "object",
+  "required": [
+    "id",
+    "ts",
+    "name"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "ts": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "attrs": {
+      "type": "object"
+    }
+  }
+}

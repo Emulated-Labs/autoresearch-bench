@@ -1,0 +1,81 @@
+{
+ "tags": [
+  "prod",
+  "walsync"
+ ],
+ "workspace": {
+  "modules": {
+   "example.com/evtflow/ingest": "local",
+   "example.com/evtflow/proto": "local",
+   "example.com/evtflow/storage": "local",
+   "example.com/evtflow/storage/pg": "local",
+   "github.com/cespare/xxhash/v2": "v2.3.0",
+   "golang.org/x/sync": "v0.9.0"
+  },
+  "packages": [
+   "example.com/evtflow/ingest/cmd/ingestd",
+   "example.com/evtflow/ingest/internal/config",
+   "example.com/evtflow/ingest/internal/server",
+   "example.com/evtflow/proto/event",
+   "example.com/evtflow/proto/wire",
+   "example.com/evtflow/storage",
+   "example.com/evtflow/storage/batch",
+   "example.com/evtflow/storage/internal/keys",
+   "example.com/evtflow/storage/memory",
+   "example.com/evtflow/storage/pg",
+   "example.com/evtflow/storage/pg/migrate",
+   "example.com/evtflow/storage/wal",
+   "github.com/cespare/xxhash/v2",
+   "golang.org/x/sync/errgroup"
+  ]
+ },
+ "consumer": {
+  "modules": {
+   "example.com/evtflow/ingest": "v0.8.0",
+   "example.com/evtflow/proto": "v0.3.0",
+   "example.com/evtflow/storage": "v0.5.1",
+   "example.com/evtflow/storage/pg": "v1.0.0",
+   "github.com/cespare/xxhash/v2": "v2.3.0",
+   "golang.org/x/sync": "v0.8.0"
+  },
+  "packages": [
+   "example.com/evtflow/ingest/cmd/ingestd",
+   "example.com/evtflow/ingest/internal/config",
+   "example.com/evtflow/ingest/internal/server",
+   "example.com/evtflow/proto/event",
+   "example.com/evtflow/proto/wire",
+   "example.com/evtflow/storage",
+   "example.com/evtflow/storage/internal/keys",
+   "example.com/evtflow/storage/memory",
+   "example.com/evtflow/storage/pg",
+   "example.com/evtflow/storage/pg/migrate",
+   "example.com/evtflow/storage/wal",
+   "github.com/cespare/xxhash/v2",
+   "golang.org/x/sync/errgroup"
+  ]
+ },
+ "tag_only_packages": [
+  "example.com/evtflow/storage/wal",
+  "github.com/cespare/xxhash/v2"
+ ],
+ "replace_fault": {
+  "file": "ingest/go.mod",
+  "line": 18,
+  "module": "example.com/evtflow/storage/pg",
+  "target": "../deploy/pgcompat"
+ },
+ "vendor_mismatch": [
+  "example.com/evtflow/storage",
+  "example.com/evtflow/storage/pg",
+  "github.com/cespare/xxhash/v2",
+  "github.com/google/uuid"
+ ],
+ "vendor_digests": {
+  "example.com/evtflow/proto": "4d7a4c7feb13258e0fe542c615aab8f9451580f3903ecbe9bb234d62dbd3b6eb",
+  "example.com/evtflow/storage": "03a133356dd2171dc9e477bc8aa6fbca5043a41250d26d9ceb966a5d2f7df3fb",
+  "example.com/evtflow/storage/pg": "797fa293059413b99ccfed7e8037b7f0f3a2d180cf3b96c769f90d97d9a93659",
+  "github.com/cespare/xxhash/v2": "27a09d9c642d4c677b5bcdd87e8f92140dcf7ababc227dd4a2617a230b3f2261",
+  "github.com/google/uuid": "32a9657867ba18197106b5881ec1d47c9d9b937e9bc9e6ec570533ba4f3c5ec1",
+  "golang.org/x/sync": "0c94be2d479f5a847349ceec92604c81b1aee8201abe1b92828cbc07ebacb727"
+ }
+}

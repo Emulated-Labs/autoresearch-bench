@@ -1,0 +1,18 @@
+[package]
+name = "geo-sdk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+geo-geometry = { version = "0.1.0", path = "../geo-geometry", default-features = true }
+geo-codec = { version = "0.1.0", path = "../geo-codec", default-features = true, optional = true }
+geo-render = { version = "0.1.0", path = "../geo-render", default-features = true, optional = true }
+geo-plugin = { version = "0.1.0", path = "../geo-plugin", default-features = true, optional = true }
+
+[features]
+default = ["visual", "codecs", "plugins"]
+codecs = ["dep:geo-codec", "geo-codec/compact"]
+plugins = ["dep:geo-plugin"]
+visual = ["dep:geo-render", "geo-render/visual"]
+headless = ["dep:geo-render", "geo-render/headless"]

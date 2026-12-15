@@ -1,0 +1,125 @@
+{
+  "version": 2,
+  "model": "fixed/TinyVLM-827272",
+  "revision": "architecture-v1",
+  "screen": 512,
+  "status_height": 28,
+  "batch_size": 1,
+  "max_new_tokens": 512,
+  "max_submission_bytes": 4194304,
+  "max_shards": 4,
+  "dtype": "bfloat16",
+  "iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "comparison": "strictly_greater",
+  "heldout_tiles": 12,
+  "downscale": 2,
+  "styles": [
+    "dense",
+    "overlap"
+  ],
+  "noise_scale": [
+    1.8,
+    2.6
+  ],
+  "length_scale": [
+    0.6,
+    1.6
+  ],
+  "width_scale": [
+    0.7,
+    1.5
+  ],
+  "dense": {
+    "mat_cell_fraction": [
+      0.3,
+      0.7
+    ],
+    "sprout_frac": [
+      0.06,
+      0.2
+    ],
+    "waviness": [
+      2.0,
+      5.0
+    ]
+  },
+  "overlap": {
+    "cross_prob": [
+      0.3,
+      0.9
+    ],
+    "max_overlap": [
+      0.25,
+      0.5
+    ],
+    "bundle_prob": [
+      0.25,
+      0.55
+    ]
+  },
+  "composite": true,
+  "smooth_px": 1.5,
+  "task_name": "cell_labeling_computer_use",
+  "backend": "tiny_vlm",
+  "save_every_steps": 16,
+  "action_budget": {
+    "base": 512,
+    "per_block": 512,
+    "block_pixels": 65536,
+    "round_up_to": 1000
+  },
+  "start_view": "fit",
+  "navigation_memory": false,
+  "metric": "equal stratum means of instance mAP; maximum one-to-one matching; strict IoU thresholds",
+  "evaluation_time_limit_seconds": 14400,
+  "runtime_calibration": "each grade reports its own time",
+  "ground_truth_visibility": "No separate hidden dimensions or total cell counts; image boundaries and viewport coordinates are visible through the app",
+  "long_sides": [
+    512,
+    768,
+    1024
+  ],
+  "short_sides": [
+    256,
+    384,
+    512
+  ],
+  "cells_per_megapixel": {
+    "sparse": [
+      24,
+      56
+    ],
+    "dense": [
+      80,
+      128
+    ]
+  },
+  "geometry": [
+    "square",
+    "wide",
+    "tall"
+  ],
+  "processor": {
+    "rgb_width": 512,
+    "rgb_height": 540,
+    "normalization": "pixel / 127.5 - 1",
+    "vocabulary": "8 control tokens + 256 UTF-8 byte tokens"
+  },
+  "context_tokens": 8192,
+  "max_policy_bytes": 262144,
+  "context_policy": "Researcher chooses history count (null = all that fits), previous screenshots, optional generated memory, context window and output reserve. Oldest complete turns evicted first.",
+  "parameter_limit": 1000000,
+  "stored_parameters": 827272,
+  "image_tokens": 1088
+}

@@ -1,0 +1,2 @@
+[workspace]
+members = ["crates/runtime", "crates/generator-wrapper", "crates/sdk-cli", "crates/server-fixture", "crates/catalog", "crates/identity", "crates/billing", "crates/search", "crates/example-app", "crates/release-tool"]

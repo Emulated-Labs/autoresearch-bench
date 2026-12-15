@@ -1,0 +1,62 @@
+name = "luigi-output-reconciliation"
+version = "1.0"
+submit_paths = ["/app/out/report.json"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/out/report.json"]
+
+[metadata]
+benchmark = "workflow-reconciliation"
+family = "experiment-tracking"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "https://pypi.org/project/luigi/3.5.2/"
+source_license = "Apache-2.0"
+data_source = "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html"
+data_license = "CC-BY-4.0 (UCI dataset); BSD-3-Clause (scikit-learn distribution)"
+component_sources = [
+  "https://pypi.org/project/luigi/3.5.2/ Apache-2.0",
+  "https://pypi.org/project/scikit-learn/1.5.2/ BSD-3-Clause",
+  "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic CC-BY-4.0",
+  "https://pypi.org/project/PyYAML/6.0.2/ MIT",
+  "https://pypi.org/project/tornado/6.4.2/ Apache-2.0",
+  "https://pypi.org/project/tenacity/8.5.0/ Apache-2.0",
+  "https://pypi.org/project/python-daemon/3.1.2/ Apache-2.0",
+  "https://pypi.org/project/lockfile/0.12.2/ MIT",
+  "https://pypi.org/project/python-dateutil/2.9.0.post0/ Apache-2.0 OR BSD-3-Clause",
+  "https://pypi.org/project/six/1.17.0/ MIT",
+  "https://pypi.org/project/numpy/2.1.3/ BSD-3-Clause",
+  "https://pypi.org/project/scipy/1.14.1/ BSD-3-Clause",
+  "https://pypi.org/project/joblib/1.4.2/ BSD-3-Clause",
+  "https://pypi.org/project/threadpoolctl/3.5.0/ BSD-3-Clause",
+  "https://www.python.org/ PSF-2.0",
+  "https://www.debian.org/distrib/packages Debian package notices",
+  "Original task code and grid data MIT"
+]
+
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 8192
+gpus = 0
+network_mode = "no-network"
+
+[solution]
+timeout_sec = 60

@@ -1,0 +1,44 @@
+schema_version = "1.4"
+name = "schema-artifact-dependencies"
+reward_type = "bounded_continuous"
+submit_paths = ["/app/answer.json"]
+artifacts = [{ source = "/app/answer.json", destination = "answer.json" }]
+
+[task]
+name = "build-graphs/schema-artifact-dependencies"
+description = "Identify the dependencies and provenance of generated dashboard contracts"
+
+[metadata]
+benchmark = "build-graph-forensics"
+family = "build-codegen"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source_url = "https://github.com/OpenVidu/openvidu/tree/a834cbc86970ab50d8c510dcc2dfe83d7ac0ca80"
+source_license = "Apache-2.0"
+tooling = "Node.js 24 (https://nodejs.org/, MIT and other licenses); pnpm 12.11.2 (https://github.com/pnpm/pnpm, MIT); dependency versions and licenses are recorded in the source lockfile and installed packages"
+
+[agent]
+user = "agent"
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+user = "root"
+timeout_sec = 120
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[environment]
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

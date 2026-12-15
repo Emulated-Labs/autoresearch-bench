@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Build products
+build/
+dist/
+wheelhouse/
+*.so
+*.dylib
+*.dll
+*.pyd
+# Written by setup.py on each build to record the torch version the
+# extension was linked against. See __init__.py for the check at import.
+dbscan_torch/_build_info.py
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/

@@ -1,0 +1,18 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`plugins apply in order 1`] = `
+{
+  "applied": [
+    "defaults",
+    "environment",
+  ],
+  "config": {
+    "mode": "release",
+    "name": "Ada",
+  },
+  "lines": [
+    1,
+    2,
+  ],
+}
+`;

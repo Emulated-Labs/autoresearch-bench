@@ -1,0 +1,38 @@
+{
+  "target": "billing",
+  "operations": [
+    {
+      "id": "CreateInvoice",
+      "verb": "post",
+      "resource": "invoice",
+      "alias": "invoice_create"
+    },
+    {
+      "id": "GetVATRate",
+      "verb": "get",
+      "resource": "vat-rate"
+    },
+    {
+      "id": "RefundPayment",
+      "verb": "post",
+      "resource": "refund"
+    }
+  ],
+  "fields": [
+    {
+      "name": "invoice_id",
+      "wire": "invoiceId",
+      "optional": false
+    },
+    {
+      "name": "tax_code",
+      "wire": "taxCode",
+      "optional": true
+    },
+    {
+      "name": "request_id",
+      "wire": "requestID",
+      "optional": true
+    }
+  ]
+}

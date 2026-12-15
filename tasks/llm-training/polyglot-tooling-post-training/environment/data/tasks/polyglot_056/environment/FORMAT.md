@@ -1,0 +1,15 @@
+# Release format
+
+Inputs are UTF-8 JSON Lines in `/app/corpus/shard-0.jsonl` through `shard-3.jsonl`. Each line is a start or finish event. Identical records with the same `id` are retransmissions and count once. The tuple `(package,test,attempt)` identifies an attempt; its start and finish have the same shard. Attempts are numbered from 1 and each has one start and one finish. Input order has no meaning.
+
+Construct an attempt ledger sorted by package, test, then numeric attempt. Each ledger line is a compact JSON object (keys sorted lexicographically, UTF-8, no ASCII escaping) followed by LF, with fields `attempt`, `duration_ms`, `package`, `shard`, `status`, `test`. The values come from the corresponding events. An attempt's duration is its finish duration. For each `(package,test)`, the largest attempt number determines its final status. Total duration is the sum of durations of all distinct attempts, including failed and cancelled attempts.
+
+The bundle has these files, each mode `0644`:
+
+* `attempts.jsonl`: the ledger above.
+* `report.json`: compact sorted-key JSON followed by LF, with `duration_ms`, `tests`, `failures`, `cancelled`, and `cases`. Counts refer to final cases. `cases` is sorted by package and test; each object has `package`, `test`, `status`, `attempts` (count), and `duration_ms` (sum over that case's attempts).
+* `junit.xml`: UTF-8 XML exactly as follows. Begin with `<?xml version="1.0" encoding="UTF-8"?>` and LF. The root line is `<testsuites tests="N" failures="F" skipped="C" time="S">`. Then one line per case, in report order: `  <testcase classname="P" name="T" time="S">BODY</testcase>`. End with `</testsuites>` and LF. Times are seconds with exactly three decimal digits, computed from integer milliseconds. Escape `&`, `<`, `>`, and `"` in attributes as XML entities. BODY is empty for pass, `<failure/>` for fail and `<skipped/>` for cancel. Root time is total duration; case time is the case's total duration.
+* `manifest.json`: compact sorted-key JSON followed by LF. It has `schema` equal to `pulse/v1`, `inputs` and `shards`. `inputs` is an array in filename order of objects `path` (the filename only) and `sha256` (lowercase hex of its raw bytes). `shards` is an array in shard string order; each object has `shard`, `attempts` (number of distinct attempts on it), and `duration_ms` (sum of their durations).
+* `SHA256SUMS`: one line for each of the preceding four files in lexicographic filename order, consisting of lowercase SHA-256, two spaces, filename, and LF. It does not include itself.
+
+All JSON serialization uses separators `,` and `:` without spaces and sorted keys. The release inventory is a JSON object with exactly `entries` and `metadata_sha256`. `entries` lists all five files in lexicographic path order; each entry has exactly `path`, `type` (`file`), `mode` (`0644`), and `sha256` (lowercase hex of the file bytes). `metadata_sha256` is the SHA-256 of the compact sorted-key JSON encoding of the `entries` array, without a trailing LF.

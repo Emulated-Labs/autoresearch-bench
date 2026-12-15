@@ -1,0 +1,5 @@
+run_id,status,batch_id,reason
+practice_01,blocked,practice_a,critical_failure
+practice_02,ok,,
+practice_03,ok,,
+practice_04,blocked,practice_c,no_validation

@@ -1,0 +1,7 @@
+{
+  "name": "consumer-worker",
+  "private": true,
+  "dependencies": {
+    "@tracelit/adapter-http": "0.6.2"
+  }
+}

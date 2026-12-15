@@ -1,0 +1,35 @@
+{
+  "assets": {
+    "dist/schema.json": "310a5300da5a239efc4e18c7913a4c8f5b319d3ad80ccbc4bfcb5478624b1572",
+    "dist/sieve.wasm": "93a44bbb96c751218e4c00d479e4c14358122a389acca16205b1e4d0dc5f9476"
+  },
+  "exports": {
+    ".": {
+      "browser": "./dist/browser.js",
+      "default": "./dist/node.js"
+    },
+    "./worker": "./dist/worker.js"
+  },
+  "inputs": {
+    "assets/schema.json": "310a5300da5a239efc4e18c7913a4c8f5b319d3ad80ccbc4bfcb5478624b1572",
+    "assets/sieve.hex": "f2ac1acd727c43b107b9cd6620b2e8bfeff022ced4c26ef3def93d1b504dee46",
+    "scripts/assets.mjs": "965c3487d1dc28a1ad24d5e5336e54fa69d324f1e820910f665d25a7052aa14a",
+    "src/browser.ts": "11d42d932d9c29553cea61e3c6799d611e0df4714739cb71609e43a385c9ce34",
+    "src/node.ts": "67b7d16d0c4fdbe47b84947bf6a4dbe85c6542a59daef1f477e636536a68e70a",
+    "src/worker.ts": "9c5319bd12f666354a28c1c1cfe1c70b35a08477b9e93a39a739060748cbeb58",
+    "tsconfig.json": "43c4c2ff1ff6cbb6b7b373deb4fbd1eae2074e331704849b20937b77249712d7"
+  },
+  "manifest": [
+    "LICENSE",
+    "dist/browser.js",
+    "dist/node.js",
+    "dist/schema.json",
+    "dist/sieve.wasm",
+    "dist/worker.js",
+    "package.json"
+  ],
+  "producers": [
+    "pnpm run compile",
+    "pnpm run assets"
+  ]
+}

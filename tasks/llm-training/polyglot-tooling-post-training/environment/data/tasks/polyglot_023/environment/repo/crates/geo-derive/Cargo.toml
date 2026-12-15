@@ -1,0 +1,11 @@
+[package]
+name = "geo-derive"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+
+[features]
+[lib]
+proc-macro = true

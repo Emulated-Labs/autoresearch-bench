@@ -1,0 +1,32 @@
+version = "1.0"
+name = "fakequant-weight-tables"
+submit_paths = ["/app/out"]
+reward_type = "bounded_continuous"
+artifacts = ["/app/out"]
+
+[metadata]
+benchmark = "model-artifact-workflows"
+family = "quantization-tables"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "timm 1.0.15 https://github.com/huggingface/pytorch-image-models Apache-2.0; pretrained weights https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-weights/mobilenetv3_small_050_lambc-4b7bbe87.pth Apache-2.0; Fashion-MNIST https://github.com/zalandoresearch/fashion-mnist MIT; PyTorch 2.5.1 https://github.com/pytorch/pytorch BSD-3-Clause; torchvision 0.20.1 https://github.com/pytorch/vision BSD-3-Clause; OpenVINO 2025.1.0 https://github.com/openvinotoolkit/openvino Apache-2.0; NNCF 2.16.0 https://github.com/openvinotoolkit/nncf Apache-2.0; NumPy 1.26.4 https://numpy.org BSD-3-Clause; Python https://www.python.org PSF-2.0; Debian https://www.debian.org various free licenses"
+
+[agent]
+timeout_sec = 1800
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+network_mode = "no-network"
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+network_mode = "no-network"

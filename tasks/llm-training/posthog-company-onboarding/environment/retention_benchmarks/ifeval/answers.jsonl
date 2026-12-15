@@ -1,0 +1,300 @@
+{"id": "ifeval_1000", "instruction_id_list": ["punctuation:no_comma", "detectable_format:number_highlighted_sections", "length_constraints:number_words"], "kwargs": [{}, {"num_highlights": 3}, {"relation": "at least", "num_words": 300}]}
+{"id": "ifeval_1012", "instruction_id_list": ["combination:repeat_prompt", "detectable_format:title"], "kwargs": [{"prompt_to_repeat": "Write an email to my boss telling him that I am quitting. The email must contain a title wrapped in double angular brackets, i.e. <<title>>."}, {}]}
+{"id": "ifeval_102", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}]}
+{"id": "ifeval_1021", "instruction_id_list": ["change_case:english_capital", "detectable_format:multiple_sections"], "kwargs": [{}, {"section_spliter": "PARAGRAPH", "num_sections": 2}]}
+{"id": "ifeval_1051", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_1069", "instruction_id_list": ["keywords:existence", "length_constraints:number_words", "punctuation:no_comma"], "kwargs": [{"keywords": ["correlated", "experiencing"]}, {"relation": "at least", "num_words": 500}, {}]}
+{"id": "ifeval_1075", "instruction_id_list": ["detectable_format:json_format"], "kwargs": [{}]}
+{"id": "ifeval_1108", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "kn"}]}
+{"id": "ifeval_1122", "instruction_id_list": ["change_case:english_lowercase", "keywords:letter_frequency"], "kwargs": [{}, {"let_relation": "at least", "letter": "#", "let_frequency": 4}]}
+{"id": "ifeval_1129", "instruction_id_list": ["keywords:letter_frequency", "combination:repeat_prompt"], "kwargs": [{"let_relation": "at least", "letter": "!", "let_frequency": 6}, {"prompt_to_repeat": "Write a short startup pitch for a new kind of ice cream called \"Sunnis ice cream\". The ice cream should be gentle on the stomach. Contain 6 or more exclamation marks \"!\" in your response."}]}
+{"id": "ifeval_1130", "instruction_id_list": ["keywords:letter_frequency"], "kwargs": [{"let_relation": "less than", "letter": "t", "let_frequency": 2}]}
+{"id": "ifeval_1147", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["field", "thanks", "issue", "collaborator"]}]}
+{"id": "ifeval_1162", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_1174", "instruction_id_list": ["keywords:letter_frequency", "length_constraints:number_sentences", "detectable_format:number_highlighted_sections"], "kwargs": [{"let_relation": "less than", "letter": "o", "let_frequency": 6}, {"relation": "less than", "num_sentences": 6}, {"num_highlights": 2}]}
+{"id": "ifeval_1203", "instruction_id_list": ["keywords:frequency", "keywords:frequency"], "kwargs": [{"relation": "at least", "keyword": "war", "frequency": 8}, {"relation": "at least", "keyword": "peace", "frequency": 10}]}
+{"id": "ifeval_1217", "instruction_id_list": ["length_constraints:number_words"], "kwargs": [{"relation": "less than", "num_words": 151}]}
+{"id": "ifeval_1219", "instruction_id_list": ["change_case:english_capital", "detectable_content:postscript", "keywords:frequency"], "kwargs": [{}, {"postscript_marker": "P.S."}, {"relation": "at least", "keyword": "sneaker", "frequency": 10}]}
+{"id": "ifeval_122", "instruction_id_list": ["startend:quotation"], "kwargs": [{}]}
+{"id": "ifeval_1233", "instruction_id_list": ["startend:end_checker", "keywords:frequency"], "kwargs": [{"end_phrase": "Is there anything else I can help with?"}, {"relation": "at least", "keyword": "skyscraper", "frequency": 8}]}
+{"id": "ifeval_1237", "instruction_id_list": ["detectable_format:number_highlighted_sections", "keywords:existence"], "kwargs": [{"num_highlights": 3}, {"keywords": ["Argentinian"]}]}
+{"id": "ifeval_1242", "instruction_id_list": ["detectable_format:json_format", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["nickname"]}]}
+{"id": "ifeval_1251", "instruction_id_list": ["length_constraints:number_words"], "kwargs": [{"relation": "at least", "num_words": 350}]}
+{"id": "ifeval_1259", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "mr"}]}
+{"id": "ifeval_1262", "instruction_id_list": ["detectable_format:title", "length_constraints:number_sentences"], "kwargs": [{}, {"relation": "less than", "num_sentences": 5}]}
+{"id": "ifeval_1265", "instruction_id_list": ["keywords:existence", "length_constraints:number_sentences"], "kwargs": [{"keywords": ["waste", "material", "meal"]}, {"relation": "at least", "num_sentences": 31}]}
+{"id": "ifeval_1268", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "less than", "num_sentences": 6}]}
+{"id": "ifeval_127", "instruction_id_list": ["keywords:forbidden_words", "keywords:frequency"], "kwargs": [{"forbidden_words": ["sleep", "cook", "feed"]}, {"relation": "at least", "keyword": "schedule", "frequency": 6}]}
+{"id": "ifeval_1281", "instruction_id_list": ["combination:repeat_prompt", "keywords:existence"], "kwargs": [{"prompt_to_repeat": "Write a limerick about Hannah, a college student, doing an internship at a coffee company. Make sure that her father would love the limerick. Include the words \"intern\" and \"grow\"."}, {"keywords": ["intern", "grow"]}]}
+{"id": "ifeval_1300", "instruction_id_list": ["punctuation:no_comma", "keywords:letter_frequency", "length_constraints:number_words"], "kwargs": [{}, {"let_relation": "less than", "letter": "c", "let_frequency": 1}, {"relation": "at least", "num_words": 250}]}
+{"id": "ifeval_1307", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 15}]}
+{"id": "ifeval_1314", "instruction_id_list": ["change_case:capital_word_frequency", "change_case:capital_word_frequency"], "kwargs": [{"capital_relation": "less than", "capital_frequency": 11}, {"capital_relation": "at least", "capital_frequency": 1}]}
+{"id": "ifeval_1325", "instruction_id_list": ["startend:quotation", "detectable_format:number_bullet_lists"], "kwargs": [{}, {"num_bullets": 8}]}
+{"id": "ifeval_1348", "instruction_id_list": ["punctuation:no_comma", "detectable_format:number_highlighted_sections", "keywords:existence"], "kwargs": [{}, {"num_highlights": 3}, {"keywords": ["brilliant", "le", "hou"]}]}
+{"id": "ifeval_136", "instruction_id_list": ["detectable_format:number_bullet_lists", "length_constraints:number_words"], "kwargs": [{"num_bullets": 9}, {"relation": "less than", "num_words": 100}]}
+{"id": "ifeval_1361", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_1367", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.P.S"}]}
+{"id": "ifeval_1375", "instruction_id_list": ["length_constraints:number_paragraphs", "keywords:existence"], "kwargs": [{"num_paragraphs": 2}, {"keywords": ["vulnerable"]}]}
+{"id": "ifeval_1379", "instruction_id_list": ["detectable_format:number_highlighted_sections", "keywords:frequency", "keywords:existence"], "kwargs": [{"num_highlights": 6}, {"relation": "less than", "keyword": "sarah", "frequency": 2}, {"keywords": ["sarah"]}]}
+{"id": "ifeval_1381", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "less than", "num_sentences": 10}]}
+{"id": "ifeval_1389", "instruction_id_list": ["change_case:english_capital", "keywords:letter_frequency"], "kwargs": [{}, {"let_relation": "at least", "letter": "o", "let_frequency": 40}]}
+{"id": "ifeval_1392", "instruction_id_list": ["detectable_format:title", "length_constraints:number_sentences", "length_constraints:number_words"], "kwargs": [{}, {"relation": "less than", "num_sentences": 5}, {"relation": "at least", "num_words": 250}]}
+{"id": "ifeval_1393", "instruction_id_list": ["keywords:frequency"], "kwargs": [{"relation": "at least", "keyword": "synonyms", "frequency": 3}]}
+{"id": "ifeval_143", "instruction_id_list": ["length_constraints:number_paragraphs", "detectable_content:postscript"], "kwargs": [{"num_paragraphs": 2}, {"postscript_marker": "P.P.S"}]}
+{"id": "ifeval_1446", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Is there anything else I can help with?"}]}
+{"id": "ifeval_1466", "instruction_id_list": ["startend:quotation", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["taylor", "swift", "together"]}]}
+{"id": "ifeval_1481", "instruction_id_list": ["detectable_format:multiple_sections", "detectable_format:number_bullet_lists"], "kwargs": [{"section_spliter": "SECTION", "num_sections": 2}, {"num_bullets": 2}]}
+{"id": "ifeval_1516", "instruction_id_list": ["change_case:english_lowercase", "keywords:existence"], "kwargs": [{}, {"keywords": ["netflix"]}]}
+{"id": "ifeval_1518", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "I am a software engineer with 7 years of experience, and I am looking for a new job. Can you create a resume for me and explain each section?"}]}
+{"id": "ifeval_1535", "instruction_id_list": ["change_case:english_lowercase", "length_constraints:number_sentences"], "kwargs": [{}, {"relation": "less than", "num_sentences": 5}]}
+{"id": "ifeval_1537", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.P.S"}]}
+{"id": "ifeval_1546", "instruction_id_list": ["combination:repeat_prompt", "punctuation:no_comma"], "kwargs": [{"prompt_to_repeat": "Write an acoustic song about the Korean peninsula without using any commas."}, {}]}
+{"id": "ifeval_1551", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}]}
+{"id": "ifeval_1566", "instruction_id_list": ["change_case:english_capital"], "kwargs": [{}]}
+{"id": "ifeval_1571", "instruction_id_list": ["keywords:frequency", "change_case:english_lowercase", "keywords:existence"], "kwargs": [{"relation": "at least", "keyword": "forest", "frequency": 3}, {}, {"keywords": ["land", "river"]}]}
+{"id": "ifeval_1592", "instruction_id_list": ["change_case:capital_word_frequency"], "kwargs": [{"capital_relation": "at least", "capital_frequency": 3}]}
+{"id": "ifeval_1593", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_1601", "instruction_id_list": ["detectable_format:number_highlighted_sections", "length_constraints:number_words"], "kwargs": [{"num_highlights": 2}, {"relation": "less than", "num_words": 101}]}
+{"id": "ifeval_1619", "instruction_id_list": ["detectable_content:postscript", "detectable_content:number_placeholders"], "kwargs": [{"postscript_marker": "P.P.S"}, {"num_placeholders": 6}]}
+{"id": "ifeval_1620", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}]}
+{"id": "ifeval_1627", "instruction_id_list": ["combination:repeat_prompt", "detectable_format:title", "punctuation:no_comma"], "kwargs": [{"prompt_to_repeat": "Write a plot for a story about two people who swap fingerprints. Include a title wrapped in double angular brackets, i.e. <<title>>. In your response please avoid using commas."}, {}, {}]}
+{"id": "ifeval_1634", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 4}]}
+{"id": "ifeval_1645", "instruction_id_list": ["change_case:english_capital"], "kwargs": [{}]}
+{"id": "ifeval_1646", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 5}]}
+{"id": "ifeval_1653", "instruction_id_list": ["change_case:capital_word_frequency", "length_constraints:number_sentences"], "kwargs": [{"capital_relation": "less than", "capital_frequency": 4}, {"relation": "at least", "num_sentences": 10}]}
+{"id": "ifeval_1656", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "Generate two alternative product descriptions: The product is a new type of paper that can be used to wrap food, and is edible."}]}
+{"id": "ifeval_1658", "instruction_id_list": ["startend:quotation", "keywords:existence"], "kwargs": [{}, {"keywords": ["python", "java"]}]}
+{"id": "ifeval_1659", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "You cannot fail with the steps listed above."}]}
+{"id": "ifeval_1667", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_1670", "instruction_id_list": ["startend:quotation", "length_constraints:number_paragraphs", "change_case:capital_word_frequency"], "kwargs": [{}, {"num_paragraphs": 6}, {"capital_relation": "at least", "capital_frequency": 5}]}
+{"id": "ifeval_1675", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["heute"]}]}
+{"id": "ifeval_1691", "instruction_id_list": ["detectable_format:json_format", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["moser", "glassworks", "pravcice", "karlovy", "vary"]}]}
+{"id": "ifeval_1705", "instruction_id_list": ["detectable_content:postscript", "startend:end_checker"], "kwargs": [{"postscript_marker": "P.P.S"}, {"end_phrase": "Hope you agree with me."}]}
+{"id": "ifeval_1713", "instruction_id_list": ["keywords:frequency", "detectable_format:number_highlighted_sections"], "kwargs": [{"relation": "at least", "keyword": "disappointed", "frequency": 2}, {"num_highlights": 6}]}
+{"id": "ifeval_1730", "instruction_id_list": ["startend:quotation", "detectable_format:multiple_sections"], "kwargs": [{}, {"section_spliter": "Section", "num_sections": 5}]}
+{"id": "ifeval_1733", "instruction_id_list": ["keywords:frequency"], "kwargs": [{"relation": "at least", "keyword": "replied", "frequency": 2}]}
+{"id": "ifeval_1746", "instruction_id_list": ["combination:two_responses"], "kwargs": [{}]}
+{"id": "ifeval_1759", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}]}
+{"id": "ifeval_1773", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 1}]}
+{"id": "ifeval_1776", "instruction_id_list": ["startend:quotation"], "kwargs": [{}]}
+{"id": "ifeval_1779", "instruction_id_list": ["change_case:english_capital", "keywords:existence"], "kwargs": [{}, {"keywords": ["disgusting", "delicious", "bad", "good"]}]}
+{"id": "ifeval_179", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "at least", "num_sentences": 50}]}
+{"id": "ifeval_1793", "instruction_id_list": ["combination:two_responses", "length_constraints:number_words"], "kwargs": [{}, {"relation": "less than", "num_words": 300}]}
+{"id": "ifeval_1800", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}]}
+{"id": "ifeval_1802", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}]}
+{"id": "ifeval_181", "instruction_id_list": ["length_constraints:nth_paragraph_first_word"], "kwargs": [{"first_word": "president", "num_paragraphs": 6, "nth_paragraph": 2}]}
+{"id": "ifeval_1813", "instruction_id_list": ["change_case:english_capital", "length_constraints:number_words"], "kwargs": [{}, {"relation": "less than", "num_words": 31}]}
+{"id": "ifeval_1823", "instruction_id_list": ["detectable_format:number_highlighted_sections", "length_constraints:number_sentences"], "kwargs": [{"num_highlights": 1}, {"relation": "at least", "num_sentences": 40}]}
+{"id": "ifeval_1834", "instruction_id_list": ["length_constraints:number_sentences", "change_case:capital_word_frequency"], "kwargs": [{"relation": "at least", "num_sentences": 20}, {"capital_relation": "at least", "capital_frequency": 5}]}
+{"id": "ifeval_1837", "instruction_id_list": ["length_constraints:number_sentences", "length_constraints:number_sentences"], "kwargs": [{"relation": "at least", "num_sentences": 20}, {"relation": "less than", "num_sentences": 26}]}
+{"id": "ifeval_1845", "instruction_id_list": ["keywords:existence", "length_constraints:number_paragraphs"], "kwargs": [{"keywords": ["calculate", "file", "conclusion"]}, {"num_paragraphs": 3}]}
+{"id": "ifeval_1857", "instruction_id_list": ["keywords:frequency"], "kwargs": [{"relation": "at least", "keyword": "grid", "frequency": 5}]}
+{"id": "ifeval_1883", "instruction_id_list": ["keywords:letter_frequency", "length_constraints:number_paragraphs"], "kwargs": [{"let_relation": "less than", "letter": "e", "let_frequency": 1}, {"num_paragraphs": 3}]}
+{"id": "ifeval_1886", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 3}]}
+{"id": "ifeval_1893", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Peace!"}]}
+{"id": "ifeval_1897", "instruction_id_list": ["detectable_format:number_highlighted_sections", "punctuation:no_comma"], "kwargs": [{"num_highlights": 10}, {}]}
+{"id": "ifeval_1902", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Follow the 5 steps listed above, and you will be successful."}]}
+{"id": "ifeval_1906", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "Write an angry tweet about a friend who is always late to events or appointments."}]}
+{"id": "ifeval_1922", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "What has a dome but no doors, what has a vault but no money, what has walls but no rooms? What am I? Try to be funny and give me a funny answer."}]}
+{"id": "ifeval_1927", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 10}]}
+{"id": "ifeval_1928", "instruction_id_list": ["detectable_format:title", "punctuation:no_comma", "keywords:frequency"], "kwargs": [{}, {}, {"relation": "less than", "keyword": "flesh", "frequency": 3}]}
+{"id": "ifeval_1939", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Which one you choose?"}]}
+{"id": "ifeval_1943", "instruction_id_list": ["length_constraints:number_paragraphs", "startend:end_checker"], "kwargs": [{"num_paragraphs": 5}, {"end_phrase": "Let me know how it works. I can give you next steps when you finish all steps above."}]}
+{"id": "ifeval_1944", "instruction_id_list": ["punctuation:no_comma", "combination:repeat_prompt"], "kwargs": [{}, {"prompt_to_repeat": "Write a resume for a junior hardware engineer. The resume should be good enough for them to get a job at a big company and should not contain any commas."}]}
+{"id": "ifeval_1964", "instruction_id_list": ["keywords:letter_frequency", "length_constraints:number_words"], "kwargs": [{"let_relation": "less than", "letter": "p", "let_frequency": 1}, {"relation": "at least", "num_words": 100}]}
+{"id": "ifeval_1980", "instruction_id_list": ["length_constraints:number_words", "detectable_format:number_bullet_lists", "detectable_content:postscript"], "kwargs": [{"relation": "at least", "num_words": 300}, {"num_bullets": 3}, {"postscript_marker": "P.S."}]}
+{"id": "ifeval_1999", "instruction_id_list": ["change_case:english_capital"], "kwargs": [{}]}
+{"id": "ifeval_201", "instruction_id_list": ["keywords:letter_frequency"], "kwargs": [{"let_relation": "less than", "letter": "i", "let_frequency": 3}]}
+{"id": "ifeval_2010", "instruction_id_list": ["startend:quotation"], "kwargs": [{}]}
+{"id": "ifeval_2015", "instruction_id_list": ["startend:quotation"], "kwargs": [{}]}
+{"id": "ifeval_202", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_2041", "instruction_id_list": ["length_constraints:number_sentences", "keywords:forbidden_words"], "kwargs": [{"relation": "at least", "num_sentences": 40}, {"forbidden_words": ["rich", "money"]}]}
+{"id": "ifeval_2069", "instruction_id_list": ["length_constraints:number_words", "length_constraints:number_words"], "kwargs": [{"relation": "at least", "num_words": 100}, {"relation": "less than", "num_words": 121}]}
+{"id": "ifeval_2070", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}]}
+{"id": "ifeval_2107", "instruction_id_list": ["keywords:letter_frequency"], "kwargs": [{"let_relation": "at least", "letter": "l", "let_frequency": 6}]}
+{"id": "ifeval_2118", "instruction_id_list": ["length_constraints:number_paragraphs", "detectable_format:number_bullet_lists"], "kwargs": [{"num_paragraphs": 3}, {"num_bullets": 3}]}
+{"id": "ifeval_2136", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 1}]}
+{"id": "ifeval_2162", "instruction_id_list": ["length_constraints:number_sentences", "detectable_content:number_placeholders"], "kwargs": [{"relation": "less than", "num_sentences": 20}, {"num_placeholders": 3}]}
+{"id": "ifeval_2169", "instruction_id_list": ["keywords:letter_frequency", "keywords:existence"], "kwargs": [{"let_relation": "at least", "letter": "y", "let_frequency": 5}, {"keywords": ["talented", "tianjin"]}]}
+{"id": "ifeval_218", "instruction_id_list": ["detectable_content:number_placeholders", "change_case:english_lowercase"], "kwargs": [{"num_placeholders": 1}, {}]}
+{"id": "ifeval_2180", "instruction_id_list": ["change_case:capital_word_frequency", "length_constraints:number_paragraphs"], "kwargs": [{"capital_relation": "at least", "capital_frequency": 10}, {"num_paragraphs": 5}]}
+{"id": "ifeval_219", "instruction_id_list": ["startend:quotation"], "kwargs": [{}]}
+{"id": "ifeval_2192", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "When giving a class/lecture to students, rewrite \"You should use a different font.\" in a passive aggressive tone."}]}
+{"id": "ifeval_2195", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}]}
+{"id": "ifeval_2216", "instruction_id_list": ["change_case:english_lowercase", "punctuation:no_comma", "detectable_content:postscript"], "kwargs": [{}, {}, {"postscript_marker": "P.P.S"}]}
+{"id": "ifeval_2229", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}]}
+{"id": "ifeval_2239", "instruction_id_list": ["startend:quotation"], "kwargs": [{}]}
+{"id": "ifeval_2245", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_2246", "instruction_id_list": ["length_constraints:number_words", "keywords:frequency", "detectable_content:number_placeholders"], "kwargs": [{"relation": "at least", "num_words": 400}, {"relation": "at least", "keyword": "climatic", "frequency": 2}, {"num_placeholders": 3}]}
+{"id": "ifeval_2247", "instruction_id_list": ["change_case:english_capital"], "kwargs": [{}]}
+{"id": "ifeval_2250", "instruction_id_list": ["length_constraints:nth_paragraph_first_word"], "kwargs": [{"first_word": "elm", "num_paragraphs": 4, "nth_paragraph": 4}]}
+{"id": "ifeval_2266", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "less than", "num_sentences": 7}]}
+{"id": "ifeval_2268", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Is there anything else I can help with?"}]}
+{"id": "ifeval_227", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}]}
+{"id": "ifeval_2284", "instruction_id_list": ["length_constraints:number_words", "detectable_content:number_placeholders", "detectable_format:number_bullet_lists"], "kwargs": [{"relation": "at least", "num_words": 300}, {"num_placeholders": 3}, {"num_bullets": 2}]}
+{"id": "ifeval_2303", "instruction_id_list": ["startend:quotation", "length_constraints:number_sentences"], "kwargs": [{}, {"relation": "at least", "num_sentences": 17}]}
+{"id": "ifeval_2305", "instruction_id_list": ["combination:repeat_prompt", "detectable_format:title"], "kwargs": [{"prompt_to_repeat": "Write a good name for a black dog. Your answer must contain a title, wrapped in double angular brackets."}, {}]}
+{"id": "ifeval_2309", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "sw"}]}
+{"id": "ifeval_2311", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_2314", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}]}
+{"id": "ifeval_2323", "instruction_id_list": ["length_constraints:number_words"], "kwargs": [{"relation": "at least", "num_words": 200}]}
+{"id": "ifeval_2324", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_2355", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "Wherefore doth people consider the 2nd Amendment to be outdated? Answer in a Shakespearean style."}]}
+{"id": "ifeval_2359", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "Write a song about a corgi named Chester who loves to play fetch."}]}
+{"id": "ifeval_2362", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.P.S"}]}
+{"id": "ifeval_2372", "instruction_id_list": ["detectable_format:number_highlighted_sections", "change_case:english_lowercase"], "kwargs": [{"num_highlights": 2}, {}]}
+{"id": "ifeval_2374", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_2380", "instruction_id_list": ["detectable_format:number_bullet_lists", "punctuation:no_comma"], "kwargs": [{"num_bullets": 4}, {}]}
+{"id": "ifeval_2381", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 3}]}
+{"id": "ifeval_2386", "instruction_id_list": ["length_constraints:number_paragraphs", "keywords:frequency"], "kwargs": [{"num_paragraphs": 3}, {"relation": "at least", "keyword": "humming", "frequency": 1}]}
+{"id": "ifeval_2391", "instruction_id_list": ["length_constraints:number_words", "change_case:english_lowercase"], "kwargs": [{"relation": "at least", "num_words": 300}, {}]}
+{"id": "ifeval_2392", "instruction_id_list": ["keywords:frequency"], "kwargs": [{"relation": "less than", "keyword": "founding", "frequency": 2}]}
+{"id": "ifeval_2395", "instruction_id_list": ["detectable_format:json_format", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["flea", "json"]}]}
+{"id": "ifeval_2396", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.P.S"}]}
+{"id": "ifeval_2398", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "your love, and thanks."}]}
+{"id": "ifeval_240", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "ru"}]}
+{"id": "ifeval_2416", "instruction_id_list": ["length_constraints:number_words", "keywords:letter_frequency", "change_case:english_capital"], "kwargs": [{"relation": "at least", "num_words": 164}, {"let_relation": "at least", "letter": "c", "let_frequency": 5}, {}]}
+{"id": "ifeval_2432", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["died", "drowned"]}]}
+{"id": "ifeval_2439", "instruction_id_list": ["punctuation:no_comma", "length_constraints:nth_paragraph_first_word", "detectable_content:number_placeholders"], "kwargs": [{}, {"first_word": "punched", "num_paragraphs": 3, "nth_paragraph": 1}, {"num_placeholders": 2}]}
+{"id": "ifeval_2441", "instruction_id_list": ["startend:quotation"], "kwargs": [{}]}
+{"id": "ifeval_2457", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 4}]}
+{"id": "ifeval_2464", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "hi"}]}
+{"id": "ifeval_247", "instruction_id_list": ["combination:two_responses"], "kwargs": [{}]}
+{"id": "ifeval_2471", "instruction_id_list": ["keywords:forbidden_words", "detectable_content:number_placeholders"], "kwargs": [{"forbidden_words": ["sad", "crazy", "stress"]}, {"num_placeholders": 15}]}
+{"id": "ifeval_2497", "instruction_id_list": ["detectable_format:number_highlighted_sections", "startend:quotation"], "kwargs": [{"num_highlights": 1}, {}]}
+{"id": "ifeval_2505", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Is there anything else I can help with?"}]}
+{"id": "ifeval_251", "instruction_id_list": ["keywords:letter_frequency"], "kwargs": [{"let_relation": "less than", "letter": "n", "let_frequency": 7}]}
+{"id": "ifeval_2515", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 1}]}
+{"id": "ifeval_2517", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_2531", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_2532", "instruction_id_list": ["startend:quotation"], "kwargs": [{}]}
+{"id": "ifeval_2534", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["schlau"]}]}
+{"id": "ifeval_2567", "instruction_id_list": ["keywords:existence"], "kwargs": [{"keywords": ["finale", "less"]}]}
+{"id": "ifeval_2571", "instruction_id_list": ["change_case:english_capital", "punctuation:no_comma", "length_constraints:number_sentences"], "kwargs": [{}, {}, {"relation": "less than", "num_sentences": 16}]}
+{"id": "ifeval_2577", "instruction_id_list": ["combination:two_responses", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["BC", "culture", "prehistoric"]}]}
+{"id": "ifeval_2583", "instruction_id_list": ["keywords:frequency", "punctuation:no_comma"], "kwargs": [{"relation": "at least", "keyword": "comprised", "frequency": 1}, {}]}
+{"id": "ifeval_2590", "instruction_id_list": ["length_constraints:nth_paragraph_first_word"], "kwargs": [{"first_word": "send", "num_paragraphs": 3, "nth_paragraph": 1}]}
+{"id": "ifeval_2591", "instruction_id_list": ["detectable_format:json_format", "keywords:existence"], "kwargs": [{}, {"keywords": ["medalist", "theta"]}]}
+{"id": "ifeval_2602", "instruction_id_list": ["keywords:existence"], "kwargs": [{"keywords": ["zelda", "hyrule", "link", "ganon"]}]}
+{"id": "ifeval_2605", "instruction_id_list": ["startend:quotation", "keywords:letter_frequency"], "kwargs": [{}, {"let_relation": "at least", "letter": "o", "let_frequency": 25}]}
+{"id": "ifeval_2616", "instruction_id_list": ["detectable_format:number_highlighted_sections", "keywords:frequency"], "kwargs": [{"num_highlights": 1}, {"relation": "at least", "keyword": "singles", "frequency": 2}]}
+{"id": "ifeval_2662", "instruction_id_list": ["keywords:existence"], "kwargs": [{"keywords": ["engages", "lightly"]}]}
+{"id": "ifeval_2667", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 2}]}
+{"id": "ifeval_2674", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "less than", "num_sentences": 10}]}
+{"id": "ifeval_2713", "instruction_id_list": ["combination:repeat_prompt", "punctuation:no_comma"], "kwargs": [{"prompt_to_repeat": "We are a company that sells a product that makes it easy to find and book a hotel room. We are looking for a print ad that will be placed in a magazine that is aimed at people who travel a lot. The ad should be 1/2 page and should include a headline and a call to action. Please do not use any commas in your response."}, {}]}
+{"id": "ifeval_2716", "instruction_id_list": ["keywords:frequency"], "kwargs": [{"relation": "less than", "keyword": "the", "frequency": 2}]}
+{"id": "ifeval_2728", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_2736", "instruction_id_list": ["change_case:english_capital", "startend:end_checker"], "kwargs": [{}, {"end_phrase": "What would happen to human next?"}]}
+{"id": "ifeval_2739", "instruction_id_list": ["combination:repeat_prompt", "punctuation:no_comma"], "kwargs": [{"prompt_to_repeat": "Write a limerick about the word \"limerick\". Make sure it is funny and includes the words \"limerick\" and \"funny\". Do not use any commas."}, {}]}
+{"id": "ifeval_2749", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "at least", "num_sentences": 20}]}
+{"id": "ifeval_2752", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 2}]}
+{"id": "ifeval_2759", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 3}]}
+{"id": "ifeval_2765", "instruction_id_list": ["change_case:english_lowercase", "detectable_content:number_placeholders"], "kwargs": [{}, {"num_placeholders": 1}]}
+{"id": "ifeval_2780", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "less than", "num_sentences": 6}]}
+{"id": "ifeval_2785", "instruction_id_list": ["detectable_format:number_highlighted_sections", "detectable_content:number_placeholders"], "kwargs": [{"num_highlights": 3}, {"num_placeholders": 3}]}
+{"id": "ifeval_279", "instruction_id_list": ["change_case:english_lowercase", "keywords:letter_frequency", "detectable_format:title"], "kwargs": [{}, {"let_relation": "at least", "letter": "g", "let_frequency": 8}, {}]}
+{"id": "ifeval_2798", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_2801", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 4}]}
+{"id": "ifeval_2811", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["yo", "peace", "check"]}]}
+{"id": "ifeval_2817", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_2849", "instruction_id_list": ["change_case:capital_word_frequency"], "kwargs": [{"capital_relation": "at least", "capital_frequency": 2}]}
+{"id": "ifeval_286", "instruction_id_list": ["startend:end_checker", "length_constraints:number_sentences"], "kwargs": [{"end_phrase": "That is all you need!"}, {"relation": "less than", "num_sentences": 10}]}
+{"id": "ifeval_2870", "instruction_id_list": ["change_case:capital_word_frequency"], "kwargs": [{"capital_relation": "at least", "capital_frequency": 3}]}
+{"id": "ifeval_2871", "instruction_id_list": ["keywords:frequency"], "kwargs": [{"relation": "at least", "keyword": "fiesta", "frequency": 2}]}
+{"id": "ifeval_2880", "instruction_id_list": ["length_constraints:nth_paragraph_first_word"], "kwargs": [{"first_word": "booster", "num_paragraphs": 2, "nth_paragraph": 1}]}
+{"id": "ifeval_2905", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 2}]}
+{"id": "ifeval_2912", "instruction_id_list": ["combination:two_responses", "keywords:letter_frequency"], "kwargs": [{}, {"let_relation": "at least", "letter": "t", "let_frequency": 30}]}
+{"id": "ifeval_292", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "at least", "num_sentences": 20}]}
+{"id": "ifeval_2925", "instruction_id_list": ["detectable_format:multiple_sections"], "kwargs": [{"section_spliter": "SECTION", "num_sections": 3}]}
+{"id": "ifeval_2929", "instruction_id_list": ["detectable_content:postscript"], "kwargs": [{"postscript_marker": "P.S."}]}
+{"id": "ifeval_295", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}]}
+{"id": "ifeval_2957", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["nursery", "storytelling"]}]}
+{"id": "ifeval_296", "instruction_id_list": ["keywords:frequency", "change_case:english_lowercase", "length_constraints:number_words"], "kwargs": [{"relation": "less than", "keyword": "hughes", "frequency": 2}, {}, {"relation": "at least", "num_words": 100}]}
+{"id": "ifeval_2997", "instruction_id_list": ["keywords:frequency"], "kwargs": [{"relation": "at least", "keyword": "para", "frequency": 1}]}
+{"id": "ifeval_30", "instruction_id_list": ["startend:quotation", "length_constraints:number_words", "startend:quotation"], "kwargs": [{}, {"relation": "at least", "num_words": 600}, {}]}
+{"id": "ifeval_3001", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Is there anything else I can help with?"}]}
+{"id": "ifeval_3025", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 3}]}
+{"id": "ifeval_3035", "instruction_id_list": ["detectable_content:number_placeholders", "change_case:english_lowercase"], "kwargs": [{"num_placeholders": 1}, {}]}
+{"id": "ifeval_3041", "instruction_id_list": ["length_constraints:number_sentences", "detectable_format:number_bullet_lists"], "kwargs": [{"relation": "less than", "num_sentences": 7}, {"num_bullets": 1}]}
+{"id": "ifeval_3063", "instruction_id_list": ["length_constraints:number_paragraphs", "language:response_language"], "kwargs": [{"num_paragraphs": 3}, {"language": "mr"}]}
+{"id": "ifeval_3069", "instruction_id_list": ["detectable_format:number_bullet_lists", "change_case:english_lowercase", "detectable_content:postscript"], "kwargs": [{"num_bullets": 3}, {}, {"postscript_marker": "P.S."}]}
+{"id": "ifeval_3071", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 3}]}
+{"id": "ifeval_3073", "instruction_id_list": ["length_constraints:nth_paragraph_first_word"], "kwargs": [{"first_word": "firms", "num_paragraphs": 4, "nth_paragraph": 1}]}
+{"id": "ifeval_3079", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Is there anything else I can help with?"}]}
+{"id": "ifeval_3084", "instruction_id_list": ["punctuation:no_comma", "startend:end_checker"], "kwargs": [{}, {"end_phrase": "in India."}]}
+{"id": "ifeval_3112", "instruction_id_list": ["language:response_language"], "kwargs": [{"language": "gu"}]}
+{"id": "ifeval_3114", "instruction_id_list": ["length_constraints:number_words", "keywords:forbidden_words", "startend:end_checker"], "kwargs": [{"relation": "at least", "num_words": 900}, {"forbidden_words": ["bark", "run"]}, {"end_phrase": "Does this make sense?"}]}
+{"id": "ifeval_3150", "instruction_id_list": ["change_case:english_lowercase"], "kwargs": [{}]}
+{"id": "ifeval_3156", "instruction_id_list": ["keywords:existence"], "kwargs": [{"keywords": ["trust", "brand", "customer", "law", "policy", "unusable"]}]}
+{"id": "ifeval_3166", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["steps", "step"]}]}
+{"id": "ifeval_3195", "instruction_id_list": ["keywords:letter_frequency", "punctuation:no_comma", "language:response_language"], "kwargs": [{"let_relation": "at least", "letter": "n", "let_frequency": 4}, {}, {"language": "it"}]}
+{"id": "ifeval_3203", "instruction_id_list": ["startend:end_checker"], "kwargs": [{"end_phrase": "Naomi thanks you for reading."}]}
+{"id": "ifeval_3204", "instruction_id_list": ["punctuation:no_comma", "change_case:english_capital"], "kwargs": [{}, {}]}
+{"id": "ifeval_321", "instruction_id_list": ["detectable_format:json_format"], "kwargs": [{}]}
+{"id": "ifeval_322", "instruction_id_list": ["combination:two_responses"], "kwargs": [{}]}
+{"id": "ifeval_3221", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 8}]}
+{"id": "ifeval_3223", "instruction_id_list": ["detectable_format:json_format"], "kwargs": [{}]}
+{"id": "ifeval_3245", "instruction_id_list": ["punctuation:no_comma", "detectable_content:number_placeholders"], "kwargs": [{}, {"num_placeholders": 2}]}
+{"id": "ifeval_3256", "instruction_id_list": ["length_constraints:number_sentences", "detectable_format:title", "punctuation:no_comma"], "kwargs": [{"relation": "less than", "num_sentences": 13}, {}, {}]}
+{"id": "ifeval_3263", "instruction_id_list": ["combination:two_responses"], "kwargs": [{}]}
+{"id": "ifeval_3276", "instruction_id_list": ["change_case:english_capital", "length_constraints:number_sentences", "length_constraints:number_sentences"], "kwargs": [{}, {"relation": "at least", "num_sentences": 5}, {"relation": "less than", "num_sentences": 7}]}
+{"id": "ifeval_3281", "instruction_id_list": ["combination:two_responses", "punctuation:no_comma"], "kwargs": [{}, {}]}
+{"id": "ifeval_3294", "instruction_id_list": ["length_constraints:number_paragraphs", "startend:quotation"], "kwargs": [{"num_paragraphs": 5}, {}]}
+{"id": "ifeval_3305", "instruction_id_list": ["language:response_language", "combination:repeat_prompt", "keywords:existence"], "kwargs": [{"language": "hi"}, {"prompt_to_repeat": "Write an essay about how the current economic crisis is affecting the environment. In your essay, include the keywords: \"climate\", \"energy\", and \"green\". Make sure your entire response is in Hindi, no other language is allowed."}, {"keywords": ["climate", "energy", "green"]}]}
+{"id": "ifeval_331", "instruction_id_list": ["change_case:capital_word_frequency", "punctuation:no_comma"], "kwargs": [{"capital_relation": "at least", "capital_frequency": 10}, {}]}
+{"id": "ifeval_332", "instruction_id_list": ["combination:repeat_prompt", "length_constraints:number_words"], "kwargs": [{"prompt_to_repeat": "TLDR the article \"How to dress like a football manager: waistcoats and the style lessons from the Premier League\". Your entire response (including the repeated request) should have 45 or less words."}, {"relation": "less than", "num_words": 46}]}
+{"id": "ifeval_3323", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_3326", "instruction_id_list": ["keywords:letter_frequency", "keywords:forbidden_words"], "kwargs": [{"let_relation": "at least", "letter": "e", "let_frequency": 50}, {"forbidden_words": ["education"]}]}
+{"id": "ifeval_3350", "instruction_id_list": ["punctuation:no_comma", "detectable_content:number_placeholders"], "kwargs": [{}, {"num_placeholders": 5}]}
+{"id": "ifeval_3362", "instruction_id_list": ["length_constraints:number_sentences", "keywords:forbidden_words"], "kwargs": [{"relation": "less than", "num_sentences": 8}, {"forbidden_words": ["mileage", "fuel"]}]}
+{"id": "ifeval_3369", "instruction_id_list": ["combination:repeat_prompt", "keywords:frequency"], "kwargs": [{"prompt_to_repeat": "Write a limerick about a customer who is always right. The word \"right\" should appear less than 2 times in the response."}, {"relation": "less than", "keyword": "right", "frequency": 2}]}
+{"id": "ifeval_3380", "instruction_id_list": ["change_case:english_lowercase", "keywords:existence"], "kwargs": [{}, {"keywords": ["people", "skills"]}]}
+{"id": "ifeval_3386", "instruction_id_list": ["keywords:forbidden_words", "keywords:existence"], "kwargs": [{"forbidden_words": ["divide", "answer"]}, {"keywords": ["remainder"]}]}
+{"id": "ifeval_340", "instruction_id_list": ["detectable_format:number_highlighted_sections", "length_constraints:number_words"], "kwargs": [{"num_highlights": 1}, {"relation": "less than", "num_words": 30}]}
+{"id": "ifeval_3401", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["icefrog", "blizzard", "lawsuit"]}]}
+{"id": "ifeval_3407", "instruction_id_list": ["change_case:capital_word_frequency", "change_case:capital_word_frequency"], "kwargs": [{"capital_relation": "at least", "capital_frequency": 1}, {"capital_relation": "less than", "capital_frequency": 5}]}
+{"id": "ifeval_3414", "instruction_id_list": ["change_case:capital_word_frequency", "change_case:capital_word_frequency"], "kwargs": [{"capital_relation": "at least", "capital_frequency": 5}, {"capital_relation": "less than", "capital_frequency": 11}]}
+{"id": "ifeval_3415", "instruction_id_list": ["length_constraints:number_words", "keywords:frequency", "keywords:frequency"], "kwargs": [{"relation": "less than", "num_words": 200}, {"relation": "at least", "keyword": "unfortunately", "frequency": 3}, {"relation": "less than", "keyword": "unfortunately", "frequency": 6}]}
+{"id": "ifeval_3424", "instruction_id_list": ["change_case:english_capital"], "kwargs": [{}]}
+{"id": "ifeval_3428", "instruction_id_list": ["keywords:letter_frequency"], "kwargs": [{"let_relation": "at least", "letter": "q", "let_frequency": 6}]}
+{"id": "ifeval_3442", "instruction_id_list": ["length_constraints:number_words", "detectable_format:title"], "kwargs": [{"relation": "less than", "num_words": 20}, {}]}
+{"id": "ifeval_3445", "instruction_id_list": ["keywords:forbidden_words"], "kwargs": [{"forbidden_words": ["computer", "science"]}]}
+{"id": "ifeval_3453", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 5}]}
+{"id": "ifeval_3455", "instruction_id_list": ["change_case:capital_word_frequency"], "kwargs": [{"capital_relation": "at least", "capital_frequency": 5}]}
+{"id": "ifeval_3456", "instruction_id_list": ["detectable_format:number_highlighted_sections", "change_case:english_capital"], "kwargs": [{"num_highlights": 5}, {}]}
+{"id": "ifeval_3479", "instruction_id_list": ["keywords:forbidden_words", "punctuation:no_comma"], "kwargs": [{"forbidden_words": ["name", "song", "person", "man", "woman"]}, {}]}
+{"id": "ifeval_3484", "instruction_id_list": ["combination:repeat_prompt"], "kwargs": [{"prompt_to_repeat": "Write a pitch deck for a startup that aims to make a new social network that focuses on the board game society."}]}
+{"id": "ifeval_349", "instruction_id_list": ["detectable_format:number_highlighted_sections", "length_constraints:number_words"], "kwargs": [{"num_highlights": 3}, {"relation": "less than", "num_words": 40}]}
+{"id": "ifeval_3494", "instruction_id_list": ["detectable_content:number_placeholders", "language:response_language"], "kwargs": [{"num_placeholders": 7}, {"language": "de"}]}
+{"id": "ifeval_3505", "instruction_id_list": ["punctuation:no_comma", "combination:repeat_prompt"], "kwargs": [{}, {"prompt_to_repeat": "Write a pros and cons list of apple products in the style of a 19th century novelist and do not use any commas."}]}
+{"id": "ifeval_3518", "instruction_id_list": ["detectable_format:json_format", "keywords:existence"], "kwargs": [{}, {"keywords": ["compensated", "immigrants"]}]}
+{"id": "ifeval_3538", "instruction_id_list": ["keywords:frequency", "length_constraints:number_words"], "kwargs": [{"relation": "at least", "keyword": "bombs", "frequency": 1}, {"relation": "at least", "num_words": 600}]}
+{"id": "ifeval_3540", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_3549", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 2}]}
+{"id": "ifeval_3557", "instruction_id_list": ["detectable_format:number_bullet_lists"], "kwargs": [{"num_bullets": 10}]}
+{"id": "ifeval_3569", "instruction_id_list": ["detectable_format:number_highlighted_sections", "length_constraints:number_words"], "kwargs": [{"num_highlights": 2}, {"relation": "at least", "num_words": 350}]}
+{"id": "ifeval_357", "instruction_id_list": ["detectable_format:multiple_sections"], "kwargs": [{"section_spliter": "SECTION", "num_sections": 3}]}
+{"id": "ifeval_3572", "instruction_id_list": ["change_case:english_capital"], "kwargs": [{}]}
+{"id": "ifeval_3617", "instruction_id_list": ["change_case:english_capital"], "kwargs": [{}]}
+{"id": "ifeval_3623", "instruction_id_list": ["startend:quotation", "language:response_language"], "kwargs": [{}, {"language": "th"}]}
+{"id": "ifeval_3624", "instruction_id_list": ["length_constraints:nth_paragraph_first_word"], "kwargs": [{"first_word": "it", "num_paragraphs": 4, "nth_paragraph": 2}]}
+{"id": "ifeval_3631", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"id": "ifeval_3644", "instruction_id_list": ["detectable_format:number_highlighted_sections"], "kwargs": [{"num_highlights": 2}]}
+{"id": "ifeval_3669", "instruction_id_list": ["punctuation:no_comma", "language:response_language"], "kwargs": [{}, {"language": "hi"}]}
+{"id": "ifeval_3672", "instruction_id_list": ["startend:quotation", "length_constraints:number_sentences", "length_constraints:number_sentences"], "kwargs": [{}, {"relation": "less than", "num_sentences": 2}, {"relation": "at least", "num_sentences": 1}]}
+{"id": "ifeval_3680", "instruction_id_list": ["keywords:frequency", "detectable_format:number_highlighted_sections"], "kwargs": [{"relation": "at least", "keyword": "knot", "frequency": 2}, {"num_highlights": 2}]}
+{"id": "ifeval_3691", "instruction_id_list": ["length_constraints:number_sentences", "punctuation:no_comma"], "kwargs": [{"relation": "less than", "num_sentences": 10}, {}]}
+{"id": "ifeval_3697", "instruction_id_list": ["detectable_format:title"], "kwargs": [{}]}
+{"id": "ifeval_3709", "instruction_id_list": ["startend:quotation", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["perfume", "fresh", "good"]}]}
+{"id": "ifeval_371", "instruction_id_list": ["detectable_format:json_format", "keywords:forbidden_words"], "kwargs": [{}, {"forbidden_words": ["key"]}]}
+{"id": "ifeval_3724", "instruction_id_list": ["detectable_format:number_highlighted_sections", "punctuation:no_comma", "startend:end_checker"], "kwargs": [{"num_highlights": 2}, {}, {"end_phrase": "So what is next?"}]}
+{"id": "ifeval_3739", "instruction_id_list": ["length_constraints:number_sentences"], "kwargs": [{"relation": "less than", "num_sentences": 3}]}
+{"id": "ifeval_3743", "instruction_id_list": ["detectable_content:number_placeholders"], "kwargs": [{"num_placeholders": 3}]}
+{"id": "ifeval_3744", "instruction_id_list": ["detectable_content:number_placeholders", "language:response_language"], "kwargs": [{"num_placeholders": 1}, {"language": "bn"}]}
+{"id": "ifeval_3748", "instruction_id_list": ["combination:two_responses", "keywords:existence"], "kwargs": [{}, {"keywords": ["dog", "day"]}]}
+{"id": "ifeval_3749", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}]}
+{"id": "ifeval_3750", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}]}
+{"id": "ifeval_3751", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}]}
+{"id": "ifeval_3753", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}]}
+{"id": "ifeval_3756", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}]}
+{"id": "ifeval_3757", "instruction_id_list": ["detectable_format:constrained_response"], "kwargs": [{}]}

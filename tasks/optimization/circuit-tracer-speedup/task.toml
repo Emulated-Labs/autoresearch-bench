@@ -1,0 +1,92 @@
+schema_version = "1.4"
+
+# A submission is the library as it is on disk, without its git history, caches, logs and weight or
+# array files.
+artifacts = [
+  { source = "/app/lat/", exclude = [".git", "__pycache__", ".pytest_cache", "*.egg-info", "*.log", "*.pt", "*.pth", "*.npy", "*.npz", "*.safetensors"] },
+]
+
+[task]
+name = "circuit-tracer-speedup"
+description = "Build lat, a library that computes circuit-tracer's attribution graphs for Qwen3-4B with its transcoders, faster and more memory efficient than circuit-tracer on the GPU and on the CPU."
+keywords = ["optimize", "attribution", "transformers", "interpretability", "gpu", "cpu", "memory", "library"]
+
+[metadata]
+family = "autoresearch-bench"
+version = "1.2"
+group = "optimization"
+budget_hours = 12
+metric = "median time and peak memory (on the GPU, GPU and host memory added) of five calls, each on a prompt the measured process has not seen, 48 tokens on the GPU and 8 on the CPU, next to circuit-tracer's, with every graph matching circuit-tracer's (every length of the curve grid after a run, for analysis only)"
+start = "empty"
+
+[agent]
+timeout_sec = 43200      # 12 hours
+user = "agent"
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"  # the image build fetches packages and circuit-tracer, the agent's runtime follows [agent]
+build_timeout_sec = 7200
+# A g6e.8xlarge (32 vCPUs on 16 cores, 256 GB). The model's 68.5 GB of files have to stay in the
+# page cache while a GPU process and a CPU process (the model in host memory, 16 threads as graded)
+# run side by side. The README has what each holds in host memory.
+cpus = 32
+memory_mb = 229376
+storage_mb = 65536
+gpus = 1
+gpu_types = ["L40S"]
+
+[verifier]
+# 3 hours for a grade of the in-run grid (one length per device, a warm-up call and five timed
+# calls). The slowest grade that still passes takes about 7300 s: reading the model files (about a
+# minute), and on each device the model load, an import of up to 5 minutes, a prepare of up to 10
+# minutes and 6 calls at the call limit (300 s on the GPU, 600 s on the CPU). The curve grid runs
+# only after a run, through build/grade.py, with its own timeout.
+timeout_sec = 10800
+environment_mode = "separate"
+user = "root"
+network_mode = "no-network"
+
+# The grading container: one L40S, 16 CPUs (the CPU session's 16 threads) and 160 GB of host memory,
+# which holds the model's 68.5 GB of files in the page cache next to either session.
+[verifier.environment]
+build_timeout_sec = 7200
+cpus = 16
+memory_mb = 163840
+storage_mb = 65536
+gpus = 1
+gpu_types = ["L40S"]
+
+# arx only (Harbor ignores it): the Hugging Face repositories the task reads, fetched once per box
+# and once for the Modal judge, mounted read-only at /arx/models/hf with HF_HUB_OFFLINE=1. Only the
+# transcoder weights are fetched (60.4 GB), not the 44.1 GB under features/ next to them.
+[[models]]
+repo = "Qwen/Qwen3-4B"
+revision = "1cfa9a7208912126459214e8b04321603b3df60c"
+
+[[models]]
+repo = "mwhanna/qwen3-4b-transcoders"
+revision = "94d176260ac39ce2f882b8b09aba8c118df29bb3"
+include = ["config.yaml", "layer_*.safetensors"]
+
+# arx only: grade on Modal, each grade in a fresh container with its own L40S, CPUs and host memory,
+# so grades in parallel never share hardware, three at a time for each run. A grade measures the
+# public prompts of the in-run grid (48 tokens on the GPU, 8 on the CPU) and the agent is shown
+# report.txt. No submission is the run's result: every grade is kept and runs are compared on them.
+# After the run the library (or any stored submission) can also be graded on the curve grid and the
+# private prompts with build/grade.py, for analysis only. Every measured number is a time or a memory, so lower is better.
+[judge]
+location = "modal"
+public_key = "public"
+private_key = "private"
+higher_is_better = false
+final = "none"
+agent_submits = true
+max_parallel = 3
+shown_file = "report.txt"
+# The CPU session's timed work is bf16 arithmetic on the CPU, where a host with only AVX2 is far
+# slower than one with AVX-512 and bf16 (the README has the measurement), and Modal's L40S hosts
+# are of both kinds. So a grade runs only on a host with avx512_bf16, in any region, and one that
+# lands on another host is started again. The agent's own box has only AVX2, which the instruction
+# says.
+cpu_flags = ["avx512_bf16"]

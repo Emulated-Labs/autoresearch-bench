@@ -1,0 +1,33 @@
+name = "partition-path-reconciliation"
+submit_paths = ["/app/out"]
+version = "1.0"
+reward_type = "bounded_continuous"
+artifacts = ["/app/out"]
+[metadata]
+benchmark = "pipeline-forensics"
+family = "partitioned-data"
+score_direction = "higher_is_better"
+score_minimum = 0
+score_maximum = 1
+reference_reward = 1
+reference_tolerance = 0
+source = "Synthetic data and task code: MIT; PyArrow 16.1.0: https://arrow.apache.org/ Apache-2.0; NumPy 1.26.4: https://numpy.org/ BSD-3-Clause; Python 3.11: https://www.python.org/ PSF-2.0; Bash 5.2: https://www.gnu.org/software/bash/ GPL-3.0-or-later; tmux 3.3a: https://github.com/tmux/tmux ISC; asciinema 2.2.0: https://asciinema.org/ GPL-3.0-or-later; Git 2.39.5: https://git-scm.com/ GPL-2.0-only"
+[agent]
+network_mode = "no-network"
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+gpus = 0
+allow_internet = false
+[verifier]
+timeout_sec = 60
+environment_mode = "separate"
+network_mode = "no-network"
+[verifier.environment]
+build_timeout_sec = 600
+cpus = 1
+memory_mb = 1024
+storage_mb = 1024

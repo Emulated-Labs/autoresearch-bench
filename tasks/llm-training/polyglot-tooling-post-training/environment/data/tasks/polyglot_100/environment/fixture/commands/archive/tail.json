@@ -1,0 +1,7 @@
+{
+  "name": "tail",
+  "owner": "archive",
+  "summary": "Tail a channel record",
+  "requires": [],
+  "enabled": true
+}
