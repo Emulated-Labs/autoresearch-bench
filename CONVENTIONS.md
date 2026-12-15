@@ -203,7 +203,7 @@ What a grade can be trusted for:
     was waited for without a limit was still stopped five seconds later in 5 of 5 tries, and
     the grade would have hung there until its timeout. So the sender is waited for a second at
     most and then killed by root, and when its kill did not go out root kills each listed
-    process of the account itself (`stop_account` in regulatory-dna-design's `tests/grade.py`).
+    process of the account itself (`stop_account` in cherimoya-triton-training's `tests/benchmark/measure.py`).
     The sender takes the account's identity only right before its kill, in a process that root
     started: `subprocess` with `user=` or `group=` changes the ids in the child before its
     exec and waits for that exec without any limit, so a sender started that way can be

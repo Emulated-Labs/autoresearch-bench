@@ -99,7 +99,6 @@ META_ALLOWED = {
     ("cherimoya-triton-training", "environment/cherimoya/", "port"): "upstream cherimoya text",
     ("cherimoya-triton-training", "environment/cherimoya/", "adapted from"): "upstream cherimoya credit",
     ("cherimoya-triton-training", "environment/cherimoya/", "verbatim"): "upstream cherimoya text",
-    ("regulatory-dna-design", "environment/src/varseq/", "ported"): "upstream credit in the vendored library",
     ("circuit-tracer-speedup", "solution/lat/src/latref/", "ryan"): "the reference library's MIT licence notice",
 }
 META_SUFFIXES = {".md", ".txt", ".toml", ".py", ".sh", ".json", ".jinja", ".cfg", ".yaml", ".yml", ""}

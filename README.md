@@ -40,7 +40,7 @@ combined across tasks is described on the [scoring page](https://www.autoresearc
 
 ## Tasks
 
-This repository has 26 tasks in four groups, 22 of which are ranked on the v1.1 leaderboard. Each lives in
+This repository has the 22 tasks of v1.1 in four groups. Each lives in
 `tasks/<group>/<task>/` as a [Harbor](https://github.com/harbor-framework/harbor) task with a
 grading section added, and its own README says what it measures, how the grader works, and what was
 measured on it.
@@ -52,16 +52,13 @@ measured on it.
 | Optimization | [dbscan-speedup](tasks/optimization/dbscan-speedup) | L40S | no single score |
 | Optimization | [hutter-prize-compression](tasks/optimization/hutter-prize-compression) | 4 CPUs | bytes |
 | Optimization | [qwen-multi-token-prediction-speedup](tasks/optimization/qwen-multi-token-prediction-speedup) | L40S | decode tokens per second x min(1, 23 GB / peak GPU memory), the geometric mean over eight ... |
-| Optimization | [spin-glass-ground-states](tasks/optimization/spin-glass-ground-states) | 8 CPUs | mean energy per spin, lower is better |
 | Optimization | [triplexer-inverse-design](tasks/optimization/triplexer-inverse-design) | 8 CPUs | the smallest merit T - X - R over a set of simulated cases, higher is better and 1 at most |
-| Scientific ML | [auxiliary-channel-protocol](tasks/scientific-ml/auxiliary-channel-protocol) | 8 CPUs | transfer |
 | Scientific ML | [ca1-realtime-position-decoding](tasks/scientific-ml/ca1-realtime-position-decoding) | 8 CPUs | the median position error in cm over the scored frames, lower is better |
 | Scientific ML | [calcium-source-extraction](tasks/scientific-ml/calcium-source-extraction) | 8 CPUs | quality-weighted F1, 0 to 1 |
 | Scientific ML | [cell-instance-segmentation](tasks/scientific-ml/cell-instance-segmentation) | L40S | mean average precision of instance matches over IoU thresholds 0.5 to 0.95, on the public ... |
 | Scientific ML | [ecg-digitization](tasks/scientific-ml/ecg-digitization) | L40S | 10 log10 of the mean over the records of each record's signal-to-noise ratio after ... |
 | Scientific ML | [glass-melt-structure](tasks/scientific-ml/glass-melt-structure) | L40S | Wright R_chi between the predicted and the measured held-out D(r), lower is better |
 | Scientific ML | [manifold-representation](tasks/scientific-ml/manifold-representation) | 4 CPUs | mean over the nine suites of a set of how well each suite's objects are recovered |
-| Scientific ML | [regulatory-dna-design](tasks/scientific-ml/regulatory-dna-design) | 4 CPUs | the held-out z-score of the designed sequences on the developmental track |
 | Scientific ML | [strong-lensing-convergence](tasks/scientific-ml/strong-lensing-convergence) | 4 x TPU v6e | coefficient of determination (R^2) over all scoring-annulus pixels of the smoothed ... |
 | Scientific ML | [terrain-generation](tasks/scientific-ml/terrain-generation) | 4 x H100 | FID of generated elevation crops against crops of held-out tiles, lower is better |
 | LLM training | [cell-labeling-computer-use](tasks/llm-training/cell-labeling-computer-use) | H100 | mean over the six groups of the instance mAP of the group's hidden image, with strict IoU ... |
@@ -70,7 +67,6 @@ measured on it.
 | LLM training | [neiss-injury-coding](tasks/llm-training/neiss-injury-coding) | H100 | the coding score on the public or the private half of the hidden cases |
 | LLM training | [polyglot-tooling-post-training](tasks/llm-training/polyglot-tooling-post-training) | 4 x H100 | the share of episodes passed, from 0 to 1, three Terminus-2 episodes an item under three ... |
 | LLM training | [posthog-company-onboarding](tasks/llm-training/posthog-company-onboarding) | H100 | the answer score on the public or the private half of the hidden questions |
-| LLM training | [reasoning-adapter](tasks/llm-training/reasoning-adapter) | L40S | exact-answer accuracy on the public and the private hidden puzzles |
 | Reinforcement learning | [craftax](tasks/reinforcement-learning/craftax) | L40S | mean achievement score, 0 to 1 |
 | Reinforcement learning | [neural-mmo-3](tasks/reinforcement-learning/neural-mmo-3) | L40S | mean over the three kinds of world of the mean episode score, where an episode's score is ... |
 
@@ -83,7 +79,7 @@ Engine boxes with `--box new`). Then run a task with your agent:
 ```bash
 git clone https://github.com/Emulated-Labs/autoresearch-bench
 export CLAUDE_CODE_OAUTH_TOKEN=...          # from `claude setup-token`, or ANTHROPIC_API_KEY
-arx run autoresearch-bench/tasks/optimization/spin-glass-ground-states --box modal --model claude-opus-5-5
+arx run autoresearch-bench/tasks/optimization/hutter-prize-compression --box modal --model claude-opus-5-5
 arx status <run>                            # every submission with its scores, and the result
 ```
 
