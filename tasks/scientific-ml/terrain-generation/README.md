@@ -23,8 +23,9 @@ arx run tasks/scientific-ml/terrain-generation --box modal                  # a 
 arx run tasks/scientific-ml/terrain-generation --agent oracle --box modal   # the procedural reference, end to end
 ```
 
-The training tiles are a private Hugging Face dataset, so building the image needs a token with
-access to it.
+The training tiles are a public Hugging Face dataset,
+[Emulated-Inc/ar-terrain-generation-train](https://huggingface.co/datasets/Emulated-Inc/ar-terrain-generation-train)
+(CC BY-NC 4.0).
 
 ## Grading
 

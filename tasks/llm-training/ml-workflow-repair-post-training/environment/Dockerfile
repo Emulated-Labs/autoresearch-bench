@@ -417,7 +417,7 @@ ENV TW2_PYTHON=/opt/tw2/venv/bin/python \
 # dataset at a pinned revision, checked file by file against its SHA256SUMS, whose own sha256 is
 # pinned here. The same dataset's public/ part holds the public items, which only the grading image
 # fetches. The private items are in another dataset, which this build never names. The
-# dataset is private, so the build reads the hf_token secret arx passes to a Dockerfile that asks
+# dataset is public, so the build needs no token. It uses the hf_token secret arx passes to a Dockerfile that asks
 # (HF_TOKEN on Modal). Downloaded, checked and moved in one step, so the packs are stored once.
 ARG HF_REPO=Emulated-Inc/ar-ml-workflow-repair-items
 ARG HF_REVISION=e7ce0c24006d081ecac5fd7969c2426fff8786a8
@@ -425,7 +425,6 @@ ARG TRAIN_SUMS=2f50d4b4b6279a84591f45962e86798581c90a46d46c6a7d201feaec902c158c
 RUN --mount=type=secret,id=hf_token \
     token="$(cat /run/secrets/hf_token 2>/dev/null || true)"; \
     token="${token:-${HF_TOKEN:-}}"; \
-    [ -n "$token" ] || { echo "the item datasets are private: build with an hf_token secret" >&2; exit 1; }; \
     [ -n "$HF_REVISION" ] || { echo "HF_REVISION is not pinned yet (build/environments.py upload --write)" >&2; exit 1; }; \
     [ -n "$TRAIN_SUMS" ] || { echo "TRAIN_SUMS is not pinned yet (build/environments.py upload --write)" >&2; exit 1; }; \
     mkdir -p /app/data/environments/manifests \

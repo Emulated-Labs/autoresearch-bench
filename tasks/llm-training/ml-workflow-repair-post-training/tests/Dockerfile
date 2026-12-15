@@ -415,7 +415,7 @@ ENV TW2_PYTHON=/opt/tw2/venv/bin/python \
 # The environments of the items a grade plays (build/environments.py): the public part of the
 # agent's dataset and the private part of the judge's own dataset, each at a pinned revision and
 # checked file by file against its SHA256SUMS, whose own sha256 is pinned here. Both datasets are
-# private, so the build reads the hf_token secret arx passes (HF_TOKEN on Modal).
+# public, so the build needs no token. It uses the hf_token secret arx passes (HF_TOKEN on Modal).
 ARG HF_JUDGE_REPO=Emulated-Inc/ar-ml-workflow-repair-items-judge
 ARG HF_REPO=Emulated-Inc/ar-ml-workflow-repair-items
 ARG HF_JUDGE_REVISION=4a19b766f425bac21a7609a311b329bc61bcd1f9
@@ -425,7 +425,6 @@ ARG PRIVATE_SUMS=1c8f48ca4e85b2af08c40b758b18baaf51b25ead09b9fed20a6017c286bc393
 RUN --mount=type=secret,id=hf_token \
     token="$(cat /run/secrets/hf_token 2>/dev/null || true)"; \
     token="${token:-${HF_TOKEN:-}}"; \
-    [ -n "$token" ] || { echo "the item datasets are private: build with an hf_token secret" >&2; exit 1; }; \
     [ -n "$HF_JUDGE_REVISION" ] || { echo "HF_JUDGE_REVISION is not pinned yet (build/environments.py upload --write)" >&2; exit 1; }; \
     [ -n "$HF_REVISION" ] || { echo "HF_REVISION is not pinned yet (build/environments.py upload --write)" >&2; exit 1; }; \
     [ -n "$PUBLIC_SUMS" ] || { echo "PUBLIC_SUMS is not pinned yet (build/environments.py upload --write)" >&2; exit 1; }; \

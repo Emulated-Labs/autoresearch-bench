@@ -174,17 +174,16 @@ RUN mkdir -p /opt/torch/hub/checkpoints \
     && chmod -R a+rX /opt/torch \
     && python3 -c "from torchmetrics.image.fid import NoTrainInceptionV3; NoTrainInceptionV3(name='inception-v3-compat', features_list=['2048'])"
 
-# The training tiles: the train split of the private dataset at a pinned revision, checked file by
+# The training tiles: the train split of the public dataset at a pinned revision, checked file by
 # file against its SHA256SUMS, whose own sha256 is pinned here. The held-out tiles are in another
-# dataset, which this build never names. The dataset is private, so the build reads the hf_token
-# secret arx passes to a Dockerfile that asks (HF_TOKEN on Modal).
+# dataset, which this build never names. The dataset is public, so the build needs no token. It
+# uses the hf_token secret arx passes to a Dockerfile that asks (HF_TOKEN on Modal).
 ARG HF_REPO=Emulated-Inc/ar-terrain-generation-train
 ARG HF_REVISION=9b86868718ff21ff27b4ec4e5f87ee39d340628b
 ARG TRAIN_SUMS=2a0e1269e4371be11e17c4851ba3edf6d3e4e06d3b4126a8c863944ed026aea1
 RUN --mount=type=secret,id=hf_token \
     token="$(cat /run/secrets/hf_token 2>/dev/null || true)"; \
     token="${token:-${HF_TOKEN:-}}"; \
-    [ -n "$token" ] || { echo "the dataset is private: build with an hf_token secret" >&2; exit 1; }; \
     [ -n "$HF_REVISION" ] || { echo "HF_REVISION is not pinned yet (build/package.py upload --write)" >&2; exit 1; }; \
     [ -n "$TRAIN_SUMS" ] || { echo "TRAIN_SUMS is not pinned yet (build/package.py upload --write)" >&2; exit 1; }; \
     mkdir -p /app/data \
