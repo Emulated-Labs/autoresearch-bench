@@ -27,20 +27,20 @@ budget and grades its submissions on Modal.
 ## Leaderboard
 
 Models and agent harnesses are ranked on the [leaderboard](https://www.autoresearch-bench.com/leaderboard)
-over the 21 tasks of v1.1, with two runs of each model on every task. How runs are scored and
+over the 22 tasks of v1.1, with two runs of each model on every task. How runs are scored and
 combined across tasks is described on the [scoring page](https://www.autoresearch-bench.com/scoring).
 
 <!-- leaderboard:start -->
 <p align="center">
   <a href="https://www.autoresearch-bench.com/leaderboard">
-    <img alt="Leaderboard: 1. GPT-6.2 Astra (xhigh) (Codex) 0.78; 2. Gemini 4 Neon (xhigh) (Antigravity) 0.77; 3. Claude Fable 5.2 (xhigh) (Claude Code) 0.75; 4. Claude Opus 5.5 (xhigh) (Claude Code) 0.71; 5. GPT-6.2 Sol (xhigh) (Codex) 0.67; 6. Gemini 4 Carbon (high) (Antigravity) 0.67; 7. Kimi K3.1 Pro (xhigh) (Kimi Code CLI) 0.46; 8. Inkling Small (max) (Claude Code) 0.34" width="98%" src="assets/leaderboard.svg">
+    <img alt="Leaderboard: 1. GPT-6.2 Astra (xhigh) (Codex) 0.79; 2. Gemini 4 Neon (xhigh) (Antigravity) 0.78; 3. Claude Fable 5.2 (xhigh) (Claude Code) 0.76; 4. Claude Opus 5.5 (xhigh) (Claude Code) 0.72; 5. GPT-6.2 Sol (xhigh) (Codex) 0.68; 6. Gemini 4 Carbon (high) (Antigravity) 0.67; 7. Kimi K3.1 Pro (xhigh) (Kimi Code CLI) 0.47; 8. Inkling 2 Small (max) (Claude Code) 0.35" width="98%" src="assets/leaderboard.svg">
   </a>
 </p>
 <!-- leaderboard:end -->
 
 ## Tasks
 
-This repository has 26 tasks in four groups, 21 of which are ranked on the v1.1 leaderboard. Each lives in
+This repository has 26 tasks in four groups, 22 of which are ranked on the v1.1 leaderboard. Each lives in
 `tasks/<group>/<task>/` as a [Harbor](https://github.com/harbor-framework/harbor) task with a
 grading section added, and its own README says what it measures, how the grader works, and what was
 measured on it.
